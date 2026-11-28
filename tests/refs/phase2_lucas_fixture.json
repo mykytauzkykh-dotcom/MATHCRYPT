@@ -1,0 +1,5320 @@
+{
+"description": "Phase 2 strong-Lucas fixture: inputs and expected values computed by the independent oracle in verification/phase2/lucas_expansion.py (matrix-power Lucas sequences; Pocklington-certified primes). Expected values are data, not produced by MATHCRYPT.",
+"cases": [
+{
+"category": "certified prime (Pocklington)",
+"n": "10275937407593488363936193",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "16956210098879793108944807",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "10318837149970096224619517",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "17724054985111811362321039",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "663386004765069616543033019",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "1031187254937343793310690259",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "818134366351709780269709051",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "768518541103591107525859783",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "68693662116748338543804946649",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "77014211282669647679251070329",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "45546942544785032053412406607",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "45870287089334769833581820719",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "3910190998242135127450351388266297",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "3333575243230230500484860533431649",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "4375731593974389496400125589124041",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "3937797421111828990593806327979901",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "316280604312772105782546123615313725881",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "222971255980650459401987531795627134447",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "251399621205483104310857840227341952103",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "187278892443679197388791868584841522187",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "954327884155752417463338419451359335848143900251",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "899046684424915245585759698218596038958828178837",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "1284239427101187938632166403053916271932991883519",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "789918373672261714170314127998027141094276253993",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "3562805769003156795215120920840962702321883939492035449651",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "4975126691006449648461847552681119250631423305190480460599",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "4224720247879686175892868563992138995167488867751727842287",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "4246689067867456737771748873489067731069548558800551840157",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "88880520644500299242743512247879508211407576280944888876502068724693194335547",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "114842515446341058354722791442180324524304656781243716221618160874073195413129",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "98031113734877153496364734614364519239243329698473018400373557940166133179323",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "113315250464436011967823337424407136063941063460283464358804979811109632196381",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "1823977095426379030647504978763689913469685257129267776759281774718826410214939514043798480455677",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "1817365079216374810942475662887971046076834179643633365805519663665879187451700008847837398189093",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "1148613663544340036197672943059144218287474241490631549459350082657316328967713164082433244429767",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "1726407477284843129395818623543729607126992555066008478181870237887239641815410412446148075175343",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "37084715389481223553283935733489251811209492379752172866492019819469255932958689882845715753034395354881176260708881",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "34266158703250120804180427491446039368426125367654999992430766382507735395017371586325191888779552518269645541674069",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "24646635556953693628289609264895493740729131638651767508444374795810872250435791662603879664185936931240102318634803",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "38678879382767265831491933512983795567175319914081985974210331833194508121520071767286011683042507302442985541280197",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "13351690196590708337362362897657694121206419342821188704979290258716606845003789002248361355356602063271852791230578474670248381237912933965759242618772051",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "6813690622241620853971562494987184625169581113421305264931440048661981537847997051662212542039959473160219363305731724246116265275792355623784226566041401",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "9476149890734398779943646026394216662309000320050369196261307640613386066863106129325385353531054463828163042334873081810235137643369795217859017080475059",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "8504624898680284643587448092645962343615937342875296013240338606725825730603644066222072267822553278669160847455853201944138102306383182081218414429788357",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "1356056089973134872485653839858928942642660841118699214640578249033204687996223582888675029970162559683980686346953274877322281924396523724356930310905916531688831890112610749148590912348263871601314840705667796471938459481306262641",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "1292890290642789109212992430395230550143100508941237067241611991826709360248937336434906086033531157241760019589310579976600540679906763165909547936704614399891778935336729545613223263006457123991644052221604264140979684002197510317",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "127295402363781903361096256831337058950692276636032326346178558338208391193866182516135507507044234237363093875099028500708459199477318798264911945402840849719861403850645160668631979180075100726386991265768534713373263599640851931583516397602030379266355372197307255327008020929796510037867349396935418545561",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "95846547324558237664765008307037836833774383075481673457937393199459136259473852117950833842221556735670217718529399538646991848303852176368703331600872791570541976204041609090165697652487081891076560712873731246049467732425758513392766508090974615629995058098808211079672482672887137222498698417422178856661",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "1498209878990924988544466705330197449595745517716047691766590296354796500076737622259529704095337384003509866636266378806320313881086739786443089758740302267649174817302484209544283940820916462379096146973158814201546821100847980427767018318467453795306576156181023878982715213785458368577962564730947293987082387625098835850164921421552343984396264169949572445999063948075008596221341517120834058499208993438697637664926916028199753372804911148497697794890474381",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "1502679939209718665652429712394224154593486366529520600812631390754082374126498419081121184047985013855724754733402001592581264461745530266514948803225839895673391577116501801995023201825874906678364381839054742394652696034022386906337620420858044838870961108518319445015126415250363366544095503336138836536692876319297299039878399396095091758011911031739507619711492411348088334114924052758686822965744871746436161086776110086082679720718880355306982743781821639",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "23537401956737018931562544728258632300081388676504259945730995310260000565163791852955328544506667212181986867705458197533172742241513572432216900669403071881849662980615090610292756480305699115468976283807081805306247059649390642122517973682553019429386695658265022870739800537962097328158978251369029432268480330132447153046778173838663403754797316375581214944062679036083831499110362697767048275656835342762903421335988092064689610444039523052872728821548492231557687157931237330559425411703201050381072807498953191552648784497428631309667862103285734843982233514775730305894597534319699319665682959738545137820693",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "certified prime (Pocklington)",
+"n": "22520640783875823259495897673187655891780294420933498854616797045768984018554528124093595352064018754584879963261462829360037993831053392628693494475127998487346000089587017175971613375413851585646615163688797640773912914857730715549411653546404800259409681666906617444805802158685753038047546431538577143133194531121956388159922525028954779221965603758894925078122672490512904783204060722168623616597277722228938109628307815624950873889115635962521446625349439582286514899454337830621467020462608418432762338844698558248352063979976333597615354579545909149897663891600792267835429111111381905167959152925441053249723",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "standard prime: NIST P-192 field prime",
+"n": "6277101735386680763835789423207666416083908700390324961279",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "standard prime: NIST P-224 field prime",
+"n": "26959946667150639794667015087019630673557916260026308143510066298881",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "standard prime: NIST P-256 field prime",
+"n": "115792089210356248762697446949407573530086143415290314195533631308867097853951",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "standard prime: NIST P-384 field prime",
+"n": "39402006196394479212279040100143613805079739270465446667948293404245721771496870329047266088258938001861606973112319",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "standard prime: secp256k1 field prime",
+"n": "115792089237316195423570985008687907853269984665640564039457584007908834671663",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "standard prime: Curve25519 field prime",
+"n": "57896044618658097711785492504343953926634992332820282019728792003956564819949",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "standard prime: Curve448 field prime",
+"n": "726838724295606890549323807888004534353641360687318060281490199180612328166730772686396383698676545930088884461843637361053498018365439",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "standard prime: NIST P-256 group order",
+"n": "115792089210356248762697446949407573529996955224135760342422259061068512044369",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "standard prime: secp256k1 group order",
+"n": "115792089237316195423570985008687907852837564279074904382605163141518161494337",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "standard prime: Curve25519 group order",
+"n": "7237005577332262213973186563042994240857116359379907606001950938285454250989",
+"strongLucas": true,
+"prime": true,
+"certainty": "probable"
+},
+{
+"category": "psi_12",
+"n": "318665857834031151167461",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "psi_13",
+"n": "3317044064679887385961981",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "strong Lucas pseudoprime",
+"n": "5459",
+"strongLucas": true,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "strong Lucas pseudoprime",
+"n": "5777",
+"strongLucas": true,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "strong Lucas pseudoprime",
+"n": "10877",
+"strongLucas": true,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "strong Lucas pseudoprime",
+"n": "16109",
+"strongLucas": true,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "strong Lucas pseudoprime",
+"n": "18971",
+"strongLucas": true,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "strong Lucas pseudoprime",
+"n": "22499",
+"strongLucas": true,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "strong Lucas pseudoprime",
+"n": "24569",
+"strongLucas": true,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "strong Lucas pseudoprime",
+"n": "25199",
+"strongLucas": true,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "strong Lucas pseudoprime",
+"n": "40309",
+"strongLucas": true,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "strong Lucas pseudoprime",
+"n": "58519",
+"strongLucas": true,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "strong Lucas pseudoprime",
+"n": "75077",
+"strongLucas": true,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "strong Lucas pseudoprime",
+"n": "97439",
+"strongLucas": true,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "strong Lucas pseudoprime",
+"n": "100127",
+"strongLucas": true,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "strong Lucas pseudoprime",
+"n": "113573",
+"strongLucas": true,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "strong Lucas pseudoprime",
+"n": "115639",
+"strongLucas": true,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "strong Lucas pseudoprime",
+"n": "130139",
+"strongLucas": true,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "strong Lucas pseudoprime",
+"n": "155819",
+"strongLucas": true,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "strong Lucas pseudoprime",
+"n": "158399",
+"strongLucas": true,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "strong Lucas pseudoprime",
+"n": "161027",
+"strongLucas": true,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "strong Lucas pseudoprime",
+"n": "162133",
+"strongLucas": true,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "strong Lucas pseudoprime",
+"n": "176399",
+"strongLucas": true,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "strong Lucas pseudoprime",
+"n": "176471",
+"strongLucas": true,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "strong Lucas pseudoprime",
+"n": "189419",
+"strongLucas": true,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "strong Lucas pseudoprime",
+"n": "192509",
+"strongLucas": true,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "strong Lucas pseudoprime",
+"n": "197801",
+"strongLucas": true,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "semiprime of certified primes",
+"n": "174240953646093348194769290296802353313823306699751",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "semiprime of certified primes",
+"n": "182891637028484439830204333890077260849407779118163",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "semiprime of certified primes",
+"n": "684075193217543807137557189610876657070486680318661921",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "semiprime of certified primes",
+"n": "628751429655326938303648514204433116892616340031995933",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "semiprime of certified primes",
+"n": "5290388208039576446850796065703655958138618166537991877521",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "semiprime of certified primes",
+"n": "2089251330570725402455972708238569432512707939446605090433",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "semiprime of certified primes",
+"n": "13034915908041683410845824284262980230935234382239403435750059833753",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "semiprime of certified primes",
+"n": "17230744586229903746237486502221360302994994030077027398515643899941",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "semiprime of certified primes",
+"n": "70521483585937928874585270858462690450173574741664718675973885300606890522807",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "semiprime of certified primes",
+"n": "47081842620123362260352924094999398938695499649777524434213807808882565809261",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "semiprime of certified primes",
+"n": "857985320104473817710778067627987249566305178044900622549380787834044399142089470202376517188087",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "semiprime of certified primes",
+"n": "1014444319661567481519691503794023542795191894602515982825601349250438827323782989066044714641367",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "semiprime of certified primes",
+"n": "17725410076239364679880681977378598362344963443261555340209061902110375217393476895657035106097659075096558553800949",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "semiprime of certified primes",
+"n": "17941073291468955258779250724805045162685737361533516237570670553301851680972523401604864457735970411705108929319059",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "semiprime of certified primes",
+"n": "10207262564994860934874312279654006629511162871774162694934275618313438363070128151007640992521310680908920720211983436979546096780927651311243045315196563",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "semiprime of certified primes",
+"n": "11108420206175217879519400405217153641384372846244087989230275419715050538023334106015654945499723469981825405835468050661771356652782233008433939024630063",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "semiprime of certified primes",
+"n": "3314832278518414564902934960732557307296758082514785285480571541203361318227561621720653799047336070720702551576539509944775022763875707621680910127207932124834456967868263780395028073251330961",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "semiprime of certified primes",
+"n": "1982975217254485669912878944336061483883613816152971809511851324601506800916395638398700093795974174484829363990419930290904177408973959025624148080612732539784998974342477182055112126573635081",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "semiprime of certified primes",
+"n": "1270750743000825721951468237610960957341495263769331187723302853689040423975818676463244080725269086295902151767307345156709292625253978957693054693440664333655960300571358553493534564504217285040202474601724254516960861629395706789",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "semiprime of certified primes",
+"n": "953304243898434828532080469303795078728946599400977944324720329275871841205307248184746282318971636521495689900462633850480497456103945940603264325425785683976807539551725385907580824118635788665944398515742295669981537757938896191",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "semiprime of certified primes",
+"n": "90974286283585492557887130371574284264812454414638109198489889223279717441564176961685884127945595389177478552457749698328639805388689585123797173085404593179498950414055184846257406374146926908354577501718858544128563165656091632475446075109129403863999435939738502217999066467617270765889624096166647683451",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "semiprime of certified primes",
+"n": "80591100304366226619969040693743786020583264087478243765023017013557844627817441235393257822679138426219236025913570963523895409152826937241479755914319804987708810293653058902382948385939876035470087312346285273957367902929987876548495372381378268188530815311003678508929317618366721042916667188738387088063",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "semiprime of certified primes",
+"n": "1753231752293290523613774894832337672421456210976275550165809328502269953988154506027020354723568564633074859719943138525601506873897174114656868297283025620840852942354896826969579517918613017397162999414278315590379173820278354298029359457433999739783760632015406853325285275049870074088065783698949518879486419482832444762457704186878192827956180900996205412985415295728736120790477339800147367324510734419132023966956976752272851392603004048442424790309167197",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "semiprime of certified primes",
+"n": "12200824806858904752264986769097794876792166200347653439796049567118940298180134001281642392091472668650778879853699677057316995150711216897091309636127944407884305832584572498123465010083366625860761126098405926086124024962222396604365253544822241463485295422421482326616712980443080321599721890524342311076912743131275053046564008387437512074320450178882374254517566221333715900851105772605827593271892796113936483660171941263957256282994730595124836037978394255868338330018966661402567584843514006065683531388831302101929247533401949292120632138654434753501419904168576131903783496320711234626515935757438516831821",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "semiprime of certified primes",
+"n": "2251329929885483120028839903722032492833764468956226983369446770976022331910041270183109899373919017270378975752734704649650571825191272822482940492960902133640668628630521993685572152302300497568972568244645880439244465200584489986800995758452650667687893023604561073952724934805971980263281472840469685053570454086418375719812316680625702336879691161634621524269877255193298757679877843177835334258468908616415904219013797787394371842979208613222334138166834727612482509090251896708242375987589734058129248513826709058726882774153650836718105993693560338267043484280599055482724710587138968789083215899846700309314285925852615774369794849592803975920798039718275312667296703002082508993488166055132986582716390082492814701477624387708218925472048888552280867352489803337995198317961498614873047079614149752742796180587520322785522019650420501051942162937008755468087854892424091610005955521051988760056942778563589040930459",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "semiprime of certified primes",
+"n": "530077374453370314257805066512297279550752305138395403702947982558919619253518323194028518354827420338950464265040495415993357106359503981939904568404289814114098254169668855352589613901806678533346986590455082305037773376143945668062513220292469514625202633881290804657937166858122231492941202778692739295826819577098826341492803784885454117051971028479650776797391262092718304064852385734397861608349707496258061999088893323973952722237005420664870119989938268763095642076950377920158471462202533042508917490015535574588401697789414993529861782960822115756072631146237878589495291111251357771434737775355868068233905882801104864720250069155581695895545474750230611210237064032722119209917475386206915741139325609652570535449009901273287984265930300296880598333560789216093981102700946736001032944830075773079303344236419354877514462705685703439754095803454206761264502972637872062944039490180657658697321496589012444748384245971414273564341747410567768383115797875719831002827588541703789966753107648441442399246215118351119545006361237337947536393653836105572899793479973499222204482882935735678766921557680449833508478706849464296219528071275933690922352177146335805014537230449618062630280289127037251720887119936962561725918039",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "twin-prime product p(p+2)",
+"n": "78483489021810882168694093583",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "twin-prime product p(p+2)",
+"n": "33570628273672565358611191823",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "twin-prime product p(p+2)",
+"n": "49776849100153907543635928063",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "twin-prime product p(p+2)",
+"n": "39219590371713469579651458563",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "twin-prime product p(p+2)",
+"n": "43249821672003184318803969023",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "twin-prime product p(p+2)",
+"n": "23170142268633413697890126399",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "twin-prime product p(p+2)",
+"n": "47981337554305253120986102499",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "twin-prime product p(p+2)",
+"n": "64026143079263785407462884963",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "twin-prime product p(p+2)",
+"n": "23699636961691673131112678399",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "twin-prime product p(p+2)",
+"n": "52986417529724265709145145599",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "twin-prime product p(p+2)",
+"n": "70228451414197873758446973503",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "twin-prime product p(p+2)",
+"n": "75178450502772397882013159999",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "Chernick Carmichael (6k+1)(12k+1)(18k+1)",
+"n": "1296005097246682578520326409",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "Chernick Carmichael (6k+1)(12k+1)(18k+1)",
+"n": "1296020999273417055788837041",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "Chernick Carmichael (6k+1)(12k+1)(18k+1)",
+"n": "1296040050772560916194345481",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "Chernick Carmichael (6k+1)(12k+1)(18k+1)",
+"n": "1296041256077765907975239089",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "Chernick Carmichael (6k+1)(12k+1)(18k+1)",
+"n": "1296047671424495440426706329",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "Chernick Carmichael (6k+1)(12k+1)(18k+1)",
+"n": "1296064001493518208229188649",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "Chernick Carmichael (6k+1)(12k+1)(18k+1)",
+"n": "1296066295490392784346245281",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "Chernick Carmichael (6k+1)(12k+1)(18k+1)",
+"n": "1296114897755278803919490281",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "Chernick Carmichael (6k+1)(12k+1)(18k+1)",
+"n": "1296161012707516138540996369",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "Chernick Carmichael (6k+1)(12k+1)(18k+1)",
+"n": "1296230964879005767193383441",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "prime square",
+"n": "105594889604779182208534539257870761071920575333249",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "prime cube",
+"n": "1085086476140455182703112256920653098132975586165476958886095667664347381057",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "prime square",
+"n": "287513060917353083200855537070668941038872972267249",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "prime cube",
+"n": "4875131867086663502528496572665694933356468263585987759744717260628794725943",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "prime square",
+"n": "106478400127602978123358127505095106381191417313289",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "prime cube",
+"n": "1098733270906090244949656096991130610394796712391174408149847447200412861413",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "prime square",
+"n": "314142125115266851692464206697402916659793302039521",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "prime cube",
+"n": "5567872298682863801316640177035241134465132182511614361763244602731067782319",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "prime square",
+"n": "440080991318160967985921455186235734938186267724254361",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "prime cube",
+"n": "291943570603606092456615617337052961101498434674558024396798989203239481177745859",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "prime square",
+"n": "1063347154745214461434601900903591592734953211037487081",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "prime cube",
+"n": "1096510033547152625762844909570220460521487398518950286605318311183156752905043979",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "Proth-form composite k*2^m+1",
+"n": "1632809286277038119937040351989926320179053125433270493558110291598591648780401533434354340035867182926116462261316878337",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "Proth-form composite k*2^m+1",
+"n": "36104123747081110249618631946515220069241219729088371008471041",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "Proth-form composite k*2^m+1",
+"n": "280179709279848282723363324661529164632303606296770110165722830926644146850192657793181561558827869929473",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "Proth-form composite k*2^m+1",
+"n": "210210703500578428531072396859248419283152089521324033",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "Proth-form composite k*2^m+1",
+"n": "146074962751373025380306657576040039018319977215276209471568847038334634608409182209",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "Proth-form composite k*2^m+1",
+"n": "9382058706601276493972075045819596324663671253988587438525588913696233904639641779175425",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "Proth-form composite k*2^m+1",
+"n": "109468903899865692941961256401152847642625",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "Proth-form composite k*2^m+1",
+"n": "8166720502818648048199917707933917963857796068138485948229688183614747128627201",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "Proth-form composite k*2^m+1",
+"n": "46718375199257017850583989601768761649093934647501033029680754891337834286640600755119414983042007041",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "Proth-form composite k*2^m+1",
+"n": "111105223500296389107246600060797188708052861301947722146579226642717833353494529",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "Proth-form composite k*2^m+1",
+"n": "151334841897866717369090917072533104865387190609191047572488193",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "Proth-form composite k*2^m+1",
+"n": "2775095006303098158906965568713530680985474845537422278657",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "Proth-form composite k*2^m+1",
+"n": "27898222280281230899133795809336960218742787167935277246141663680966539998385930241",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "Proth-form composite k*2^m+1",
+"n": "55009214401681472896291297717450108278646656323521970711481397090938968879398913",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "Proth-form composite k*2^m+1",
+"n": "449817488301386812826645416366263192579454345079579296818602334706470563926837745942529",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "Proth-form composite k*2^m+1",
+"n": "49100232967299090295606305901163682097239218191410610942420342588298058779988661895169",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "Proth-form composite k*2^m+1",
+"n": "28506424747905666511932812709430749210178495886714109316954960134110911842302166262964641171866921572907723579096649359687681",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "Proth-form composite k*2^m+1",
+"n": "17821718905531981159787148146554378884897624522917894931997178901028297037476515022425185366383842557952001",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "Proth-form composite k*2^m+1",
+"n": "5026366465567353312792183866449199105",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "Proth-form composite k*2^m+1",
+"n": "9217839023820086226480976390695889103945756168196554173843729172038142144806913",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "multiple of Selfridge value 5",
+"n": "51379687037967441819680965",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "multiple of Selfridge value 5",
+"n": "84781050494398965544724035",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "multiple of Selfridge value 5",
+"n": "51594185749850481123097585",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "multiple of Selfridge value 7",
+"n": "71931561853154418547553351",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "multiple of Selfridge value 7",
+"n": "118693470692158551762613649",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "multiple of Selfridge value 7",
+"n": "72231860049790673572336619",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "multiple of Selfridge value 11",
+"n": "113035311483528372003298123",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "multiple of Selfridge value 11",
+"n": "186518311087677724198392877",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "multiple of Selfridge value 11",
+"n": "113507208649671058470814687",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "multiple of Selfridge value 13",
+"n": "133587186298715348731170509",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "multiple of Selfridge value 13",
+"n": "220430731285437310416282491",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "multiple of Selfridge value 13",
+"n": "134144882949611250920053721",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "multiple of Selfridge value 17",
+"n": "174690935929089302186915281",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "multiple of Selfridge value 17",
+"n": "288255571680956482852061719",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "multiple of Selfridge value 17",
+"n": "175420231549491635818531789",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "multiple of Selfridge value 19",
+"n": "195242810744276278914787667",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "multiple of Selfridge value 19",
+"n": "322167991878716069069951333",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+},
+{
+"category": "multiple of Selfridge value 19",
+"n": "196057905849431828267770823",
+"strongLucas": false,
+"prime": false,
+"certainty": "deterministic"
+}
+],
+"small": [
+[
+1,
+false
+],
+[
+2,
+true
+],
+[
+3,
+true
+],
+[
+5,
+true
+],
+[
+7,
+true
+],
+[
+9,
+false
+],
+[
+11,
+true
+],
+[
+13,
+true
+],
+[
+15,
+false
+],
+[
+17,
+true
+],
+[
+19,
+true
+],
+[
+21,
+false
+],
+[
+23,
+true
+],
+[
+25,
+false
+],
+[
+27,
+false
+],
+[
+29,
+true
+],
+[
+31,
+true
+],
+[
+33,
+false
+],
+[
+35,
+false
+],
+[
+37,
+true
+],
+[
+39,
+false
+],
+[
+41,
+true
+],
+[
+43,
+true
+],
+[
+45,
+false
+],
+[
+47,
+true
+],
+[
+49,
+false
+],
+[
+51,
+false
+],
+[
+53,
+true
+],
+[
+55,
+false
+],
+[
+57,
+false
+],
+[
+59,
+true
+],
+[
+61,
+true
+],
+[
+63,
+false
+],
+[
+65,
+false
+],
+[
+67,
+true
+],
+[
+69,
+false
+],
+[
+71,
+true
+],
+[
+73,
+true
+],
+[
+75,
+false
+],
+[
+77,
+false
+],
+[
+79,
+true
+],
+[
+81,
+false
+],
+[
+83,
+true
+],
+[
+85,
+false
+],
+[
+87,
+false
+],
+[
+89,
+true
+],
+[
+91,
+false
+],
+[
+93,
+false
+],
+[
+95,
+false
+],
+[
+97,
+true
+],
+[
+99,
+false
+],
+[
+101,
+true
+],
+[
+103,
+true
+],
+[
+105,
+false
+],
+[
+107,
+true
+],
+[
+109,
+true
+],
+[
+111,
+false
+],
+[
+113,
+true
+],
+[
+115,
+false
+],
+[
+117,
+false
+],
+[
+119,
+false
+],
+[
+121,
+false
+],
+[
+123,
+false
+],
+[
+125,
+false
+],
+[
+127,
+true
+],
+[
+129,
+false
+],
+[
+131,
+true
+],
+[
+133,
+false
+],
+[
+135,
+false
+],
+[
+137,
+true
+],
+[
+139,
+true
+],
+[
+141,
+false
+],
+[
+143,
+false
+],
+[
+145,
+false
+],
+[
+147,
+false
+],
+[
+149,
+true
+],
+[
+151,
+true
+],
+[
+153,
+false
+],
+[
+155,
+false
+],
+[
+157,
+true
+],
+[
+159,
+false
+],
+[
+161,
+false
+],
+[
+163,
+true
+],
+[
+165,
+false
+],
+[
+167,
+true
+],
+[
+169,
+false
+],
+[
+171,
+false
+],
+[
+173,
+true
+],
+[
+175,
+false
+],
+[
+177,
+false
+],
+[
+179,
+true
+],
+[
+181,
+true
+],
+[
+183,
+false
+],
+[
+185,
+false
+],
+[
+187,
+false
+],
+[
+189,
+false
+],
+[
+191,
+true
+],
+[
+193,
+true
+],
+[
+195,
+false
+],
+[
+197,
+true
+],
+[
+199,
+true
+],
+[
+201,
+false
+],
+[
+203,
+false
+],
+[
+205,
+false
+],
+[
+207,
+false
+],
+[
+209,
+false
+],
+[
+211,
+true
+],
+[
+213,
+false
+],
+[
+215,
+false
+],
+[
+217,
+false
+],
+[
+219,
+false
+],
+[
+221,
+false
+],
+[
+223,
+true
+],
+[
+225,
+false
+],
+[
+227,
+true
+],
+[
+229,
+true
+],
+[
+231,
+false
+],
+[
+233,
+true
+],
+[
+235,
+false
+],
+[
+237,
+false
+],
+[
+239,
+true
+],
+[
+241,
+true
+],
+[
+243,
+false
+],
+[
+245,
+false
+],
+[
+247,
+false
+],
+[
+249,
+false
+],
+[
+251,
+true
+],
+[
+253,
+false
+],
+[
+255,
+false
+],
+[
+257,
+true
+],
+[
+259,
+false
+],
+[
+261,
+false
+],
+[
+263,
+true
+],
+[
+265,
+false
+],
+[
+267,
+false
+],
+[
+269,
+true
+],
+[
+271,
+true
+],
+[
+273,
+false
+],
+[
+275,
+false
+],
+[
+277,
+true
+],
+[
+279,
+false
+],
+[
+281,
+true
+],
+[
+283,
+true
+],
+[
+285,
+false
+],
+[
+287,
+false
+],
+[
+289,
+false
+],
+[
+291,
+false
+],
+[
+293,
+true
+],
+[
+295,
+false
+],
+[
+297,
+false
+],
+[
+299,
+false
+],
+[
+301,
+false
+],
+[
+303,
+false
+],
+[
+305,
+false
+],
+[
+307,
+true
+],
+[
+309,
+false
+],
+[
+311,
+true
+],
+[
+313,
+true
+],
+[
+315,
+false
+],
+[
+317,
+true
+],
+[
+319,
+false
+],
+[
+321,
+false
+],
+[
+323,
+false
+],
+[
+325,
+false
+],
+[
+327,
+false
+],
+[
+329,
+false
+],
+[
+331,
+true
+],
+[
+333,
+false
+],
+[
+335,
+false
+],
+[
+337,
+true
+],
+[
+339,
+false
+],
+[
+341,
+false
+],
+[
+343,
+false
+],
+[
+345,
+false
+],
+[
+347,
+true
+],
+[
+349,
+true
+],
+[
+351,
+false
+],
+[
+353,
+true
+],
+[
+355,
+false
+],
+[
+357,
+false
+],
+[
+359,
+true
+],
+[
+361,
+false
+],
+[
+363,
+false
+],
+[
+365,
+false
+],
+[
+367,
+true
+],
+[
+369,
+false
+],
+[
+371,
+false
+],
+[
+373,
+true
+],
+[
+375,
+false
+],
+[
+377,
+false
+],
+[
+379,
+true
+],
+[
+381,
+false
+],
+[
+383,
+true
+],
+[
+385,
+false
+],
+[
+387,
+false
+],
+[
+389,
+true
+],
+[
+391,
+false
+],
+[
+393,
+false
+],
+[
+395,
+false
+],
+[
+397,
+true
+],
+[
+399,
+false
+],
+[
+401,
+true
+],
+[
+403,
+false
+],
+[
+405,
+false
+],
+[
+407,
+false
+],
+[
+409,
+true
+],
+[
+411,
+false
+],
+[
+413,
+false
+],
+[
+415,
+false
+],
+[
+417,
+false
+],
+[
+419,
+true
+],
+[
+421,
+true
+],
+[
+423,
+false
+],
+[
+425,
+false
+],
+[
+427,
+false
+],
+[
+429,
+false
+],
+[
+431,
+true
+],
+[
+433,
+true
+],
+[
+435,
+false
+],
+[
+437,
+false
+],
+[
+439,
+true
+],
+[
+441,
+false
+],
+[
+443,
+true
+],
+[
+445,
+false
+],
+[
+447,
+false
+],
+[
+449,
+true
+],
+[
+451,
+false
+],
+[
+453,
+false
+],
+[
+455,
+false
+],
+[
+457,
+true
+],
+[
+459,
+false
+],
+[
+461,
+true
+],
+[
+463,
+true
+],
+[
+465,
+false
+],
+[
+467,
+true
+],
+[
+469,
+false
+],
+[
+471,
+false
+],
+[
+473,
+false
+],
+[
+475,
+false
+],
+[
+477,
+false
+],
+[
+479,
+true
+],
+[
+481,
+false
+],
+[
+483,
+false
+],
+[
+485,
+false
+],
+[
+487,
+true
+],
+[
+489,
+false
+],
+[
+491,
+true
+],
+[
+493,
+false
+],
+[
+495,
+false
+],
+[
+497,
+false
+],
+[
+499,
+true
+],
+[
+501,
+false
+],
+[
+503,
+true
+],
+[
+505,
+false
+],
+[
+507,
+false
+],
+[
+509,
+true
+],
+[
+511,
+false
+],
+[
+513,
+false
+],
+[
+515,
+false
+],
+[
+517,
+false
+],
+[
+519,
+false
+],
+[
+521,
+true
+],
+[
+523,
+true
+],
+[
+525,
+false
+],
+[
+527,
+false
+],
+[
+529,
+false
+],
+[
+531,
+false
+],
+[
+533,
+false
+],
+[
+535,
+false
+],
+[
+537,
+false
+],
+[
+539,
+false
+],
+[
+541,
+true
+],
+[
+543,
+false
+],
+[
+545,
+false
+],
+[
+547,
+true
+],
+[
+549,
+false
+],
+[
+551,
+false
+],
+[
+553,
+false
+],
+[
+555,
+false
+],
+[
+557,
+true
+],
+[
+559,
+false
+],
+[
+561,
+false
+],
+[
+563,
+true
+],
+[
+565,
+false
+],
+[
+567,
+false
+],
+[
+569,
+true
+],
+[
+571,
+true
+],
+[
+573,
+false
+],
+[
+575,
+false
+],
+[
+577,
+true
+],
+[
+579,
+false
+],
+[
+581,
+false
+],
+[
+583,
+false
+],
+[
+585,
+false
+],
+[
+587,
+true
+],
+[
+589,
+false
+],
+[
+591,
+false
+],
+[
+593,
+true
+],
+[
+595,
+false
+],
+[
+597,
+false
+],
+[
+599,
+true
+],
+[
+601,
+true
+],
+[
+603,
+false
+],
+[
+605,
+false
+],
+[
+607,
+true
+],
+[
+609,
+false
+],
+[
+611,
+false
+],
+[
+613,
+true
+],
+[
+615,
+false
+],
+[
+617,
+true
+],
+[
+619,
+true
+],
+[
+621,
+false
+],
+[
+623,
+false
+],
+[
+625,
+false
+],
+[
+627,
+false
+],
+[
+629,
+false
+],
+[
+631,
+true
+],
+[
+633,
+false
+],
+[
+635,
+false
+],
+[
+637,
+false
+],
+[
+639,
+false
+],
+[
+641,
+true
+],
+[
+643,
+true
+],
+[
+645,
+false
+],
+[
+647,
+true
+],
+[
+649,
+false
+],
+[
+651,
+false
+],
+[
+653,
+true
+],
+[
+655,
+false
+],
+[
+657,
+false
+],
+[
+659,
+true
+],
+[
+661,
+true
+],
+[
+663,
+false
+],
+[
+665,
+false
+],
+[
+667,
+false
+],
+[
+669,
+false
+],
+[
+671,
+false
+],
+[
+673,
+true
+],
+[
+675,
+false
+],
+[
+677,
+true
+],
+[
+679,
+false
+],
+[
+681,
+false
+],
+[
+683,
+true
+],
+[
+685,
+false
+],
+[
+687,
+false
+],
+[
+689,
+false
+],
+[
+691,
+true
+],
+[
+693,
+false
+],
+[
+695,
+false
+],
+[
+697,
+false
+],
+[
+699,
+false
+],
+[
+701,
+true
+],
+[
+703,
+false
+],
+[
+705,
+false
+],
+[
+707,
+false
+],
+[
+709,
+true
+],
+[
+711,
+false
+],
+[
+713,
+false
+],
+[
+715,
+false
+],
+[
+717,
+false
+],
+[
+719,
+true
+],
+[
+721,
+false
+],
+[
+723,
+false
+],
+[
+725,
+false
+],
+[
+727,
+true
+],
+[
+729,
+false
+],
+[
+731,
+false
+],
+[
+733,
+true
+],
+[
+735,
+false
+],
+[
+737,
+false
+],
+[
+739,
+true
+],
+[
+741,
+false
+],
+[
+743,
+true
+],
+[
+745,
+false
+],
+[
+747,
+false
+],
+[
+749,
+false
+],
+[
+751,
+true
+],
+[
+753,
+false
+],
+[
+755,
+false
+],
+[
+757,
+true
+],
+[
+759,
+false
+],
+[
+761,
+true
+],
+[
+763,
+false
+],
+[
+765,
+false
+],
+[
+767,
+false
+],
+[
+769,
+true
+],
+[
+771,
+false
+],
+[
+773,
+true
+],
+[
+775,
+false
+],
+[
+777,
+false
+],
+[
+779,
+false
+],
+[
+781,
+false
+],
+[
+783,
+false
+],
+[
+785,
+false
+],
+[
+787,
+true
+],
+[
+789,
+false
+],
+[
+791,
+false
+],
+[
+793,
+false
+],
+[
+795,
+false
+],
+[
+797,
+true
+],
+[
+799,
+false
+],
+[
+801,
+false
+],
+[
+803,
+false
+],
+[
+805,
+false
+],
+[
+807,
+false
+],
+[
+809,
+true
+],
+[
+811,
+true
+],
+[
+813,
+false
+],
+[
+815,
+false
+],
+[
+817,
+false
+],
+[
+819,
+false
+],
+[
+821,
+true
+],
+[
+823,
+true
+],
+[
+825,
+false
+],
+[
+827,
+true
+],
+[
+829,
+true
+],
+[
+831,
+false
+],
+[
+833,
+false
+],
+[
+835,
+false
+],
+[
+837,
+false
+],
+[
+839,
+true
+],
+[
+841,
+false
+],
+[
+843,
+false
+],
+[
+845,
+false
+],
+[
+847,
+false
+],
+[
+849,
+false
+],
+[
+851,
+false
+],
+[
+853,
+true
+],
+[
+855,
+false
+],
+[
+857,
+true
+],
+[
+859,
+true
+],
+[
+861,
+false
+],
+[
+863,
+true
+],
+[
+865,
+false
+],
+[
+867,
+false
+],
+[
+869,
+false
+],
+[
+871,
+false
+],
+[
+873,
+false
+],
+[
+875,
+false
+],
+[
+877,
+true
+],
+[
+879,
+false
+],
+[
+881,
+true
+],
+[
+883,
+true
+],
+[
+885,
+false
+],
+[
+887,
+true
+],
+[
+889,
+false
+],
+[
+891,
+false
+],
+[
+893,
+false
+],
+[
+895,
+false
+],
+[
+897,
+false
+],
+[
+899,
+false
+],
+[
+901,
+false
+],
+[
+903,
+false
+],
+[
+905,
+false
+],
+[
+907,
+true
+],
+[
+909,
+false
+],
+[
+911,
+true
+],
+[
+913,
+false
+],
+[
+915,
+false
+],
+[
+917,
+false
+],
+[
+919,
+true
+],
+[
+921,
+false
+],
+[
+923,
+false
+],
+[
+925,
+false
+],
+[
+927,
+false
+],
+[
+929,
+true
+],
+[
+931,
+false
+],
+[
+933,
+false
+],
+[
+935,
+false
+],
+[
+937,
+true
+],
+[
+939,
+false
+],
+[
+941,
+true
+],
+[
+943,
+false
+],
+[
+945,
+false
+],
+[
+947,
+true
+],
+[
+949,
+false
+],
+[
+951,
+false
+],
+[
+953,
+true
+],
+[
+955,
+false
+],
+[
+957,
+false
+],
+[
+959,
+false
+],
+[
+961,
+false
+],
+[
+963,
+false
+],
+[
+965,
+false
+],
+[
+967,
+true
+],
+[
+969,
+false
+],
+[
+971,
+true
+],
+[
+973,
+false
+],
+[
+975,
+false
+],
+[
+977,
+true
+],
+[
+979,
+false
+],
+[
+981,
+false
+],
+[
+983,
+true
+],
+[
+985,
+false
+],
+[
+987,
+false
+],
+[
+989,
+false
+],
+[
+991,
+true
+],
+[
+993,
+false
+],
+[
+995,
+false
+],
+[
+997,
+true
+],
+[
+999,
+false
+],
+[
+1001,
+false
+],
+[
+1003,
+false
+],
+[
+1005,
+false
+],
+[
+1007,
+false
+],
+[
+1009,
+true
+],
+[
+1011,
+false
+],
+[
+1013,
+true
+],
+[
+1015,
+false
+],
+[
+1017,
+false
+],
+[
+1019,
+true
+],
+[
+1021,
+true
+],
+[
+1023,
+false
+],
+[
+1025,
+false
+],
+[
+1027,
+false
+],
+[
+1029,
+false
+],
+[
+1031,
+true
+],
+[
+1033,
+true
+],
+[
+1035,
+false
+],
+[
+1037,
+false
+],
+[
+1039,
+true
+],
+[
+1041,
+false
+],
+[
+1043,
+false
+],
+[
+1045,
+false
+],
+[
+1047,
+false
+],
+[
+1049,
+true
+],
+[
+1051,
+true
+],
+[
+1053,
+false
+],
+[
+1055,
+false
+],
+[
+1057,
+false
+],
+[
+1059,
+false
+],
+[
+1061,
+true
+],
+[
+1063,
+true
+],
+[
+1065,
+false
+],
+[
+1067,
+false
+],
+[
+1069,
+true
+],
+[
+1071,
+false
+],
+[
+1073,
+false
+],
+[
+1075,
+false
+],
+[
+1077,
+false
+],
+[
+1079,
+false
+],
+[
+1081,
+false
+],
+[
+1083,
+false
+],
+[
+1085,
+false
+],
+[
+1087,
+true
+],
+[
+1089,
+false
+],
+[
+1091,
+true
+],
+[
+1093,
+true
+],
+[
+1095,
+false
+],
+[
+1097,
+true
+],
+[
+1099,
+false
+],
+[
+1101,
+false
+],
+[
+1103,
+true
+],
+[
+1105,
+false
+],
+[
+1107,
+false
+],
+[
+1109,
+true
+],
+[
+1111,
+false
+],
+[
+1113,
+false
+],
+[
+1115,
+false
+],
+[
+1117,
+true
+],
+[
+1119,
+false
+],
+[
+1121,
+false
+],
+[
+1123,
+true
+],
+[
+1125,
+false
+],
+[
+1127,
+false
+],
+[
+1129,
+true
+],
+[
+1131,
+false
+],
+[
+1133,
+false
+],
+[
+1135,
+false
+],
+[
+1137,
+false
+],
+[
+1139,
+false
+],
+[
+1141,
+false
+],
+[
+1143,
+false
+],
+[
+1145,
+false
+],
+[
+1147,
+false
+],
+[
+1149,
+false
+],
+[
+1151,
+true
+],
+[
+1153,
+true
+],
+[
+1155,
+false
+],
+[
+1157,
+false
+],
+[
+1159,
+false
+],
+[
+1161,
+false
+],
+[
+1163,
+true
+],
+[
+1165,
+false
+],
+[
+1167,
+false
+],
+[
+1169,
+false
+],
+[
+1171,
+true
+],
+[
+1173,
+false
+],
+[
+1175,
+false
+],
+[
+1177,
+false
+],
+[
+1179,
+false
+],
+[
+1181,
+true
+],
+[
+1183,
+false
+],
+[
+1185,
+false
+],
+[
+1187,
+true
+],
+[
+1189,
+false
+],
+[
+1191,
+false
+],
+[
+1193,
+true
+],
+[
+1195,
+false
+],
+[
+1197,
+false
+],
+[
+1199,
+false
+],
+[
+1201,
+true
+],
+[
+1203,
+false
+],
+[
+1205,
+false
+],
+[
+1207,
+false
+],
+[
+1209,
+false
+],
+[
+1211,
+false
+],
+[
+1213,
+true
+],
+[
+1215,
+false
+],
+[
+1217,
+true
+],
+[
+1219,
+false
+],
+[
+1221,
+false
+],
+[
+1223,
+true
+],
+[
+1225,
+false
+],
+[
+1227,
+false
+],
+[
+1229,
+true
+],
+[
+1231,
+true
+],
+[
+1233,
+false
+],
+[
+1235,
+false
+],
+[
+1237,
+true
+],
+[
+1239,
+false
+],
+[
+1241,
+false
+],
+[
+1243,
+false
+],
+[
+1245,
+false
+],
+[
+1247,
+false
+],
+[
+1249,
+true
+],
+[
+1251,
+false
+],
+[
+1253,
+false
+],
+[
+1255,
+false
+],
+[
+1257,
+false
+],
+[
+1259,
+true
+],
+[
+1261,
+false
+],
+[
+1263,
+false
+],
+[
+1265,
+false
+],
+[
+1267,
+false
+],
+[
+1269,
+false
+],
+[
+1271,
+false
+],
+[
+1273,
+false
+],
+[
+1275,
+false
+],
+[
+1277,
+true
+],
+[
+1279,
+true
+],
+[
+1281,
+false
+],
+[
+1283,
+true
+],
+[
+1285,
+false
+],
+[
+1287,
+false
+],
+[
+1289,
+true
+],
+[
+1291,
+true
+],
+[
+1293,
+false
+],
+[
+1295,
+false
+],
+[
+1297,
+true
+],
+[
+1299,
+false
+],
+[
+1301,
+true
+],
+[
+1303,
+true
+],
+[
+1305,
+false
+],
+[
+1307,
+true
+],
+[
+1309,
+false
+],
+[
+1311,
+false
+],
+[
+1313,
+false
+],
+[
+1315,
+false
+],
+[
+1317,
+false
+],
+[
+1319,
+true
+],
+[
+1321,
+true
+],
+[
+1323,
+false
+],
+[
+1325,
+false
+],
+[
+1327,
+true
+],
+[
+1329,
+false
+],
+[
+1331,
+false
+],
+[
+1333,
+false
+],
+[
+1335,
+false
+],
+[
+1337,
+false
+],
+[
+1339,
+false
+],
+[
+1341,
+false
+],
+[
+1343,
+false
+],
+[
+1345,
+false
+],
+[
+1347,
+false
+],
+[
+1349,
+false
+],
+[
+1351,
+false
+],
+[
+1353,
+false
+],
+[
+1355,
+false
+],
+[
+1357,
+false
+],
+[
+1359,
+false
+],
+[
+1361,
+true
+],
+[
+1363,
+false
+],
+[
+1365,
+false
+],
+[
+1367,
+true
+],
+[
+1369,
+false
+],
+[
+1371,
+false
+],
+[
+1373,
+true
+],
+[
+1375,
+false
+],
+[
+1377,
+false
+],
+[
+1379,
+false
+],
+[
+1381,
+true
+],
+[
+1383,
+false
+],
+[
+1385,
+false
+],
+[
+1387,
+false
+],
+[
+1389,
+false
+],
+[
+1391,
+false
+],
+[
+1393,
+false
+],
+[
+1395,
+false
+],
+[
+1397,
+false
+],
+[
+1399,
+true
+],
+[
+1401,
+false
+],
+[
+1403,
+false
+],
+[
+1405,
+false
+],
+[
+1407,
+false
+],
+[
+1409,
+true
+],
+[
+1411,
+false
+],
+[
+1413,
+false
+],
+[
+1415,
+false
+],
+[
+1417,
+false
+],
+[
+1419,
+false
+],
+[
+1421,
+false
+],
+[
+1423,
+true
+],
+[
+1425,
+false
+],
+[
+1427,
+true
+],
+[
+1429,
+true
+],
+[
+1431,
+false
+],
+[
+1433,
+true
+],
+[
+1435,
+false
+],
+[
+1437,
+false
+],
+[
+1439,
+true
+],
+[
+1441,
+false
+],
+[
+1443,
+false
+],
+[
+1445,
+false
+],
+[
+1447,
+true
+],
+[
+1449,
+false
+],
+[
+1451,
+true
+],
+[
+1453,
+true
+],
+[
+1455,
+false
+],
+[
+1457,
+false
+],
+[
+1459,
+true
+],
+[
+1461,
+false
+],
+[
+1463,
+false
+],
+[
+1465,
+false
+],
+[
+1467,
+false
+],
+[
+1469,
+false
+],
+[
+1471,
+true
+],
+[
+1473,
+false
+],
+[
+1475,
+false
+],
+[
+1477,
+false
+],
+[
+1479,
+false
+],
+[
+1481,
+true
+],
+[
+1483,
+true
+],
+[
+1485,
+false
+],
+[
+1487,
+true
+],
+[
+1489,
+true
+],
+[
+1491,
+false
+],
+[
+1493,
+true
+],
+[
+1495,
+false
+],
+[
+1497,
+false
+],
+[
+1499,
+true
+],
+[
+1501,
+false
+],
+[
+1503,
+false
+],
+[
+1505,
+false
+],
+[
+1507,
+false
+],
+[
+1509,
+false
+],
+[
+1511,
+true
+],
+[
+1513,
+false
+],
+[
+1515,
+false
+],
+[
+1517,
+false
+],
+[
+1519,
+false
+],
+[
+1521,
+false
+],
+[
+1523,
+true
+],
+[
+1525,
+false
+],
+[
+1527,
+false
+],
+[
+1529,
+false
+],
+[
+1531,
+true
+],
+[
+1533,
+false
+],
+[
+1535,
+false
+],
+[
+1537,
+false
+],
+[
+1539,
+false
+],
+[
+1541,
+false
+],
+[
+1543,
+true
+],
+[
+1545,
+false
+],
+[
+1547,
+false
+],
+[
+1549,
+true
+],
+[
+1551,
+false
+],
+[
+1553,
+true
+],
+[
+1555,
+false
+],
+[
+1557,
+false
+],
+[
+1559,
+true
+],
+[
+1561,
+false
+],
+[
+1563,
+false
+],
+[
+1565,
+false
+],
+[
+1567,
+true
+],
+[
+1569,
+false
+],
+[
+1571,
+true
+],
+[
+1573,
+false
+],
+[
+1575,
+false
+],
+[
+1577,
+false
+],
+[
+1579,
+true
+],
+[
+1581,
+false
+],
+[
+1583,
+true
+],
+[
+1585,
+false
+],
+[
+1587,
+false
+],
+[
+1589,
+false
+],
+[
+1591,
+false
+],
+[
+1593,
+false
+],
+[
+1595,
+false
+],
+[
+1597,
+true
+],
+[
+1599,
+false
+],
+[
+1601,
+true
+],
+[
+1603,
+false
+],
+[
+1605,
+false
+],
+[
+1607,
+true
+],
+[
+1609,
+true
+],
+[
+1611,
+false
+],
+[
+1613,
+true
+],
+[
+1615,
+false
+],
+[
+1617,
+false
+],
+[
+1619,
+true
+],
+[
+1621,
+true
+],
+[
+1623,
+false
+],
+[
+1625,
+false
+],
+[
+1627,
+true
+],
+[
+1629,
+false
+],
+[
+1631,
+false
+],
+[
+1633,
+false
+],
+[
+1635,
+false
+],
+[
+1637,
+true
+],
+[
+1639,
+false
+],
+[
+1641,
+false
+],
+[
+1643,
+false
+],
+[
+1645,
+false
+],
+[
+1647,
+false
+],
+[
+1649,
+false
+],
+[
+1651,
+false
+],
+[
+1653,
+false
+],
+[
+1655,
+false
+],
+[
+1657,
+true
+],
+[
+1659,
+false
+],
+[
+1661,
+false
+],
+[
+1663,
+true
+],
+[
+1665,
+false
+],
+[
+1667,
+true
+],
+[
+1669,
+true
+],
+[
+1671,
+false
+],
+[
+1673,
+false
+],
+[
+1675,
+false
+],
+[
+1677,
+false
+],
+[
+1679,
+false
+],
+[
+1681,
+false
+],
+[
+1683,
+false
+],
+[
+1685,
+false
+],
+[
+1687,
+false
+],
+[
+1689,
+false
+],
+[
+1691,
+false
+],
+[
+1693,
+true
+],
+[
+1695,
+false
+],
+[
+1697,
+true
+],
+[
+1699,
+true
+],
+[
+1701,
+false
+],
+[
+1703,
+false
+],
+[
+1705,
+false
+],
+[
+1707,
+false
+],
+[
+1709,
+true
+],
+[
+1711,
+false
+],
+[
+1713,
+false
+],
+[
+1715,
+false
+],
+[
+1717,
+false
+],
+[
+1719,
+false
+],
+[
+1721,
+true
+],
+[
+1723,
+true
+],
+[
+1725,
+false
+],
+[
+1727,
+false
+],
+[
+1729,
+false
+],
+[
+1731,
+false
+],
+[
+1733,
+true
+],
+[
+1735,
+false
+],
+[
+1737,
+false
+],
+[
+1739,
+false
+],
+[
+1741,
+true
+],
+[
+1743,
+false
+],
+[
+1745,
+false
+],
+[
+1747,
+true
+],
+[
+1749,
+false
+],
+[
+1751,
+false
+],
+[
+1753,
+true
+],
+[
+1755,
+false
+],
+[
+1757,
+false
+],
+[
+1759,
+true
+],
+[
+1761,
+false
+],
+[
+1763,
+false
+],
+[
+1765,
+false
+],
+[
+1767,
+false
+],
+[
+1769,
+false
+],
+[
+1771,
+false
+],
+[
+1773,
+false
+],
+[
+1775,
+false
+],
+[
+1777,
+true
+],
+[
+1779,
+false
+],
+[
+1781,
+false
+],
+[
+1783,
+true
+],
+[
+1785,
+false
+],
+[
+1787,
+true
+],
+[
+1789,
+true
+],
+[
+1791,
+false
+],
+[
+1793,
+false
+],
+[
+1795,
+false
+],
+[
+1797,
+false
+],
+[
+1799,
+false
+],
+[
+1801,
+true
+],
+[
+1803,
+false
+],
+[
+1805,
+false
+],
+[
+1807,
+false
+],
+[
+1809,
+false
+],
+[
+1811,
+true
+],
+[
+1813,
+false
+],
+[
+1815,
+false
+],
+[
+1817,
+false
+],
+[
+1819,
+false
+],
+[
+1821,
+false
+],
+[
+1823,
+true
+],
+[
+1825,
+false
+],
+[
+1827,
+false
+],
+[
+1829,
+false
+],
+[
+1831,
+true
+],
+[
+1833,
+false
+],
+[
+1835,
+false
+],
+[
+1837,
+false
+],
+[
+1839,
+false
+],
+[
+1841,
+false
+],
+[
+1843,
+false
+],
+[
+1845,
+false
+],
+[
+1847,
+true
+],
+[
+1849,
+false
+],
+[
+1851,
+false
+],
+[
+1853,
+false
+],
+[
+1855,
+false
+],
+[
+1857,
+false
+],
+[
+1859,
+false
+],
+[
+1861,
+true
+],
+[
+1863,
+false
+],
+[
+1865,
+false
+],
+[
+1867,
+true
+],
+[
+1869,
+false
+],
+[
+1871,
+true
+],
+[
+1873,
+true
+],
+[
+1875,
+false
+],
+[
+1877,
+true
+],
+[
+1879,
+true
+],
+[
+1881,
+false
+],
+[
+1883,
+false
+],
+[
+1885,
+false
+],
+[
+1887,
+false
+],
+[
+1889,
+true
+],
+[
+1891,
+false
+],
+[
+1893,
+false
+],
+[
+1895,
+false
+],
+[
+1897,
+false
+],
+[
+1899,
+false
+],
+[
+1901,
+true
+],
+[
+1903,
+false
+],
+[
+1905,
+false
+],
+[
+1907,
+true
+],
+[
+1909,
+false
+],
+[
+1911,
+false
+],
+[
+1913,
+true
+],
+[
+1915,
+false
+],
+[
+1917,
+false
+],
+[
+1919,
+false
+],
+[
+1921,
+false
+],
+[
+1923,
+false
+],
+[
+1925,
+false
+],
+[
+1927,
+false
+],
+[
+1929,
+false
+],
+[
+1931,
+true
+],
+[
+1933,
+true
+],
+[
+1935,
+false
+],
+[
+1937,
+false
+],
+[
+1939,
+false
+],
+[
+1941,
+false
+],
+[
+1943,
+false
+],
+[
+1945,
+false
+],
+[
+1947,
+false
+],
+[
+1949,
+true
+],
+[
+1951,
+true
+],
+[
+1953,
+false
+],
+[
+1955,
+false
+],
+[
+1957,
+false
+],
+[
+1959,
+false
+],
+[
+1961,
+false
+],
+[
+1963,
+false
+],
+[
+1965,
+false
+],
+[
+1967,
+false
+],
+[
+1969,
+false
+],
+[
+1971,
+false
+],
+[
+1973,
+true
+],
+[
+1975,
+false
+],
+[
+1977,
+false
+],
+[
+1979,
+true
+],
+[
+1981,
+false
+],
+[
+1983,
+false
+],
+[
+1985,
+false
+],
+[
+1987,
+true
+],
+[
+1989,
+false
+],
+[
+1991,
+false
+],
+[
+1993,
+true
+],
+[
+1995,
+false
+],
+[
+1997,
+true
+],
+[
+1999,
+true
+]
+]
+}

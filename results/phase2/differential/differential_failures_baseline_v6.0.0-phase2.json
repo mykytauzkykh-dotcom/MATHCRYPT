@@ -1,0 +1,385 @@
+{
+ "label": "baseline_v6.0.0-phase2",
+ "seed": 20261128,
+ "quick": false,
+ "properties": 20,
+ "cases": 2126334,
+ "failing_cases": 15102,
+ "seconds": 42.3,
+ "node": "v22.23.5",
+ "python": "3.13.18",
+ "failures": [
+  {
+   "property": "modpow rejects invalid input (e<0 or m<=0) instead of a silent wrong value",
+   "failures": 4,
+   "cases": 5,
+   "examples": [
+    {
+     "args": [
+      "3",
+      "-1",
+      "7"
+     ],
+     "got": {
+      "ok": true,
+      "v": "1"
+     },
+     "why": "returned 1"
+    },
+    {
+     "args": [
+      "2",
+      "-5",
+      "11"
+     ],
+     "got": {
+      "ok": true,
+      "v": "1"
+     },
+     "why": "returned 1"
+    },
+    {
+     "args": [
+      "5",
+      "-1",
+      "1"
+     ],
+     "got": {
+      "ok": true,
+      "v": "0"
+     },
+     "why": "returned 0"
+    },
+    {
+     "args": [
+      "3",
+      "4",
+      "-7"
+     ],
+     "got": {
+      "ok": true,
+      "v": "4"
+     },
+     "why": "returned 4"
+    }
+   ]
+  },
+  {
+   "property": "isPrime rejects psi_1..psi_13 (smallest strong pseudoprimes to first m prime bases)",
+   "failures": 2,
+   "cases": 10,
+   "examples": [
+    {
+     "args": [
+      "318665857834031151167461"
+     ],
+     "got": {
+      "ok": true,
+      "v": true
+     },
+     "why": "claimed prime"
+    },
+    {
+     "args": [
+      "3317044064679887385961981"
+     ],
+     "got": {
+      "ok": true,
+      "v": true
+     },
+     "why": "claimed prime"
+    }
+   ]
+  },
+  {
+   "property": "primality(n): prime verdict is \"deterministic\" iff n < psi_13 (else \"probable\"); composite verdicts are certain",
+   "failures": 8,
+   "cases": 8,
+   "examples": [
+    {
+     "args": [
+      "2305843009213693951",
+      "True"
+     ],
+     "got": {
+      "ok": true,
+      "v": null
+     },
+     "why": "primality() API missing"
+    },
+    {
+     "args": [
+      "318665857834031151167459",
+      "None"
+     ],
+     "got": {
+      "ok": true,
+      "v": null
+     },
+     "why": "primality() API missing"
+    },
+    {
+     "args": [
+      "3317044064679887385961981",
+      "False"
+     ],
+     "got": {
+      "ok": true,
+      "v": null
+     },
+     "why": "primality() API missing"
+    },
+    {
+     "args": [
+      "3317044064679887385961983",
+      "False"
+     ],
+     "got": {
+      "ok": true,
+      "v": null
+     },
+     "why": "primality() API missing"
+    },
+    {
+     "args": [
+      "618970019642690137449562111",
+      "True"
+     ],
+     "got": {
+      "ok": true,
+      "v": null
+     },
+     "why": "primality() API missing"
+    }
+   ]
+  },
+  {
+   "property": "isqrt(n) == math.isqrt(n), including n > 2^1024",
+   "failures": 86,
+   "cases": 358,
+   "examples": [
+    {
+     "args": [
+      "270980055001503974948073936465443743300637849780940364823892270237554848484967611565691776825602216412512748725772058433753164749843520344741673069875502924835325295266554929665474484972711040003543143161063410093891712454213711634181530631672623155533650862324869621545826581294984157896066189899007582622894"
+     ],
+     "got": {
+      "ok": false,
+      "err": "RangeError: The number Infinity cannot be converted to a BigInt because it is not an integer"
+     },
+     "why": {
+      "ok": false,
+      "err": "RangeError: The number Infinity cannot be converted to a BigInt because it is not an integer"
+     }
+    },
+    {
+     "args": [
+      "309702579400280626479422821058452448738764447534062563829547165881989627559988093384984429420438660092392419660525469871646846648673352799718766817098036699828632521766852267998644667533658956419493761899683828599527288731225764218904273743998072289412428090567420404692144289810131678652171748806751946258230"
+     ],
+     "got": {
+      "ok": false,
+      "err": "RangeError: The number Infinity cannot be converted to a BigInt because it is not an integer"
+     },
+     "why": {
+      "ok": false,
+      "err": "RangeError: The number Infinity cannot be converted to a BigInt because it is not an integer"
+     }
+    },
+    {
+     "args": [
+      "306177026709730129096642688673199759521691531346085677830747729379060350229908609186880573524708056988087988573810144879457944479905975741562807905079663459521529931380935465754482558128965602678958906558030058587607706113084088972471057939193929030406148356678652057145253779394671699527892779571614091742655"
+     ],
+     "got": {
+      "ok": false,
+      "err": "RangeError: The number Infinity cannot be converted to a BigInt because it is not an integer"
+     },
+     "why": {
+      "ok": false,
+      "err": "RangeError: The number Infinity cannot be converted to a BigInt because it is not an integer"
+     }
+    },
+    {
+     "args": [
+      "208186475033045268514481530521053225718604314544641685829520573617667579887379368471244856712078881577067378699582304640474550473654548893505275875393168341036827335611935919370470589120046078043597618068020479734528065443430490045543822680170237414797382042145994309246030999942678047562023004861175065897150"
+     ],
+     "got": {
+      "ok": false,
+      "err": "RangeError: The number Infinity cannot be converted to a BigInt because it is not an integer"
+     },
+     "why": {
+      "ok": false,
+      "err": "RangeError: The number Infinity cannot be converted to a BigInt because it is not an integer"
+     }
+    },
+    {
+     "args": [
+      "241287885897604821286878909984366976301289252467235729181558718275282799273435159649907945972546348912317964444112200300632194316739147318788585708200652918651689883939518614881152318212456401666623041660473894636972368858308273335615596745559366038616752166880660985802061636261199821635166615253307254519379"
+     ],
+     "got": {
+      "ok": false,
+      "err": "RangeError: The number Infinity cannot be converted to a BigInt because it is not an integer"
+     },
+     "why": {
+      "ok": false,
+      "err": "RangeError: The number Infinity cannot be converted to a BigInt because it is not an integer"
+     }
+    }
+   ]
+  },
+  {
+   "property": "strongLucas(n) == linear-recurrence oracle for odd 5 <= n < 30000 (oracle finds 8 strong Lucas pseudoprimes)",
+   "failures": 14998,
+   "cases": 14998,
+   "examples": [
+    {
+     "args": [
+      "5"
+     ],
+     "got": {
+      "ok": true,
+      "v": null
+     },
+     "why": {
+      "ok": true,
+      "v": null
+     }
+    },
+    {
+     "args": [
+      "7"
+     ],
+     "got": {
+      "ok": true,
+      "v": null
+     },
+     "why": {
+      "ok": true,
+      "v": null
+     }
+    },
+    {
+     "args": [
+      "9"
+     ],
+     "got": {
+      "ok": true,
+      "v": null
+     },
+     "why": {
+      "ok": true,
+      "v": null
+     }
+    },
+    {
+     "args": [
+      "11"
+     ],
+     "got": {
+      "ok": true,
+      "v": null
+     },
+     "why": {
+      "ok": true,
+      "v": null
+     }
+    },
+    {
+     "args": [
+      "13"
+     ],
+     "got": {
+      "ok": true,
+      "v": null
+     },
+     "why": {
+      "ok": true,
+      "v": null
+     }
+    }
+   ]
+  },
+  {
+   "property": "factorBig: product == n and no composite factor is reported as a certain prime",
+   "failures": 1,
+   "cases": 5005,
+   "examples": [
+    {
+     "args": [
+      "318665857834031151167461"
+     ],
+     "got": {
+      "ok": true,
+      "v": {
+       "list": [
+        [
+         "318665857834031151167461",
+         1
+        ]
+       ],
+       "complete": true,
+       "probable": false
+      }
+     },
+     "why": "composite factor 318665857834031151167461 reported as a certain prime"
+    }
+   ]
+  },
+  {
+   "property": "rsa (dashboard implementation): round trip m -> c -> m; composite p/q rejected",
+   "failures": 3,
+   "cases": 2249,
+   "examples": [
+    {
+     "args": [
+      "15",
+      "7",
+      "5",
+      "11"
+     ],
+     "got": {
+      "ok": true,
+      "v": {
+       "d": "17",
+       "c": "86",
+       "m2": "11"
+      }
+     },
+     "why": "composite p or q accepted without error"
+    },
+    {
+     "args": [
+      "21",
+      "11",
+      "7",
+      "100"
+     ],
+     "got": {
+      "ok": true,
+      "v": {
+       "d": "143",
+       "c": "100",
+       "m2": "67"
+      }
+     },
+     "why": "composite p or q accepted without error"
+    },
+    {
+     "args": [
+      "9",
+      "25",
+      "7",
+      "13"
+     ],
+     "got": {
+      "ok": true,
+      "v": {
+       "d": "55",
+       "c": "67",
+       "m2": "193"
+      }
+     },
+     "why": "composite p or q accepted without error"
+    }
+   ]
+  }
+ ]
+}

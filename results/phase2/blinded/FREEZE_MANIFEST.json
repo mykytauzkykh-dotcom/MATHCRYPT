@@ -1,0 +1,31 @@
+{
+ "created_utc": "2026-11-28T14:10:47Z",
+ "suite_fingerprint": "49bfa56160eb86ae8f43682dedd5a2ac36cff921203d9b74c4c9e8006e9f5192",
+ "suite_sizes": {
+  "boundary": 111,
+  "invariant": 17,
+  "property": 2048,
+  "metamorphic": 2318,
+  "differential": 1865,
+  "exhaustive": 39423,
+  "lucas_p2": 1375,
+  "unit": 192
+ },
+ "files": {
+  "verification/mutation_study.py": "dbc4f102cc1d0bb6e104a77d4d6c669af9a6474011b4356ba77c1be106586f34",
+  "verification/differential.py": "1d846893abe3822282d6301c228226b117cbe2afeae7e399d3fd85f2cda4f807",
+  "verification/js_eval.js": "002920baf4886f21b5c12653db6d6a473f6dba34bb696091425d04cfeafb104f",
+  "verification/harness.js": "f4fcf3cf5a8a8e70c9662d5747f9733e8808eda469afbf117a9944beca32871d",
+  "verification/builtin_unit.js": "a2e1648a6f89a374148819f43d4be00525d9be589c6a64624828bd044c20e7a9",
+  "tests/refs/phase2_lucas_fixture.json": "a0a998ed7121fac86cb6183b54c03a9dd1791b914a8d5a852d69518e693b9a9a",
+  "verification/phase2/blinded_study.py": "80636190a5312deeaba91974132c98fce3c96bdbc33bf23a1a17cfda075ded8c"
+ },
+ "source_modules_under_test": {
+  "core.js": "814aec556f4115d64669d02a8bc2973d1b25590ee9bf0cf7559c672fc0b823cf",
+  "adv.js": "52a16f1c703d36d7a8ecd9b74b66b95e30d2ab7f257437c09c5b8fd9dc302b87",
+  "m6.js": "0ca193d2bf2452bc1341e9dec181f97145bdbda6cf0bbedc634aa4b9643a245e"
+ },
+ "n_planned": 100,
+ "note": "Commit this file before running `seal`.",
+ "manifest_hash": "2b725a17f41fba5fac06af0a06fbb035ca556d91044f1973ce3e83770e01cc7f"
+}
