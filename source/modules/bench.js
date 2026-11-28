@@ -3,7 +3,7 @@
 const M5=window.M5;const{q,qa,T,esc,put,say,html}=M5;
 /* ---- ядро вимірювань: працює і у Worker, і в основному потоці. Усі часи — реальні (performance.now()) ---- */
 function benchCore(){
- const SP=[2n,3n,5n,7n,11n,13n,17n,19n,23n,29n,31n,37n],SP2=[41n,43n,47n,53n,59n,61n,67n,71n];
+ const SP=[2n,3n,5n,7n,11n,13n,17n,19n,23n,29n,31n,37n,41n],SP2=[43n,47n,53n,59n,61n,67n,71n,73n];
  let IT=0,RES=null;
  function rng(seed){let a=seed>>>0;return()=>{a=(a+0x6D2B79F5)>>>0;let t=a;t=Math.imul(t^t>>>15,t|1);t^=t+Math.imul(t^t>>>7,t|61);return((t^t>>>14)>>>0)/4294967296}}
  function rbits(r,bits){let x=1n;let i=1;while(i<bits){const k=Math.min(24,bits-i);x=(x<<BigInt(k))|BigInt(Math.floor(r()*(1<<k)));i+=k}return x}
@@ -56,8 +56,8 @@ const TASKS={
   note:['Усі алгоритми отримують однакові пари чисел. Прямий перебір виконується лише до 20 біт (інакше він потребує до 2²⁰ⁿ кроків) — для більших розмірів він пропускається, а не підміняється.','All algorithms get identical number pairs. Brute force runs only up to 20 bits (otherwise it needs up to 2^bits steps) — for larger sizes it is skipped, never faked.']},
  modpow:{ua:'Модульне піднесення до степеня bᵉ mod m',en:'Modular exponentiation bᵉ mod m',algos:{fast:['Швидке (квадрати)','Fast (square-and-multiply)'],seq:['Послідовне (e множень)','Sequential (e multiplications)']},sizes:'16,32,64,128,256,512,1024',
   note:['Модуль m має задану кількість біт; експонента e обмежена 16 бітами для всіх алгоритмів (послідовне піднесення виконує e множень), тож задача однакова. Послідовне — лише до 16 біт.','Modulus m has the given bit size; exponent e is limited to 16 bits for all algorithms (sequential does e multiplications), so the task is identical. Sequential runs up to 16 bits.']},
- prime:{ua:'Перевірка простоти',en:'Primality testing',algos:{trial:['Пробні ділення','Trial division'],mr:['Міллер — Рабін (12 основ)','Miller–Rabin (12 bases)']},sizes:'16,24,32,40,44,64,128,256',
-  note:['Входи: половина — прості числа заданої довжини, половина — добутки двох простих (найгірший випадок для пробних ділень). Пробні ділення — до 44 біт; Міллер—Рабін детермінований для n < 3,3·10²⁴, далі — імовірнісний (перевірка іншим набором основ).','Inputs: half are primes of the given size, half are products of two primes (worst case for trial division). Trial division runs up to 44 bits; Miller–Rabin is deterministic for n < 3.3·10²⁴, probabilistic beyond (cross-checked with a different base set).']}};
+ prime:{ua:'Перевірка простоти',en:'Primality testing',algos:{trial:['Пробні ділення','Trial division'],mr:['Міллер — Рабін (13 основ)','Miller–Rabin (13 bases)']},sizes:'16,24,32,40,44,64,128,256',
+  note:['Входи: половина — прості числа заданої довжини, половина — добутки двох простих (найгірший випадок для пробних ділень). Пробні ділення — до 44 біт; Міллер—Рабін з 13 простими основами 2…41 детермінований для n < ψ₁₃ ≈ 3,3·10²⁴ (Sorenson, Webster 2017), далі — імовірнісний (перевірка іншим набором основ).','Inputs: half are primes of the given size, half are products of two primes (worst case for trial division). Trial division runs up to 44 bits; Miller–Rabin with the 13 prime bases 2…41 is deterministic for n < ψ₁₃ ≈ 3.3·10²⁴ (Sorenson & Webster 2017), probabilistic beyond (cross-checked with a different base set).']}};
 const CPLX={euclid:['O(log min(a, b)) ітерацій','O(log min(a, b)) iterations'],ext:['O(log min(a, b)) ітерацій','O(log min(a, b)) iterations'],binary:['O(log a + log b) ітерацій','O(log a + log b) iterations'],brute:['O(min(a, b)) = O(2ⁿ)','O(min(a, b)) = O(2ⁿ)'],
  fast:['O(log e) множень','O(log e) multiplications'],seq:['O(e) множень = O(2ᵏ)','O(e) multiplications = O(2ᵏ)'],trial:['O(√n) = O(2^(n/2))','O(√n) = O(2^(n/2))'],mr:['O(k·log³ n), k — кількість основ','O(k·log³ n), k = number of bases']};
 const B={rows:[],worker:null,run:false,cfg:null,sizes:[]};M5.B=B;

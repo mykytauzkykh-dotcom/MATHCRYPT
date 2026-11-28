@@ -146,6 +146,14 @@ document.addEventListener('mc5:lang',()=>{const o=q('#def');if(o&&o.classList.co
 /* ================= Автоматичні тести ================= */
 const TESTS=[];const tt=(n,f)=>TESTS.push([n,f]);M5.tt=tt;M5.tests=()=>TESTS;
 const S=v=>String(v);
+/* --- v7.0 regression tests (MATHEMATICAL_ISSUES.md M-1…M-5) --- */
+tt('v7 регресія M-1: ψ₁₂ = 318665857834031151167461 — складене (сильне псевдопросте до основ 2…37)',()=>[S(M5.isPrime(318665857834031151167461n)),'false']);
+tt('v7 регресія M-1: ψ₁₃ = 3317044064679887385961981 — складене (сильне псевдопросте до основ 2…41)',()=>[S(M5.isPrime(3317044064679887385961981n)),'false']);
+tt('v7 регресія M-1: 2¹²⁷−1 — «ймовірно просте» (n ≥ ψ₁₃), 2⁶¹−1 — детерміновано',()=>{const a=M5.primality((1n<<127n)-1n),b=M5.primality((1n<<61n)-1n);return[[a.prime,a.certainty,b.prime,b.certainty].join(','),'true,probable,true,deterministic']});
+tt('v7 регресія M-1: сильні псевдопрості Люка 5459, 5777 проходять strongLucas, але isPrime = false',()=>[[M5.strongLucas(5459n),M5.strongLucas(5777n),M5.isPrime(5459n),M5.isPrime(5777n)].join(','),'true,true,false,false']);
+tt('v7 регресія M-2: factorBig(ψ₁₂) = 399165290221 · 798330580441',()=>[M5.factorBig(318665857834031151167461n).list.map(([p,e])=>p+'^'+e).join('*'),'399165290221^1*798330580441^1']);
+tt('v7 регресія M-3: modpow відхиляє від’ємний показник і модуль ≤ 0',()=>{const r=f=>{try{f();return'ok'}catch(e){return'err'}};return[[r(()=>M5.modpow(3n,-1n,7n)),r(()=>M5.modpow(3n,2n,0n)),r(()=>M5.modpow(3n,2n,-5n))].join(','),'err,err,err']});
+tt('v7 регресія M-4: isqrt(2²⁰⁰⁰ + 5) = 2¹⁰⁰⁰ (n > 2¹⁰²⁴)',()=>[S(M5.isqrt((1n<<2000n)+5n)===(1n<<1000n)),'true']);
 tt('xgcd(240, 46) → НСД = 2',()=>[S(M5.xgcd(240n,46n).g),'2']);
 tt('Безу: 240·x + 46·y = НСД',()=>{const r=M5.xgcd(240n,46n);return[S(240n*r.x+46n*r.y),'2']});
 tt('35x + 22y = 1 → розв’язок підставляється',()=>{const D=M5.dio(35n,22n,1n);return[S(35n*D.x0+22n*D.y0),'1']});

@@ -133,10 +133,15 @@ def pell_fundamental(d: int) -> Tuple[int, int]:
 
 
 def is_probable_prime(n: int) -> bool:
-    """Deterministic Miller-Rabin for n < 3.3e24 (first 12 prime bases)."""
+    """Miller-Rabin with the first 13 prime bases (2..41).
+
+    Deterministic for n < psi_13 = 3317044064679887385961981 (Sorenson & Webster, Math. Comp. 86
+    (2017) 985-1003). For larger n the answer is only probable. Note: the first 12 bases alone
+    are correct only for n < psi_12 = 318665857834031151167461.
+    """
     if n < 2:
         return False
-    bases = (2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37)
+    bases = (2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41)
     for p in bases:
         if n % p == 0:
             return n == p

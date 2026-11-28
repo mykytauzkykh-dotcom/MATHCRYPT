@@ -7,8 +7,8 @@ function factorBig(n){const f=new Map();let complete=true,probable=false;const a
  if(n<1n)throw Error('n ≥ 1');if(n===1n)return{f,complete,probable,list:[]};
  for(const p of[2n,3n,5n,7n,11n,13n]){while(n%p===0n){add(p);n/=p}}
  for(let d=17n;d<100000n&&d*d<=n;d+=2n){while(n%d===0n){add(d);n/=d}}
- const st=[n];const LIM=3300000000000000000000000n;
- while(st.length){const m=st.pop();if(m===1n)continue;if(isPrime(m)){add(m);if(m>LIM)probable=true;continue}const d=rho(m);if(d===null){add(m);complete=false}else st.push(d,m/d)}
+ const st=[n];const LIM=M5.PSI13;/* above ψ13 primality is only probable */
+ while(st.length){const m=st.pop();if(m===1n)continue;if(isPrime(m)){add(m);if(m>=LIM)probable=true;continue}const d=rho(m);if(d===null){add(m);complete=false}else st.push(d,m/d)}
  const list=[...f.entries()].sort((a,b)=>a[0]<b[0]?-1:1);return{f,complete,probable,list}}
 M5.factorBig=factorBig;
 const pw=(p,e)=>p**BigInt(e);
@@ -188,7 +188,7 @@ tdef('lcm','lcm(a, b, …) — НСК',a=>{let l=1n;a.forEach(x=>{bi(x);l=x===0n
 tdef('egcd','egcd(a, b) — g, x, y: ax + by = g',a=>{const r=xgcd(bi(a[0]),bi(a[1]));return{v:'g = '+r.g+', x = '+r.x+', y = '+r.y+'   ('+a[0]+'·('+r.x+') + '+a[1]+'·('+r.y+') = '+(a[0]*r.x+a[1]*r.y)+')',st:r.steps.map(s=>s.a+' = '+s.q+'·'+s.b+' + '+s.r)}});
 tdef('diophantine','diophantine(a, b, c) — ax + by = c',a=>{const D=M5.dio(bi(a[0]),bi(a[1]),bi(a[2]));if(D.all)return{v:'∀ (x, y)',st:[]};if(!D.ok)return{v:T('розв’язків немає: НСД = ','no solutions: gcd = ')+D.g+' ∤ '+a[2],st:[]};return{v:'x = '+D.x0+' + ('+D.sx+')t,  y = '+D.y0+' + ('+D.sy+')t',st:['НСД = '+D.g+' | '+a[2],'Безу: x = '+D.x+', y = '+D.y,'(x₀, y₀) = (x·c/g, y·c/g)',T('перевірка: ','check: ')+(a[0]*D.x0+a[1]*D.y0)]}});
 tdef('pell','pell(D) — x² − Dy² = 1',a=>{const D0=bi(a[0]);if(D0>10n**12n)throw Error(T('Обмеження обчислювальних ресурсів: D ≤ 10¹²','Resource limit: D ≤ 10¹²'));const r=M5.pellSolve(D0,300000);if(r.square)return{v:T('D — повний квадрат: лише тривіальні розв’язки','D is a perfect square: trivial solutions only'),st:[]};if(r.error)throw Error('too many iterations');return{v:'x = '+r.x+', y = '+r.y,st:r.steps.slice(0,25).map(s=>'i='+s.i+': a='+s.a+', h/k = '+s.h+'/'+s.k+', h²−Dk² = '+s.v)}});
-tdef('prime','prime(n) — чи просте',a=>({v:M5.isPrime(bi(a[0])),st:[T('Міллер — Рабін (детермінований до 3,3·10²⁴)','Miller–Rabin (deterministic below 3.3·10²⁴)')]}));
+tdef('prime','prime(n) — чи просте',a=>({v:M5.isPrime(bi(a[0])),st:[(r=>r.method+' — '+(r.certainty==='deterministic'?T('детерміновано','deterministic'):T('ймовірно (не доведення)','probable (not a proof)')))(M5.primality(bi(a[0])))]}));
 tdef('factor','factor(n) — розклад',a=>{const F=fac(bi(a[0]));return{v:facStr(F.list)+(F.complete?'':'  (?)'),st:F.list.map(([p,e])=>p+' ^ '+e)}});
 tdef('phi','phi(n) — функція Ейлера',a=>{const F=fac(bi(a[0]));return{v:phiF(F.list),st:['n = '+facStr(F.list),'φ = ∏ p^(e−1)(p−1)']}});
 tdef('mobius','mobius(n) — μ(n)',a=>({v:muF(fac(bi(a[0])).list),st:[]}));

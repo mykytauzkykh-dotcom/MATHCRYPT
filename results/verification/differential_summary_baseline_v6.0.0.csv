@@ -1,0 +1,21 @@
+property,cases,failures,status
+"gcd(a,b) == math.gcd(a,b) (incl. zero/negative)",20051,0,PASS
+"xgcd: g=gcd, a*x+b*y=g, |x|<=|b|/g, |y|<=|a|/g",20051,0,PASS
+"modinv(a,m) == pow(a,-1,m) or null iff gcd(a,m)!=1",10006,0,PASS
+"modpow(b,e,m) == pow(b,e,m) for e>=0, m>=1",10004,0,PASS
+modpow rejects invalid input (e<0 or m<=0) instead of a silent wrong value,5,4,FAIL
+isPrime(n) == sieve for every -5 <= n <= 2000000,2000006,0,PASS
+isPrime rejects 73 strong base-2 pseudoprimes and 55 Carmichael numbers <= 2000000,128,0,PASS
+isPrime rejects psi_1..psi_13 (smallest strong pseudoprimes to first m prime bases),10,2,FAIL
+"isPrime(n) == independent 64-bit deterministic MR (Sinclair bases), random odd n < 2^64",20000,0,PASS
+isPrime on Mersenne primes up to 2^1279-1 and products/known composite Mersenne numbers,39,0,PASS
+"primality(n): prime verdict is ""deterministic"" iff n < psi_13 (else ""probable""); composite verdicts are certain",8,8,FAIL
+"isqrt(n) == math.isqrt(n), including n > 2^1024",358,86,FAIL
+strongLucas(n) == linear-recurrence oracle for odd 5 <= n < 30000 (oracle finds 8 strong Lucas pseudoprimes),14998,14998,FAIL
+factorBig: product == n and no composite factor is reported as a certain prime,5005,1,FAIL
+"phi(n) == #{1<=k<=n : gcd(k,n)=1}",3000,0,PASS
+"jacobi(a,n) == product of Legendre symbols (Euler criterion) over factorisation of n",5000,0,PASS
+"dio(a,b,c): solvable iff gcd|c; x0+sx*t, y0+sy*t satisfy ax+by=c; step = (b/g, -a/g)",10009,0,PASS
+"crt: x in [0,M), M=lcm, x is the unique residue (brute force) / inconsistency detected",5000,0,PASS
+"pell(D): x^2-Dy^2=1 and (x,y) fundamental (brute-force minimality when y<10^5); squares rejected",407,0,PASS
+rsa (dashboard implementation): round trip m -> c -> m; composite p/q rejected,2249,3,FAIL

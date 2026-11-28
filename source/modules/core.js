@@ -42,18 +42,41 @@ function xgcd(a,b){let or=a,r=b,os=1n,s=0n,ot=0n,t=1n;const st=[];
  while(r!==0n){const d=or/r;st.push({a:or,b:r,q:d,r:or-d*r});[or,r]=[r,or-d*r];[os,s]=[s,os-d*s];[ot,t]=[t,ot-d*t]}
  return or<0n?{g:-or,x:-os,y:-ot,steps:st}:{g:or,x:os,y:ot,steps:st}}
 function modinv(a,m){if(m===1n)return 0n;const r=xgcd(mod(a,m),m);return r.g===1n?mod(r.x,m):null}
-function modpow(b,e,m){if(m===1n)return 0n;let r=1n;b=mod(b,m);while(e>0n){if(e&1n)r=r*b%m;b=b*b%m;e>>=1n}return r}
-function isqrt(n){if(n<0n)throw Error('isqrt<0');if(n<2n)return n;let x=BigInt(Math.floor(Math.sqrt(Number(n))));if(x<1n)x=1n;
+function modpow(b,e,m){if(m<=0n)throw RangeError('modpow: modulus must be positive');if(e<0n)throw RangeError('modpow: negative exponent (use modinv)');if(m===1n)return 0n;let r=1n;b=mod(b,m);while(e>0n){if(e&1n)r=r*b%m;b=b*b%m;e>>=1n}return r}
+function isqrt(n){if(n<0n)throw Error('isqrt<0');if(n<2n)return n;/* v7: Number(n) overflows to Infinity above 2^1024 → seed from the bit length instead */let x=n<(1n<<1000n)?BigInt(Math.floor(Math.sqrt(Number(n)))):1n<<BigInt(Math.ceil(n.toString(2).length/2));if(x<1n)x=1n;
  for(let i=0;i<200;i++){const y=(x+n/x)>>1n;if(y===x||y===x+1n&&y*y>n)break;x=y}while(x*x>n)x--;while((x+1n)*(x+1n)<=n)x++;return x}
-const SP=[2n,3n,5n,7n,11n,13n,17n,19n,23n,29n,31n,37n];
-function isPrime(n){if(n<2n)return false;for(const p of SP){if(n===p)return true;if(n%p===0n)return false}
+/* Primality (MATHCRYPT 7.0).
+   Deterministic range: Miller–Rabin with the first 13 prime bases 2…41 is correct for every n < ψ13, where
+   ψ13 = 3 317 044 064 679 887 385 961 981 is the smallest strong pseudoprime to all of them
+   (Sorenson & Webster, Math. Comp. 86 (2017) 985–1003, Thm 1.1; OEIS A014233). The first 12 bases 2…37 alone are
+   correct only for n < ψ12 = 318 665 857 834 031 151 167 461 (v6.0 used 12 bases but claimed the ψ13 bound).
+   For n ≥ ψ13 no proof is produced: the 13 MR rounds are combined with a strong Lucas test (BPSW-style,
+   Baillie–Wagstaff 1980) and the answer is labelled "probable". */
+const SP=[2n,3n,5n,7n,11n,13n,17n,19n,23n,29n,31n,37n,41n];
+const PSI12=318665857834031151167461n,PSI13=3317044064679887385961981n;
+function mrRound(n,a,d,s){let x=modpow(a,d,n);if(x===1n||x===n-1n)return true;for(let i=1;i<s;i++){x=x*x%n;if(x===n-1n)return true}return false}
+function jacobiC(a,n){a=mod(a,n);let r=1;while(a!==0n){while((a&1n)===0n){a>>=1n;const m=n&7n;if(m===3n||m===5n)r=-r}[a,n]=[n,a];if((a&3n)===3n&&(n&3n)===3n)r=-r;a%=n}return n===1n?r:0}
+/* strong Lucas probable-prime test, Selfridge parameters (P = 1, Q = (1 − D)/4); n odd, n > 2 */
+function strongLucas(n){if(n<3n||(n&1n)===0n)return n===2n;const r=isqrt(n);if(r*r===n)return false;
+ let D=5n,sg=1n,Dv;for(;;){Dv=D*sg;const j=jacobiC(Dv,n);if(j===-1)break;if(j===0&&abs(Dv)!==n)return false;D+=2n;sg=-sg}
+ const Q=(1n-Dv)/4n,Qm=mod(Q,n),Dm=mod(Dv,n),h=(n+1n)/2n;let d=n+1n,s=0;while((d&1n)===0n){d>>=1n;s++}
+ let U=1n,V=1n,Qk=Qm;const bits=d.toString(2);
+ for(let i=1;i<bits.length;i++){U=U*V%n;V=mod(V*V-2n*Qk,n);Qk=Qk*Qk%n;
+  if(bits[i]==='1'){const U2=mod(U+V,n),V2=mod(Dm*U+V,n);U=U2*h%n;V=V2*h%n;Qk=Qk*Qm%n}}
+ if(U===0n||V===0n)return true;for(let k=1;k<s;k++){V=mod(V*V-2n*Qk,n);Qk=Qk*Qk%n;if(V===0n)return true}return false}
+/* primality(n) -> {prime, certainty:'deterministic'|'probable', method} */
+function primality(n){if(n<2n)return{prime:false,certainty:'deterministic',method:'n < 2'};
+ for(const p of SP){if(n===p)return{prime:true,certainty:'deterministic',method:'small prime'};if(n%p===0n)return{prime:false,certainty:'deterministic',method:'divisible by '+p}}
  let d=n-1n,s=0;while(!(d&1n)){d>>=1n;s++}
- for(const a of SP){let x=modpow(a,d,n);if(x===1n||x===n-1n)continue;let c=false;for(let i=1;i<s;i++){x=x*x%n;if(x===n-1n){c=true;break}}if(!c)return false}return true}
+ for(const a of SP)if(!mrRound(n,a,d,s))return{prime:false,certainty:'deterministic',method:'Miller–Rabin witness a = '+a};
+ if(n<PSI13)return{prime:true,certainty:'deterministic',method:'Miller–Rabin, 13 prime bases, n < ψ13'};
+ const L=strongLucas(n);return{prime:L,certainty:L?'probable':'deterministic',method:L?'13 Miller–Rabin bases + strong Lucas (BPSW-style); not a proof':'strong Lucas test failed'}}
+function isPrime(n){return primality(n).prime}
 function randBits(bits){const nb=Math.ceil(bits/8),u=new Uint8Array(nb);crypto.getRandomValues(u);let x=0n;for(const v of u)x=(x<<8n)|BigInt(v);x&=(1n<<BigInt(bits))-1n;return x|(1n<<BigInt(bits-1))|1n}
 function genPrime(bits){for(let i=0;i<100000;i++){const c=randBits(bits);if(isPrime(c))return c}throw Error('prime')}
 function factor(n){const f=[];let d=2n;while(d*d<=n&&d<10000000n){while(n%d===0n){f.push(d);n/=d}d+=d===2n?1n:2n}if(n>1n)f.push(n);return f}
 function log10Big(x){const s=abs(x).toString(),L=s.length,m=Math.min(L,15);return Math.log10(Number(s.slice(0,m)))+L-m}
-Object.assign(M5,{abs,fdiv,cdiv,mod,gcd,xgcd,modinv,modpow,isqrt,isPrime,randBits,genPrime,factor,log10Big});
+Object.assign(M5,{abs,fdiv,cdiv,mod,gcd,xgcd,modinv,modpow,isqrt,isPrime,primality,strongLucas,PSI12,PSI13,MR_BASES:SP,randBits,genPrime,factor,log10Big});
 /* розв'язок ax+by=c (BigInt): {ok,g,x0,y0,sx,sy,...} */
 function dio(a,b,c){
  if(a===0n&&b===0n)return c===0n?{ok:true,all:true,g:0n}:{ok:false,g:0n};
