@@ -1,6 +1,6 @@
 # MATHCRYPT 7.0.0 — Mathematical Verification & Research Release (DRAFT — not published)
 
-**Status:** prepared on branch `research/v7.0` and re-verified on `research/v7.0-phase2`; awaiting the author's approval. Do not publish before reading
+**Status:** prepared on branch `research/v7.0` re-verified on `research/v7.0-phase2` and validated on `research/v7.0-phase3`; awaiting the author's approval. Do not publish before reading
 `docs/research/` and `paper/`.
 
 ## Why this release
@@ -16,6 +16,9 @@ corrects this and four smaller defects, and adds an independent verification and
 * Phase 2 re-verification: certified non-Mersenne primes for the strong Lucas test, a pre-registered blinded
   mutation experiment, equivalent-mutant sensitivity analysis, external-tool harness and (unchecked) Lean 4 sources —
   see `docs/research/phase2/PHASE2_AUDIT_REPORT.md`.
+* Phase 3: output-field regression checks (probable flag, step texts, period length), multi-browser/offline run,
+  methodology audit, external and Lean check scripts — see `docs/research/phase3/PHASE3_FINAL_AUDIT_REPORT.md`.
+* **Known open items before publication:** `docs/research/phase3/PUBLICATION_READINESS_CHECKLIST.md`.
 
 ## Files
 * `MATHCRYPT_7.0.0_source.zip` — full source, tests, research scripts, data and documentation (git archive of the

@@ -1,6 +1,6 @@
 /-
   MATHCRYPT Phase 2 — formal model of `modpow` (core.js).
-  STATUS: written for Lean 4 + Mathlib; NOT machine-checked in the Phase 2 environment (Lean unavailable).
+  STATUS: written for Lean 4 + Mathlib; NOT machine-checked (Lean unavailable in the Phase 2 and Phase 3 environments).
   SCOPE: this proves properties of a MATHEMATICAL MODEL of the algorithm (right-to-left binary exponentiation with
   reduction modulo m). It does NOT verify the JavaScript implementation; the link between model and code is
   established only by code review and by differential testing (verification/differential.py).
@@ -44,7 +44,11 @@ def modpow (b e m : ℕ) : ℕ := if m = 1 then 0 else modpowAux m 1 (b % m) e
 theorem modpow_correct (b e m : ℕ) : ((modpow b e m : ℕ) : ZMod m) = (b : ZMod m) ^ e := by
   unfold modpow
   split_ifs with hm
-  · subst hm; exact Subsingleton.elim _ _
+  · -- m = 1: every element of ZMod 1 is 0 (avoids relying on a `Subsingleton (ZMod 1)` instance)
+    subst hm
+    have h10 : (1 : ZMod 1) = 0 := by simpa using ZMod.natCast_self 1
+    have hz : ∀ x : ZMod 1, x = 0 := fun x => by rw [← mul_one x, h10, mul_zero]
+    rw [hz ((0 : ℕ) : ZMod 1), hz ((b : ZMod 1) ^ e)]
   · rw [modpowAux_zmod]; simp [ZMod.natCast_mod]
 
 end Mathcrypt

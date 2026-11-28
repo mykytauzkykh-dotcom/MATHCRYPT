@@ -1,6 +1,6 @@
 /-
   MATHCRYPT Phase 2 — formal model of the extended Euclidean algorithm `xgcd` (core.js).
-  STATUS: NOT machine-checked in the Phase 2 environment (Lean unavailable). See formal/README.md.
+  STATUS: NOT machine-checked (Lean unavailable in the Phase 2 and Phase 3 environments). See formal/README.md.
   SCOPE: partial correctness of a MODEL with an explicit fuel bound, for ANY quotient choice q (in particular the
   truncating BigInt division used by JavaScript). Termination and the sign normalisation of the JS code are not
   covered. This is not a verification of the JavaScript code.

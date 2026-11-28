@@ -20,3 +20,7 @@ recommendation). Every number in these files is produced by a script; see `../..
 ## Phase 2 (independent re-verification, 28 Nov 2026)
 `phase2/PHASE2_AUDIT_REPORT.md` (start here) · `phase2/PHASE2_REPRODUCIBILITY.md` · `phase2/BLINDED_MUTATION_PROTOCOL.md` ·
 `phase2/BLINDED_RESULTS.md` · `phase2/EQUIVALENCE_REVIEW.md` · `phase2/REFERENCE_VERIFICATION.md`
+
+## Phase 3 (validation and publication readiness, 28 Nov 2026)
+`phase3/PHASE3_FINAL_AUDIT_REPORT.md` (start here) · `phase3/PUBLICATION_READINESS_CHECKLIST.md` · `phase3/PHASE3_REPRODUCIBILITY.md` ·
+`phase3/METHODOLOGY_AUDIT.md` · `phase3/REFERENCE_VERIFICATION_PHASE3.md`

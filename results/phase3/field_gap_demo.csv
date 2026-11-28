@@ -1,0 +1,54 @@
+variant,kind,domain,status,detected,failing_checks,first_failure
+REF,control,full,ok,False,,
+H08,phase1 survivor (equivalent),quick,ok,False,,
+H14,phase1 survivor (equivalent),quick,ok,False,,
+H15,phase1 survivor (equivalent),quick,ok,False,,
+H20,phase1 survivor (not equivalent / undecided),quick,timeout,False,,
+H29,phase1 survivor (equivalent),quick,ok,False,,
+H30,phase1 survivor (equivalent),quick,ok,False,,
+H39,phase1 survivor (not equivalent / undecided),quick,ok,False,,
+H40,phase1 survivor (not equivalent / undecided),full,ok,True,factorBig.probable:44,"5243371719920169245000599: probable=False, expected True"
+A001,phase1 survivor (not equivalent / undecided),quick,ok,False,,
+A003,phase1 survivor (not equivalent / undecided),quick,ok,True,crt.coprime:496,"[[0, 2], [1, 2]]: True"
+A010,phase1 survivor (not equivalent / undecided),quick,timeout,False,,
+A013,phase1 survivor (equivalent),quick,ok,False,,
+A021,phase1 survivor (not equivalent / undecided),quick,ok,True,crt.steps.text:496,"[[0, 2], [1, 2]]: NaN x ≡ 1 (mod 2): НСД(2, 2) = 2 не ділить 1"
+A022,phase1 survivor (not equivalent / undecided),quick,ok,False,,
+A024,phase1 survivor (not equivalent / undecided),quick,ok,False,,
+A027,phase1 survivor (equivalent),quick,ok,False,,
+A028,phase1 survivor (not equivalent / undecided),quick,timeout,False,,
+A044,phase1 survivor (not equivalent / undecided),quick,ok,False,,
+A046,phase1 survivor (not equivalent / undecided),quick,ok,False,,
+A050,phase1 survivor (not equivalent / undecided),quick,timeout,False,,
+A054,phase1 survivor (not equivalent / undecided),quick,ok,False,,
+A056,phase1 survivor (equivalent),quick,ok,False,,
+A060,phase1 survivor (not equivalent / undecided),quick,ok,False,,
+B002,phase2 blinded survivor (not_equivalent_restricted),quick,ok,True,crt.steps.text:496,"[[0, 2], [1, 2]]: NaNНЕСУМІСНО: x ≡ 0 (mod 2) та x ≡ 1 (mod 2): НСД(2, 2) = 2 не ділить 1"
+B008,phase2 blinded survivor (undecided),quick,ok,False,,
+B009,phase2 blinded survivor (not_equivalent_restricted),quick,ok,True,pell.periodLen:280,5: 2 != 1
+B013,phase2 blinded survivor (not_equivalent_restricted),quick,ok,False,,
+B015,phase2 blinded survivor (equivalent_proved),quick,ok,False,,
+B016,phase2 blinded survivor (equivalent_proved),quick,ok,False,,
+B018,phase2 blinded survivor (equivalent_proved),quick,ok,False,,
+B024,phase2 blinded survivor (not_equivalent_restricted),quick,ok,True,crt.steps.inverse:126,"[[0, 2], [0, 4]]: 4*1 != 1 mod 2"
+B031,phase2 blinded survivor (not_equivalent_restricted),quick,ok,True,crt.coprime:723;crt.cp:723,"[[0, 2], [0, 2]]: [] != [[0, 1, 2]]"
+B037,phase2 blinded survivor (equivalent_proved),quick,ok,False,,
+B038,phase2 blinded survivor (equivalent_proved),quick,ok,False,,
+B039,phase2 blinded survivor (equivalent_proved),quick,ok,False,,
+B040,phase2 blinded survivor (equivalent_proved),quick,ok,False,,
+B042,phase2 blinded survivor (equivalent_proved),quick,ok,False,,
+B046,phase2 blinded survivor (not_equivalent_restricted),quick,ok,True,pell.steps.v:266,D=2 i=1
+B049,phase2 blinded survivor (undecided),quick,ok,False,,
+B051,phase2 blinded survivor (equivalent_proved),quick,ok,False,,
+B053,phase2 blinded survivor (equivalent_proved),quick,ok,False,,
+B062,phase2 blinded survivor (equivalent_proved),quick,ok,False,,
+B064,phase2 blinded survivor (not_equivalent_restricted),quick,ok,True,pell.periodLen:280,5: 300000 != 1
+B069,phase2 blinded survivor (equivalent_proved),quick,ok,False,,
+B071,phase2 blinded survivor (not_equivalent_restricted),quick,ok,False,,
+B072,phase2 blinded survivor (equivalent_proved),quick,ok,False,,
+B081,phase2 blinded survivor (equivalent_proved),quick,ok,False,,
+B083,phase2 blinded survivor (equivalent_proved),quick,ok,False,,
+B088,phase2 blinded survivor (equivalent_proved),quick,ok,False,,
+B093,phase2 blinded survivor (not_equivalent),full,ok,True,factorBig.probable:3091,"17: probable=True, expected False"
+B096,phase2 blinded survivor (not_equivalent_restricted),quick,ok,True,crt.steps.text:1173,"[[0, 1], [0, 1]]: NaNоб’єднуємо з x ≡ 0 (mod 1): НСД = 1, обернений до 1 (mod 1) = 0, u = 0 → x ≡ "
+B097,phase2 blinded survivor (not_equivalent_restricted),quick,ok,False,,

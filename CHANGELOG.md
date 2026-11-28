@@ -27,7 +27,22 @@ Scientific modernisation following feedback from an external expert. **Not yet p
   complexity, SAC/BIC, AI-verification study, platform comparison, expert-feedback response, plain-language notes.
 * `paper/`: draft paper (Markdown + LaTeX).
 
-**Phase 2 — independent re-verification (branch `research/v7.0-phase2`, 2026-11-28; no change to the app's maths)**
+**Phase 3 — validation and publication preparation (branch `research/v7.0-phase3`, 2026-11-28; no change to the app's code)**
+* Output-field regression checks (`verification/phase3/field_checks.py`, pytest): `factorBig.probable`, CRT `coprime`/`cp`
+  and step texts, Pell `periodLen` and step values, μ, τ, σ, Legendre, primitive roots, continued fractions,
+  convergents, Fibonacci/Lucas, Carmichael λ, sieve; post hoc demonstration that they detect H40 and B093.
+  Phase 1/2 data and scores unchanged.
+* Minor finding (not fixed): `primRoots(1)` returns `roots: []` with `count: 1` (expected-failure test).
+* Browser suite in Chrome 153 and Chromium 158, online and with all network blocked (257/257 each); Firefox and
+  WebKit not available in the environment; Safari not tested.
+* External comparison: PARI λ(n) bug fixed, `gp` executable backend added, Windows/WSL scripts; not run (no network).
+* Lean: `sprp` model corrected, fragile proof step replaced, axiom report and check scripts; not machine-checked.
+* Methodology audit (cluster bootstrap, Holm, timeout counts, wording: "hash-committed", "procedurally blinded").
+* References re-verified (McKeeman and SEC 2 resolved; unconfirmed Jaeschke DOI removed).
+* Publication-safe history tooling (`scripts/make_public_history.sh`, `verify_public_history.sh`, `redact_tree.py`).
+* Manuscript v0.3 (Markdown, LaTeX, PDF, DOCX); affiliation unified to Kharkiv Private Lyceum "Kharkiv Collegium".
+
+**Phase 2 — re-executed verification (branch `research/v7.0-phase2`, 2026-11-28; no change to the app's maths)**
 * Full differential run (2 126 334 cases, 0 failures) and Chrome built-in suites (257/257; 6.0.0: 248/248) repeated;
   outputs byte-identical to Phase 1.
 * `verification/phase2/lucas_expansion.py`: 52 Pocklington-certified non-Mersenne primes (84–2048 bits), 10 standard

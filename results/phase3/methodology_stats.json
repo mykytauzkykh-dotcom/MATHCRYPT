@@ -1,0 +1,132 @@
+{
+ "phase1": {
+  "variants": 105,
+  "detected_by_any": 82,
+  "detected_only_by_timeout": [
+   "A004",
+   "A006",
+   "A012",
+   "A016",
+   "A020",
+   "A039",
+   "A042"
+  ],
+  "cells_timeout": 48
+ },
+ "blinded_mcnemar_boundary_vs_others_holm": [
+  {
+   "a": "boundary",
+   "b": "unit",
+   "a_only": 18,
+   "b_only": 2,
+   "p": 0.0004024505615234375,
+   "p_holm": 0.0020122528076171875
+  },
+  {
+   "a": "boundary",
+   "b": "invariant",
+   "a_only": 27,
+   "b_only": 0,
+   "p": 1.4901161193847656e-08,
+   "p_holm": 8.940696716308594e-08
+  },
+  {
+   "a": "boundary",
+   "b": "property",
+   "a_only": 15,
+   "b_only": 1,
+   "p": 0.000518798828125,
+   "p_holm": 0.0020751953125
+  },
+  {
+   "a": "boundary",
+   "b": "metamorphic",
+   "a_only": 12,
+   "b_only": 2,
+   "p": 0.012939453125,
+   "p_holm": 0.02587890625
+  },
+  {
+   "a": "boundary",
+   "b": "differential",
+   "a_only": 9,
+   "b_only": 2,
+   "p": 0.0654296875,
+   "p_holm": 0.0654296875
+  },
+  {
+   "a": "boundary",
+   "b": "exhaustive",
+   "a_only": 15,
+   "b_only": 2,
+   "p": 0.002349853515625,
+   "p_holm": 0.007049560546875
+  }
+ ],
+ "blinded_cluster_bootstrap_scenarioB": {
+  "clusters": 28,
+  "mutants": 84,
+  "resamples": 5000,
+  "ci95": {
+   "unit": [
+    0.299,
+    0.6
+   ],
+   "boundary": [
+    0.5,
+    0.762
+   ],
+   "invariant": [
+    0.163,
+    0.494
+   ],
+   "property": [
+    0.295,
+    0.644
+   ],
+   "metamorphic": [
+    0.337,
+    0.678
+   ],
+   "differential": [
+    0.36,
+    0.726
+   ],
+   "exhaustive": [
+    0.3,
+    0.663
+   ],
+   "ANY": [
+    0.768,
+    0.915
+   ]
+  },
+  "p_rank_first": {
+   "unit": 0.001,
+   "boundary": 0.984,
+   "invariant": 0.0,
+   "property": 0.003,
+   "metamorphic": 0.0,
+   "differential": 0.032,
+   "exhaustive": 0.005
+  },
+  "p_rank_last": {
+   "unit": 0.0,
+   "boundary": 0.0,
+   "invariant": 0.996,
+   "property": 0.0,
+   "metamorphic": 0.007,
+   "differential": 0.0,
+   "exhaustive": 0.001
+  }
+ },
+ "blinded_sample_concentration": {
+  "by_file": {
+   "adv.js": 29,
+   "core.js": 50,
+   "m6.js": 21
+  },
+  "distinct_lines": 30,
+  "max_mutants_on_one_line": 10
+ }
+}

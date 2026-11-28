@@ -1,0 +1,11 @@
+function,cases,agree,disagree,skipped,ext_seconds,note
+gcd,200,200,0,0,0.001,
+xgcd,200,200,0,0,0.001,
+modinv,200,200,0,0,0.001,
+modpow,100,100,0,0,0.0,
+isPrime,296,296,0,0,0.0,
+jacobi,300,300,0,0,0.0,
+phi,200,200,0,0,0.0,
+carm,200,200,0,0,0.0,
+isqrt,100,100,0,0,0.0,
+crt,200,200,0,0,0.0,

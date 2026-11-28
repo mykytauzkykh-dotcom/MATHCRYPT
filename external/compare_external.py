@@ -4,10 +4,11 @@
 Steps
   1. `export`  : writes external/inputs.json (fixed seed) and external/mathcrypt_outputs.json, computed by the
                  shipped JavaScript code through verification/js_eval.js (needs Node.js).
-  2. `run --tool sympy|pari|sage|selftest` : evaluates the same inputs with the external system, records versions,
+  2. `run --tool sympy|pari|gp|sage|selftest` : evaluates the same inputs with the external system, records versions,
                  per-function agreement and timings in external/results/<tool>_*.{csv,json}.
      * sympy : `import sympy`
-     * pari  : `import cypari2` (preferred) or the `gp` executable (fallback, via a generated GP script)
+     * pari  : `import cypari2` (Linux/WSL/macOS)
+     * gp    : the `gp` executable (Windows installer or apt), via one generated GP script
      * sage  : run with `sage -python external/compare_external.py run --tool sage`
      * selftest : Python built-ins only; checks the plumbing of this script (NOT an external comparison).
   A tool that cannot be imported produces a JSON record {"available": false, "reason": ...}. No numbers are written
@@ -23,6 +24,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 SEED = 20261128
 RES = os.path.join(HERE, "results")
+# PARI isprime / Sage is_prime PROVE primality (APR-CL / ECPP), which can take minutes for 2048-bit numbers.
+# Above PROVE_BITS the BPSW test (ispseudoprime / is_pseudoprime) is used instead and the record says so.
+PROVE_BITS = 512
 
 
 # ------------------------------------------------------------------ inputs
@@ -135,11 +139,14 @@ def adapter(tool):
             gcd=lambda a, b: int(P(f"gcd({a},{b})")),
             xgcd=lambda a, b: int(P(f"gcdext({a},{b})")[2]),
             modinv=lambda a, m: int(P(f"lift(Mod({a},{m})^-1)")), modpow=lambda b, e, m: int(P(f"lift(Mod({b},{m})^{e})")),
-            isPrime=lambda n: bool(int(P(f"isprime({n})"))), jacobi=lambda a, n: int(P(f"kronecker({a},{n})")),
-            phi=lambda n: int(P(f"eulerphi({n})")), carm=lambda n: int(P(f"znstar({n})[1]")) if n > 2 else 1,
+            isPrime=lambda n: bool(int(P(f"isprime({n})" if n.bit_length() <= PROVE_BITS else f"ispseudoprime({n})"))),
+            jacobi=lambda a, n: int(P(f"kronecker({a},{n})")),
+            phi=lambda n: int(P(f"eulerphi({n})")), carm=lambda n: int(P(f"my(c=znstar({n}).cyc);if(#c,c[1],1)")),
             isqrt=lambda n: int(P(f"sqrtint({n})")), crt=crt)
+    if tool == "gp":
+        return _gp_adapter()
     if tool == "sage":
-        from sage.all import gcd, xgcd, inverse_mod, power_mod, is_prime, kronecker, euler_phi, carmichael_lambda, isqrt, CRT_list, version
+        from sage.all import gcd, xgcd, inverse_mod, power_mod, is_prime, is_pseudoprime, kronecker, euler_phi, carmichael_lambda, isqrt, CRT_list, version
         def crt(eqs):
             try:
                 x = CRT_list([int(r) for r, _ in eqs], [int(m) for _, m in eqs]); M = 1
@@ -149,10 +156,63 @@ def adapter(tool):
                 return None
         return version(), dict(gcd=lambda a, b: int(gcd(a, b)), xgcd=lambda a, b: int(xgcd(a, b)[0]),
                                modinv=lambda a, m: int(inverse_mod(a, m)), modpow=lambda b, e, m: int(power_mod(b, e, m)),
-                               isPrime=lambda n: bool(is_prime(n)), jacobi=lambda a, n: int(kronecker(a, n)),
+                               isPrime=lambda n: bool(is_prime(n) if n.bit_length() <= PROVE_BITS else is_pseudoprime(n)), jacobi=lambda a, n: int(kronecker(a, n)),
                                phi=lambda n: int(euler_phi(n)), carm=lambda n: int(carmichael_lambda(n)),
                                isqrt=lambda n: int(isqrt(n)), crt=crt)
     raise ValueError(tool)
+
+
+GP_PRELUDE = """default(parisizemax, 2000000000);
+mcCarm(n) = my(c = znstar(n).cyc); if(#c, c[1], 1);
+mcInv(a, m) = iferr(lift(Mod(a, m)^-1), E, "ERR");
+mcCrt(L) = iferr(my(v = chinese(L)); Str(lift(v), " ", v.mod), E, "NONE");
+"""
+
+
+def _gp_adapter():
+    """PARI/GP through the `gp` executable (works with the Windows installer and with `apt install pari-gp`).
+    All inputs are evaluated in one generated GP script; results are looked up by input."""
+    import shutil
+    exe = os.environ.get("GP_EXE") or shutil.which("gp") or shutil.which("gp.exe")
+    if not exe:
+        raise FileNotFoundError("gp executable not found (set GP_EXE or put gp on PATH)")
+    I = json.load(open(os.path.join(HERE, "inputs.json")))
+    lines, keys = [], []
+    for fn, L in I.items():
+        for args in L:
+            if fn == "crt":
+                eqs = [(int(r), int(m)) for r, m in args[0]]
+                mods = ",".join(f"Mod({r},{m})" for r, m in eqs)
+                e = f"mcCrt([{mods}])"
+                keys.append((fn, tuple(eqs)))
+            else:
+                A = [int(x) for x in args]; a = A
+                T = {"gcd": lambda: f"gcd({a[0]},{a[1]})", "xgcd": lambda: f"gcdext({a[0]},{a[1]})[3]",
+                     "modinv": lambda: f"mcInv({a[0]},{a[-1]})", "modpow": lambda: f"lift(Mod({a[0]},{a[2]})^{a[1]})",
+                     "isPrime": lambda: f"isprime({a[0]})" if a[0].bit_length() <= PROVE_BITS else f"ispseudoprime({a[0]})",
+                     "jacobi": lambda: f"kronecker({a[0]},{a[1]})", "phi": lambda: f"eulerphi({a[0]})",
+                     "carm": lambda: f"mcCarm({a[0]})", "isqrt": lambda: f"sqrtint({a[0]})"}
+                e = T[fn]()
+                keys.append((fn, tuple(A)))
+            lines.append(f"print({e});")
+    with tempfile.NamedTemporaryFile("w", suffix=".gp", delete=False) as fh:
+        fh.write(GP_PRELUDE + "\n".join(lines) + "\nquit;\n"); script = fh.name
+    ver = subprocess.run([exe, "-q", "-f"], input="print(version());quit;", capture_output=True, text=True).stdout.strip()
+    out = subprocess.run([exe, "-q", "-f", script], capture_output=True, text=True, timeout=7200).stdout.split("\n")
+    out = [o.strip() for o in out if o.strip() and not o.startswith("  ***")]
+    if len(out) != len(keys):
+        raise RuntimeError(f"gp produced {len(out)} lines for {len(keys)} inputs")
+    table = dict(zip(keys, out))
+    def look(fn):
+        def f(*A):
+            v = table[(fn, tuple(A[0]) if fn == "crt" else tuple(A))]
+            if fn == "crt":
+                return None if v == "NONE" else tuple(int(t) for t in v.split())
+            if fn == "modinv" and v == "ERR":
+                raise ZeroDivisionError("not invertible")
+            return int(v)
+        return f
+    return "PARI/GP " + ver + " (gp executable)", {k: look(k) for k in I}
 
 
 def _crt_brute(eqs):
@@ -192,7 +252,11 @@ def compare(fn, args, mc, ext):
 
 def cmd_run(a):
     os.makedirs(RES, exist_ok=True)
-    rec = {"tool": a.tool, "python": platform.python_version(), "platform": platform.platform()}
+    import hashlib
+    rec = {"tool": a.tool, "python": platform.python_version(), "platform": platform.platform(), "prove_bits": PROVE_BITS,
+           "inputs_sha256": hashlib.sha256(open(os.path.join(HERE, "inputs.json"), "rb").read()).hexdigest(),
+           "mathcrypt_outputs_sha256": hashlib.sha256(open(os.path.join(HERE, "mathcrypt_outputs.json"), "rb").read()).hexdigest(),
+           "date_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
     try:
         version, F = adapter(a.tool)
     except Exception as e:                                     # tool unavailable -> record, no numbers

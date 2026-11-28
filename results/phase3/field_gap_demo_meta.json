@@ -1,0 +1,14 @@
+{
+ "sha256": {
+  "field_checks.py": "17ccb0747a43d204a2ddcceb85272cfdb22edde61fe22199040f4d2998ba1802",
+  "field_eval.js": "269b70445fe253d280556afa0ccd44750d3e22c666595900bb757612f5ad9571",
+  "gap_demo.py": "dd12e4e8915dc36e575ac996ff1f745dfa29d4e854bb167fb228d0dd0583c80e"
+ },
+ "full_domain": [
+  "B093",
+  "H40",
+  "REF"
+ ],
+ "quick_timeout_s": 120,
+ "timeouts_count_as_detection": false
+}

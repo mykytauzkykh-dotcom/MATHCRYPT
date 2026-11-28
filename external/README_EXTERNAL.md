@@ -1,15 +1,57 @@
-# Running the external comparisons (SymPy, PARI/GP, SageMath) and the Lean proofs locally
+# External verification (SymPy, PARI/GP, SageMath) — how to run it and send the results back
 
-**Why this is needed.** The Phase 2 environment had no network access. SymPy, PARI/GP (cypari2), SageMath and
-Lean 4 could not be installed there. The status files in `external/results/*_status.json` record this as
-`"available": false`, and **no numbers exist for these tools yet**. The scripts below produce them on your machine.
+> **Phase 3 status (28 Nov 2026):** not run by the assistant. The cloud environment has no network, so SymPy, PARI/GP
+> and SageMath could not be installed (`pip` cannot reach PyPI; no `gp`, `sage` or conda). **No external result is
+> reported anywhere in the paper.** The comparison is ready for you to run.
 
-What *was* run in Phase 2: `external/compare_external.py run --tool selftest`. It checks the comparison plumbing
-against Python built-ins and is **not** an external-system comparison.
+## Quick start
 
----
+| Your machine | Command (from the repository root) | Systems compared |
+|---|---|---|
+| WSL 2 / Ubuntu | `bash external/run_external_wsl.sh` | SymPy, PARI/GP (`gp` and, if it installs, `cypari2`) |
+| WSL 2 / Ubuntu, with SageMath | `bash external/run_external_wsl.sh --sage` (downloads 2–4 GB) | + SageMath (conda-forge) |
+| Windows PowerShell | `Set-ExecutionPolicy -Scope Process Bypass; .\external\run_external_windows.ps1` | SymPy, PARI/GP (Windows installer) |
 
-## A. Windows 10/11 with WSL 2 (recommended)
+* **Inputs and outputs.** Both scripts check the SHA-256 of `external/inputs.json` (`a9ba0a6a…19cb`) and compare the
+  external system with `external/mathcrypt_outputs.json`, which holds MATHCRYPT's outputs on exactly those inputs.
+  Node.js is not needed.
+* **Result.** Each script ends with a zip file: `~/MATHCRYPT_external_results_<date>.zip` from WSL, or the same name
+  in your Documents folder on Windows. **Send that zip back** (attach it in the chat). It contains, per tool:
+  * `<tool>_agreement.csv` — the number of cases, agreements and disagreements per function;
+  * `<tool>_status.json` — versions, platform, input and output hashes, and up to 500 disagreeing cases with
+    arguments;
+  * `environment_*.txt`.
+* **Testing status of the scripts themselves.**
+  * The WSL script passed `bash -n` here.
+  * The PowerShell script could not be executed here (no PowerShell).
+  * The `gp` code path was tested against a *mock* gp executable (`external/tests/mock_gp.py`; result in
+    `results/phase3/external/MOCK_gp_plumbing_*`). That checks the harness, **not** PARI.
+
+## What is compared, and how outputs are normalised
+* gcd: the value.
+* Extended gcd: the gcd value plus the Bézout identity a·x + b·y = g. The coefficients are not compared, because
+  systems normalise them differently.
+* Modular inverse: a non-invertible input counts as agreement when MATHCRYPT returns `null` and the other system
+  raises an error.
+* Modular power, Jacobi/Kronecker symbol, φ, Carmichael λ, integer square root: the value.
+* CRT: the pair (x mod M, M), or "inconsistent" on both sides.
+* Primality: a boolean.
+  * PARI `isprime` and Sage `is_prime` **prove** primality, so they are used up to 512 bits.
+  * Above 512 bits, `ispseudoprime` / `is_pseudoprime` (BPSW) is used, and `prove_bits` is recorded.
+  * SymPy `isprime` is BPSW-based for large n (no proof).
+  * MATHCRYPT is deterministic below ψ₁₃ and "probable" above it.
+* Correctness is compared before performance. The `ext_seconds` column times only the external system, so it is not
+  a speed comparison with MATHCRYPT.
+
+## Phase 3 fixes to the harness (found before anything was run)
+* **Carmichael λ in PARI:** the Phase 2 adapter used `znstar(n)[1]`, which is φ(n). It now uses the largest cyclic
+  factor `znstar(n).cyc[1]`.
+* **gp executable:** the backend, which Phase 2 documented but had not implemented, is added.
+* **Eager expression table:** the mock found that the gp backend built its expression table eagerly, which crashed
+  on one-argument functions. Fixed.
+
+## Phase 2 notes (kept)
+A. Windows 10/11 with WSL 2 (recommended)
 
 ```powershell
 # PowerShell (Administrator), once:

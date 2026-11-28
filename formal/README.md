@@ -1,29 +1,56 @@
-# Formal verification (Phase 2, task 5) — status: written, NOT machine-checked
+# Formal verification (Lean 4 + Mathlib)
 
-Lean 4 and Mathlib could not be installed in the Phase 2 environment (no network access). The files in `lean/` were
-written but **have not been checked by Lean**. They must not be cited as verified until `lake build` succeeds on
-the author's machine (instructions: `external/README_EXTERNAL.md`, section C). Errors are possible: tactic names
-and lemma names change between Mathlib versions.
+## Status (Phase 3, 28 Nov 2026): **NOT machine-checked**
+Lean, elan and Mathlib could not be installed in the assistant's environment (no network). **No statement in this
+folder may be described as formally verified until `check_lean.sh` / `check_lean.ps1` has succeeded and its
+evidence (`build_evidence/`) has been archived.**
 
-## What is formalised
+## What the files prove (once checked)
 
-| File | Statement | Proof method | Covers |
-|---|---|---|---|
-| `ModPow.lean` | the binary-exponentiation model satisfies `modpow b e m ≡ b^e (mod m)` | induction, `ZMod` | mathematical model of `core.js` `modpow` |
-| `XGCD.lean` | the extended-Euclid model returns `g` with `a·x + b·y = g`, `g ∣ a`, `g ∣ b`, and every common divisor divides `g`, for any quotient choice (incl. truncating division) | induction on fuel (partial correctness) | model of `core.js` `xgcd`; termination and sign normalisation not covered |
-| `Psi.lean` | ψ₁₂ = 399 165 290 221 · 798 330 580 441, ψ₁₂ is not prime, ψ₁₂ < ψ₁₃, ψ₁₂ passes the 12 bases 2…37 and fails base 41, ψ₁₃ passes all 13 bases; the v6.0.0 deterministic claim is false | `norm_num` (kernel); `native_decide` (trusts the compiler) | facts about numbers behind real defect R1 |
+| File | Theorems | What they are about |
+|---|---|---|
+| `ModPow.lean` | `modpowAux_zmod`, `modpow_correct` | A **model** of right-to-left binary exponentiation computes bᵉ in ZMod m, for every m (m = 1 and m = 0 included) |
+| `XGCD.lean` | `xgcdLoop_bezout`, `xgcdLoop_dvd_inputs`, `xgcdLoop_common_dvd`, `xgcd_spec` | A **model** of the extended Euclidean loop with fuel, for any quotient choice (`Int.tdiv`, as in JS BigInt). *If* it returns (g, x, y), then a·x + b·y = g, g divides a and b, and every common divisor divides g (partial correctness; sign normalisation and termination are not covered) |
+| `Psi.lean` | `psi12_factor`, `psi13_factor`, `psi12_not_prime`, `psi12_lt_psi13`, `psi12_passes_12_bases`, `psi12_fails_base_41`, `psi13_passes_13_bases`, `v6_claim_false` | **Facts about numbers.** ψ₁₂ is composite and passes the strong test to the 12 bases 2…37, so the 6.0.0 claim "every n < ψ₁₃ passing these 12 bases is prime" is false |
+| `Axioms.lean` | `#print axioms` for every theorem | Evidence of the trusted base (see below) |
 
-## Mathematical proof vs. implementation verification (explicit distinction)
-* **These are proofs about models.** A model is a Lean function written by hand to mirror the JavaScript loop. Nothing
-  here proves that `source/modules/core.js` computes the same thing. JavaScript `BigInt` semantics, the DOM harness and
-  the build step are outside the formal scope.
-* **The link between model and code is empirical.** It rests on code review plus differential testing:
-  `verification/differential.py` covers 2 126 334 cases and the Phase 2 Lucas suite covers 187 large inputs.
-* **Implementation-level verification** would require a verified extraction or a semantics of JavaScript (e.g.
-  KJS / JSCert-style); this is listed as future work.
-* `native_decide` theorems are only as trustworthy as the Lean compiler. Kernel-only alternatives (`decide` with
-  structural recursion) are possible but were not attempted.
+## Models versus the JavaScript implementation
+The theorems are about Lean definitions written to *mirror* `core.js`. They do **not** verify the JavaScript code. The
+link between model and code rests only on:
+* code review (each model's docstring quotes the JS loop it models);
+* differential testing of the real code (`verification/differential.py`, 2 126 334 cases).
 
-## Already independently established without Lean
-The numeric facts in `Psi.lean` were also checked in Python (`verification/differential.py`, Phase 2 run). The
-Phase 2 report lists that output.
+JavaScript semantics, BigInt behaviour, the input validation in `modpow`, and the sign normalisation in `xgcd` are
+outside the formal scope.
+
+## Trusted base (expected `#print axioms` output — to be confirmed by the build log)
+* **ModPow and XGCD theorems:** at most `propext`, `Classical.choice`, `Quot.sound`, the standard axioms of Lean/Mathlib.
+* **The three `native_decide` theorems in `Psi.lean`:** `psi12_passes_12_bases`, `psi12_fails_base_41` and
+  `psi13_passes_13_bases`. They additionally use `Lean.ofReduceBool`, so they **trust the Lean compiler and runtime**,
+  not only the kernel. `v6_claim_false` inherits this through `psi12_passes_12_bases`.
+* **The `norm_num` facts** (factorisations, compositeness, ψ₁₂ < ψ₁₃) are kernel-checked.
+* **No `sorry`, `admit` or user `axiom`.** The check scripts refuse to build if any of them appears.
+* Independently of Lean, the three `native_decide` statements were re-evaluated with a Python transcription of the
+  exact Lean definitions. They are true. This is a cross-check, not a proof.
+
+## Changes in Phase 3 (before any build)
+* **`Psi.lean`: `sprp` corrected.** Phase 2 tested squarings j = 1…s, which also accepts a^(n−1) ≡ −1. This did not
+  match the textbook strong test. It now tests j = 1…s−1. On ψ₁₂ and ψ₁₃ both versions give the same results, but
+  the definition is now correct.
+* **`ModPow.lean`:** the m = 1 case no longer depends on finding a `Subsingleton (ZMod 1)` instance.
+* **`Axioms.lean`** added.
+* **Check scripts** added. They adopt the Lean toolchain of Mathlib master at run time, and the Mathlib commit that was
+  actually used is then pinned in `lake-manifest.json`, which is copied to `build_evidence/`.
+
+## How to check (your computer)
+* **Linux / macOS / WSL 2:** `cd formal/lean && bash check_lean.sh`
+* **Windows PowerShell:** `cd formal\lean; Set-ExecutionPolicy -Scope Process Bypass; .\check_lean.ps1`
+
+The first build downloads about 5 GB (the Mathlib cache) and takes 10–40 minutes. Send back
+`formal/lean/build_evidence/` (zipped). It contains:
+* the build log, including the `#print axioms` output;
+* the Lean, Lake and Mathlib versions;
+* the manifest;
+* SHA-256 hashes of the checked sources.
+
+If a proof fails, the log shows which one. It will then be repaired, never bypassed.
