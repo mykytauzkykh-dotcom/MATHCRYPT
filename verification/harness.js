@@ -16,7 +16,7 @@ module.exports = function load(files, opts = {}) {
   const dir = opts.dir || path.join(__dirname, '..', 'source', 'modules');
   const S = stub();
   const document = new Proxy({}, { get: (t, k) => k === 'querySelectorAll' ? () => [] :
-      k === 'querySelector' || k === 'getElementById' ? () => null : S });
+      k === 'querySelector' || k === 'getElementById' ? () => (opts.domNull ? null : S) : S });
   const window = { };
   const ctx = vm.createContext({
     window, document, console, BigInt, Math, Number, String, Array, Object, JSON, Map, Set,

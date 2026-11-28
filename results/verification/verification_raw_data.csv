@@ -1,0 +1,743 @@
+variant,kind,error_class,description,strategy,status,detected,failing_checks,total_checks,seconds,note
+REF,control,CONTROL,unmutated MATHCRYPT 7.0 code,unit,ok,False,0,192,7.49,
+REF,control,CONTROL,unmutated MATHCRYPT 7.0 code,boundary,ok,False,0,111,0.6,
+REF,control,CONTROL,unmutated MATHCRYPT 7.0 code,invariant,ok,False,0,16,0.05,
+REF,control,CONTROL,unmutated MATHCRYPT 7.0 code,property,ok,False,0,2048,0.1,
+REF,control,CONTROL,unmutated MATHCRYPT 7.0 code,metamorphic,ok,False,0,856,0.37,
+REF,control,CONTROL,unmutated MATHCRYPT 7.0 code,differential,ok,False,0,1865,0.1,
+REF,control,CONTROL,unmutated MATHCRYPT 7.0 code,exhaustive,ok,False,0,39423,0.19,
+R1,real,C6,v6.0 primality: 12 bases (2..37) but deterministic bound of 13 bases claimed; no Lucas step,unit,ok,False,0,192,8.0,
+R1,real,C6,v6.0 primality: 12 bases (2..37) but deterministic bound of 13 bases claimed; no Lucas step,boundary,ok,True,4,111,0.07,isPrime(318665857834031151167461); isPrime(3317044064679887385961981); certainty(3317044064679887385961981); factorBig(318665857834031151167461)
+R1,real,C6,v6.0 primality: 12 bases (2..37) but deterministic bound of 13 bases claimed; no Lucas step,invariant,ok,False,0,16,0.05,
+R1,real,C6,v6.0 primality: 12 bases (2..37) but deterministic bound of 13 bases claimed; no Lucas step,property,ok,False,0,2048,0.12,
+R1,real,C6,v6.0 primality: 12 bases (2..37) but deterministic bound of 13 bases claimed; no Lucas step,metamorphic,ok,False,0,856,0.33,
+R1,real,C6,v6.0 primality: 12 bases (2..37) but deterministic bound of 13 bases claimed; no Lucas step,differential,ok,False,0,1865,0.08,
+R1,real,C6,v6.0 primality: 12 bases (2..37) but deterministic bound of 13 bases claimed; no Lucas step,exhaustive,ok,False,0,39423,0.24,
+R2,real,C7,v6.0 modpow: negative exponent silently returns 1 (no validation),unit,ok,False,0,192,7.48,
+R2,real,C7,v6.0 modpow: negative exponent silently returns 1 (no validation),boundary,ok,True,2,111,0.47,"modpow invalid (3, -1, 7); modpow invalid (3, 2, -7)"
+R2,real,C7,v6.0 modpow: negative exponent silently returns 1 (no validation),invariant,ok,False,0,16,0.05,
+R2,real,C7,v6.0 modpow: negative exponent silently returns 1 (no validation),property,ok,False,0,2048,0.09,
+R2,real,C7,v6.0 modpow: negative exponent silently returns 1 (no validation),metamorphic,ok,False,0,856,0.28,
+R2,real,C7,v6.0 modpow: negative exponent silently returns 1 (no validation),differential,ok,False,0,1865,0.09,
+R2,real,C7,v6.0 modpow: negative exponent silently returns 1 (no validation),exhaustive,ok,False,0,39423,0.24,
+R3,real,C7,v6.0 isqrt: Newton seed Number(n) overflows to Infinity for n > 2^1024,unit,ok,False,0,192,7.6,
+R3,real,C7,v6.0 isqrt: Newton seed Number(n) overflows to Infinity for n > 2^1024,boundary,ok,True,2,111,0.62,isqrt(17218479456385750618067377696052635483579924745448689921733236816400740691241745619397484537236046173286370919031961587788584927290816661024991609882728717344659503471655990880884679896520055123906467064419056526231345685268240569209892573766037966584735183775739433978714578587782701380797240772477647874555986712746271362892227516205318914435913511141036261376); isqrt(17218479456385750618067377696052635483579924745448689921733236816400740691241745619397484537236046173286370919031961587788584927290816661024991609882728717344659503471655990880884679896520055123906467064419056526231345685268240569209892573766037966584735183775739433978714578587782701380797240772477647874555986712746271362892227516205318914435913511141036261375)
+R3,real,C7,v6.0 isqrt: Newton seed Number(n) overflows to Infinity for n > 2^1024,invariant,ok,False,0,16,0.04,
+R3,real,C7,v6.0 isqrt: Newton seed Number(n) overflows to Infinity for n > 2^1024,property,ok,True,26,2048,0.07,isqrt bracket
+R3,real,C7,v6.0 isqrt: Newton seed Number(n) overflows to Infinity for n > 2^1024,metamorphic,ok,True,13,856,0.31,isqrt scaling
+R3,real,C7,v6.0 isqrt: Newton seed Number(n) overflows to Infinity for n > 2^1024,differential,ok,True,24,1865,0.06,isqrt==math.isqrt
+R3,real,C7,v6.0 isqrt: Newton seed Number(n) overflows to Infinity for n > 2^1024,exhaustive,ok,False,0,39423,0.16,
+R4,real,C8,"v6.0 dashboard RSA: composite p or q accepted (spec: p, q distinct primes)",unit,ok,False,0,192,7.6,
+R4,real,C8,"v6.0 dashboard RSA: composite p or q accepted (spec: p, q distinct primes)",boundary,ok,True,3,111,0.52,"rsa rejects (15, 7); rsa rejects (9, 25); rsa rejects (7, 7)"
+R4,real,C8,"v6.0 dashboard RSA: composite p or q accepted (spec: p, q distinct primes)",invariant,ok,False,0,16,0.05,
+R4,real,C8,"v6.0 dashboard RSA: composite p or q accepted (spec: p, q distinct primes)",property,ok,False,0,2048,0.07,
+R4,real,C8,"v6.0 dashboard RSA: composite p or q accepted (spec: p, q distinct primes)",metamorphic,ok,False,0,856,0.37,
+R4,real,C8,"v6.0 dashboard RSA: composite p or q accepted (spec: p, q distinct primes)",differential,ok,False,0,1865,0.06,
+R4,real,C8,"v6.0 dashboard RSA: composite p or q accepted (spec: p, q distinct primes)",exhaustive,ok,True,871,39423,0.25,rsa rejects
+H01,hand,C4,mod() without normalisation: negative remainders,unit,ok,True,9,192,7.56,"RSA p=61,q=53,e=17: n=3233, d=2753, c(65)=2790; КТО (Сунь-цзи): 2 mod 3, 3 mod 5, 2 mod 7 → 23 mod 105; ECC 𝔽₉₇ (y²=x³+2x+3): 2P = (80,10), 3P = (80,87), 5P = O для P=(3,6)"
+H01,hand,C4,mod() without normalisation: negative remainders,boundary,ok,True,7,111,0.63,"modinv(3, 7); modinv(10, 17); modpow(-2, 3, 7); crt[[2, 3], [3, 5], [2, 7]]; crt[[1, 4], [3, 6]]"
+H01,hand,C4,mod() without normalisation: negative remainders,invariant,ok,True,1,16,0.05,crt congruences
+H01,hand,C4,mod() without normalisation: negative remainders,property,ok,True,130,2048,0.08,inverse
+H01,hand,C4,mod() without normalisation: negative remainders,metamorphic,ok,True,54,856,0.32,modpow base periodic; modpow exponent additivity
+H01,hand,C4,mod() without normalisation: negative remainders,differential,ok,True,147,1865,0.09,modinv==oracle
+H01,hand,C4,mod() without normalisation: negative remainders,exhaustive,ok,True,1086,39423,0.23,modinv
+H02,hand,C4,gcd() without abs(): negative results,unit,ok,True,1,192,26.88,"LWE-атака через ґратки (вбудовування Каннана + LLL): знаходить розв’язок із шумом ≤ B у ≥ 80% випадкових ключів n = 2…3, m = 8, q = 97, B = 1; повний перебір q^n підтверджує, що розв’язок існує"
+H02,hand,C4,gcd() without abs(): negative results,boundary,ok,True,1,111,0.6,"gcd(-7, -14)"
+H02,hand,C4,gcd() without abs(): negative results,invariant,ok,False,0,16,0.04,
+H02,hand,C4,gcd() without abs(): negative results,property,ok,True,45,2048,0.1,gcd divides
+H02,hand,C4,gcd() without abs(): negative results,metamorphic,ok,True,27,856,0.28,gcd symmetry/sign/shift/scale
+H02,hand,C4,gcd() without abs(): negative results,differential,ok,True,49,1865,0.06,gcd==oracle
+H02,hand,C4,gcd() without abs(): negative results,exhaustive,ok,True,840,39423,0.21,gcd
+H03,hand,C1,gcd loop stops at remainder 1 (wrong termination condition),unit,ok,True,9,192,4.86,"КТО (Сунь-цзи): 2 mod 3, 3 mod 5, 2 mod 7 → 23 mod 105; Афінний шифр a=5, b=8: AFFINE CIPHER → IHHWVC SWFRCP; Контроль: КТО → 23 mod 105"
+H03,hand,C1,gcd loop stops at remainder 1 (wrong termination condition),boundary,ok,True,8,111,0.07,"gcd(18446744073709551616, 18446744073709551617); crt[[2, 3], [3, 5], [2, 7]]; carm(4); carm(8); carm(16)"
+H03,hand,C1,gcd loop stops at remainder 1 (wrong termination condition),invariant,ok,True,1,16,0.04,crt congruences
+H03,hand,C1,gcd loop stops at remainder 1 (wrong termination condition),property,ok,True,102,2048,0.08,gcd divides
+H03,hand,C1,gcd loop stops at remainder 1 (wrong termination condition),metamorphic,ok,True,52,856,0.17,gcd symmetry/sign/shift/scale
+H03,hand,C1,gcd loop stops at remainder 1 (wrong termination condition),differential,ok,True,177,1865,0.07,gcd==oracle
+H03,hand,C1,gcd loop stops at remainder 1 (wrong termination condition),exhaustive,ok,True,2407,39423,0.21,gcd
+H04,hand,C5,xgcd: wrong sign in the s-recurrence,unit,ok,True,12,192,6.96,Безу: 240·x + 46·y = НСД; 35x + 22y = 1 → розв’язок підставляється; −12x + 18y = 6 (від’ємний коефіцієнт)
+H04,hand,C5,xgcd: wrong sign in the s-recurrence,boundary,ok,True,5,111,0.58,"xgcd(-4, 6); xgcd(18446744073709551616, 18446744073709551617); modinv(3, 7); modinv(10, 17); crt[[1, 4], [3, 6]]"
+H04,hand,C5,xgcd: wrong sign in the s-recurrence,invariant,ok,True,5,16,0.04,"bezout(240, 46); bezout(35, 22); bezout(252, 105); inv; dio subst"
+H04,hand,C5,xgcd: wrong sign in the s-recurrence,property,ok,True,192,2048,0.08,bezout
+H04,hand,C5,xgcd: wrong sign in the s-recurrence,metamorphic,ok,True,21,856,0.29,crt permutation
+H04,hand,C5,xgcd: wrong sign in the s-recurrence,differential,ok,True,126,1865,0.08,xgcd==oracle
+H04,hand,C5,xgcd: wrong sign in the s-recurrence,exhaustive,ok,True,1789,39423,0.18,xgcd
+H05,hand,C5,xgcd: coefficients not negated when g < 0,unit,ok,False,0,192,7.18,
+H05,hand,C5,xgcd: coefficients not negated when g < 0,boundary,ok,True,2,111,0.53,"xgcd(-7, -14); dio(-6, 10, 14)"
+H05,hand,C5,xgcd: coefficients not negated when g < 0,invariant,ok,False,0,16,0.04,
+H05,hand,C5,xgcd: coefficients not negated when g < 0,property,ok,True,84,2048,0.08,bezout
+H05,hand,C5,xgcd: coefficients not negated when g < 0,metamorphic,ok,False,0,856,0.28,
+H05,hand,C5,xgcd: coefficients not negated when g < 0,differential,ok,True,49,1865,0.09,xgcd==oracle
+H05,hand,C5,xgcd: coefficients not negated when g < 0,exhaustive,ok,True,1800,39423,0.19,xgcd
+H06,hand,C5,xgcd: Bezout coefficients swapped,unit,ok,True,17,192,6.78,Безу: 240·x + 46·y = НСД; 35x + 22y = 1 → розв’язок підставляється; 0·x + 5y = 10 → y = 2 (нульовий коефіцієнт)
+H06,hand,C5,xgcd: Bezout coefficients swapped,boundary,ok,True,12,111,0.49,"xgcd(0, 5); xgcd(5, 0); xgcd(18446744073709551616, 18446744073709551617); modinv(3, 7); modinv(-3, 7)"
+H06,hand,C5,xgcd: Bezout coefficients swapped,invariant,ok,True,6,16,0.04,"bezout(240, 46); bezout(35, 22); bezout(252, 105); inv; dio subst"
+H06,hand,C5,xgcd: Bezout coefficients swapped,property,ok,True,307,2048,0.07,bezout
+H06,hand,C5,xgcd: Bezout coefficients swapped,metamorphic,ok,True,29,856,0.27,crt permutation
+H06,hand,C5,xgcd: Bezout coefficients swapped,differential,ok,True,228,1865,0.07,xgcd==oracle
+H06,hand,C5,xgcd: Bezout coefficients swapped,exhaustive,ok,True,3189,39423,0.21,xgcd
+H07,hand,C3,modinv returns the unreduced coefficient,unit,ok,True,4,192,7.36,"RSA p=61,q=53,e=17: n=3233, d=2753, c(65)=2790; Контроль: 3⁻¹ mod 40 = 27; Властивість: a·a⁻¹ ≡ 1 (mod m) для 200 пар"
+H07,hand,C3,modinv returns the unreduced coefficient,boundary,ok,True,2,111,0.53,"modinv(3, 7); modinv(10, 17)"
+H07,hand,C3,modinv returns the unreduced coefficient,invariant,ok,False,0,16,0.09,
+H07,hand,C3,modinv returns the unreduced coefficient,property,ok,True,43,2048,0.11,inverse
+H07,hand,C3,modinv returns the unreduced coefficient,metamorphic,ok,False,0,856,0.34,
+H07,hand,C3,modinv returns the unreduced coefficient,differential,ok,True,33,1865,0.08,modinv==oracle
+H07,hand,C3,modinv returns the unreduced coefficient,exhaustive,ok,True,303,39423,0.22,modinv
+H08,hand,C7,modinv: special case m = 1 removed,unit,ok,False,0,192,7.64,
+H08,hand,C7,modinv: special case m = 1 removed,boundary,ok,False,0,111,0.52,
+H08,hand,C7,modinv: special case m = 1 removed,invariant,ok,False,0,16,0.04,
+H08,hand,C7,modinv: special case m = 1 removed,property,ok,False,0,2048,0.08,
+H08,hand,C7,modinv: special case m = 1 removed,metamorphic,ok,False,0,856,0.34,
+H08,hand,C7,modinv: special case m = 1 removed,differential,ok,False,0,1865,0.08,
+H08,hand,C7,modinv: special case m = 1 removed,exhaustive,ok,False,0,39423,0.25,
+H09,hand,C1,modinv accepts non-coprime a (g != 0 instead of g == 1),unit,ok,False,0,192,7.62,
+H09,hand,C1,modinv accepts non-coprime a (g != 0 instead of g == 1),boundary,ok,True,2,111,0.47,"modinv(2, 4); modinv(7, 7)"
+H09,hand,C1,modinv accepts non-coprime a (g != 0 instead of g == 1),invariant,ok,False,0,16,0.04,
+H09,hand,C1,modinv accepts non-coprime a (g != 0 instead of g == 1),property,ok,True,59,2048,0.08,inverse
+H09,hand,C1,modinv accepts non-coprime a (g != 0 instead of g == 1),metamorphic,ok,False,0,856,0.28,
+H09,hand,C1,modinv accepts non-coprime a (g != 0 instead of g == 1),differential,ok,True,64,1865,0.09,modinv==oracle
+H09,hand,C1,modinv accepts non-coprime a (g != 0 instead of g == 1),exhaustive,ok,True,420,39423,0.23,modinv
+H10,hand,C3,modpow: missing reduction of the accumulator,unit,ok,True,11,192,8.6,"4¹³ mod 497 = 445; 2¹⁰⁰ mod (10⁹+7) = 976371285; RSA p=61,q=53,e=17: n=3233, d=2753, c(65)=2790"
+H10,hand,C3,modpow: missing reduction of the accumulator,boundary,ok,True,8,111,3.29,"modpow(2, 10, 1000); modpow(-2, 3, 7); modpow(7, 560, 561); isPrime(2305843009213693951); isPrime(170141183460469231731687303715884105727)"
+H10,hand,C3,modpow: missing reduction of the accumulator,invariant,ok,True,3,16,0.04,rsa roundtrip via modpow; M61 Fermat-consistent; rsa round trip
+H10,hand,C3,modpow: missing reduction of the accumulator,property,ok,True,183,2048,0.07,modpow range/identities
+H10,hand,C3,modpow: missing reduction of the accumulator,metamorphic,ok,True,64,856,57.5,modpow exponent additivity
+H10,hand,C3,modpow: missing reduction of the accumulator,differential,ok,True,186,1865,0.09,modpow==pow
+H10,hand,C3,modpow: missing reduction of the accumulator,exhaustive,ok,True,2671,39423,0.23,modpow
+H11,hand,C4,modpow: base not normalised (negative bases),unit,ok,False,0,192,7.4,
+H11,hand,C4,modpow: base not normalised (negative bases),boundary,ok,True,1,111,0.49,"modpow(-2, 3, 7)"
+H11,hand,C4,modpow: base not normalised (negative bases),invariant,ok,False,0,16,0.04,
+H11,hand,C4,modpow: base not normalised (negative bases),property,ok,True,18,2048,0.07,modpow range/identities
+H11,hand,C4,modpow: base not normalised (negative bases),metamorphic,ok,True,14,856,0.31,modpow base periodic; modpow exponent additivity
+H11,hand,C4,modpow: base not normalised (negative bases),differential,ok,True,22,1865,0.1,modpow==pow
+H11,hand,C4,modpow: base not normalised (negative bases),exhaustive,ok,True,225,39423,0.26,modpow
+H12,hand,C2,modpow: loop bound off by one (e > 1),unit,ok,True,timeout,192,180.1,timeout
+H12,hand,C2,modpow: loop bound off by one (e > 1),boundary,ok,True,11,111,3.28,"modpow(2, 10, 1000); modpow(-2, 3, 7); modpow(3, 1, 7); modpow(7, 560, 561); modpow(2, 1180591620717411303424, 618970019642690137449562111)"
+H12,hand,C2,modpow: loop bound off by one (e > 1),invariant,ok,True,3,16,0.04,rsa roundtrip via modpow; M61 Fermat-consistent; rsa round trip
+H12,hand,C2,modpow: loop bound off by one (e > 1),property,ok,True,139,2048,0.08,modpow range/identities
+H12,hand,C2,modpow: loop bound off by one (e > 1),metamorphic,ok,True,49,856,55.69,modpow exponent additivity
+H12,hand,C2,modpow: loop bound off by one (e > 1),differential,ok,True,226,1865,0.07,modpow==pow
+H12,hand,C2,modpow: loop bound off by one (e > 1),exhaustive,ok,True,3188,39423,0.18,modpow
+H13,hand,C7,modpow: special case m = 1 removed,unit,ok,False,0,192,7.47,
+H13,hand,C7,modpow: special case m = 1 removed,boundary,ok,True,1,111,0.66,"modpow(5, 0, 1)"
+H13,hand,C7,modpow: special case m = 1 removed,invariant,ok,False,0,16,0.06,
+H13,hand,C7,modpow: special case m = 1 removed,property,ok,True,3,2048,0.09,modpow range/identities
+H13,hand,C7,modpow: special case m = 1 removed,metamorphic,ok,False,0,856,0.27,
+H13,hand,C7,modpow: special case m = 1 removed,differential,ok,True,1,1865,0.07,modpow==pow
+H13,hand,C7,modpow: special case m = 1 removed,exhaustive,ok,True,15,39423,0.18,modpow
+H14,hand,C2,isqrt: final correction uses < instead of <=,unit,ok,False,0,192,8.1,
+H14,hand,C2,isqrt: final correction uses < instead of <=,boundary,ok,False,0,111,0.72,
+H14,hand,C2,isqrt: final correction uses < instead of <=,invariant,ok,False,0,16,0.06,
+H14,hand,C2,isqrt: final correction uses < instead of <=,property,ok,False,0,2048,0.1,
+H14,hand,C2,isqrt: final correction uses < instead of <=,metamorphic,ok,False,0,856,0.38,
+H14,hand,C2,isqrt: final correction uses < instead of <=,differential,ok,False,0,1865,0.1,
+H14,hand,C2,isqrt: final correction uses < instead of <=,exhaustive,ok,False,0,39423,0.21,
+H15,hand,C7,isqrt: small-n shortcut changed (n < 1),unit,ok,False,0,192,7.52,
+H15,hand,C7,isqrt: small-n shortcut changed (n < 1),boundary,ok,False,0,111,0.78,
+H15,hand,C7,isqrt: small-n shortcut changed (n < 1),invariant,ok,False,0,16,0.06,
+H15,hand,C7,isqrt: small-n shortcut changed (n < 1),property,ok,False,0,2048,0.1,
+H15,hand,C7,isqrt: small-n shortcut changed (n < 1),metamorphic,ok,False,0,856,0.31,
+H15,hand,C7,isqrt: small-n shortcut changed (n < 1),differential,ok,False,0,1865,0.07,
+H15,hand,C7,isqrt: small-n shortcut changed (n < 1),exhaustive,ok,False,0,39423,0.21,
+H16,hand,C6,"primality: only 12 bases (ψ12 accepted), Lucas kept",unit,ok,False,0,192,7.74,
+H16,hand,C6,"primality: only 12 bases (ψ12 accepted), Lucas kept",boundary,ok,True,2,111,0.07,isPrime(318665857834031151167461); factorBig(318665857834031151167461)
+H16,hand,C6,"primality: only 12 bases (ψ12 accepted), Lucas kept",invariant,ok,False,0,16,0.05,
+H16,hand,C6,"primality: only 12 bases (ψ12 accepted), Lucas kept",property,ok,False,0,2048,0.1,
+H16,hand,C6,"primality: only 12 bases (ψ12 accepted), Lucas kept",metamorphic,ok,False,0,856,0.32,
+H16,hand,C6,"primality: only 12 bases (ψ12 accepted), Lucas kept",differential,ok,False,0,1865,0.08,
+H16,hand,C6,"primality: only 12 bases (ψ12 accepted), Lucas kept",exhaustive,ok,False,0,39423,0.24,
+H17,hand,C6,primality: ψ13 constant mistyped ×10 (certainty over-claimed),unit,ok,False,0,192,6.91,
+H17,hand,C6,primality: ψ13 constant mistyped ×10 (certainty over-claimed),boundary,ok,True,1,111,0.46,isPrime(3317044064679887385961981)
+H17,hand,C6,primality: ψ13 constant mistyped ×10 (certainty over-claimed),invariant,ok,False,0,16,0.04,
+H17,hand,C6,primality: ψ13 constant mistyped ×10 (certainty over-claimed),property,ok,False,0,2048,0.07,
+H17,hand,C6,primality: ψ13 constant mistyped ×10 (certainty over-claimed),metamorphic,ok,False,0,856,0.25,
+H17,hand,C6,primality: ψ13 constant mistyped ×10 (certainty over-claimed),differential,ok,False,0,1865,0.06,
+H17,hand,C6,primality: ψ13 constant mistyped ×10 (certainty over-claimed),exhaustive,ok,False,0,39423,0.17,
+H18,hand,C6,Miller–Rabin round ignores x = n − 1,unit,ok,True,2,192,8.79,"Міллер — Рабін: 561 (Кармайкл) складене, 2⁶¹−1 просте, 2⁶⁷−1 складене; Захист 2.0: демонстрація RSA — контрольний приклад 61·53, e=17, m=65 → n=3233, d=2753, c=2790; великі прості (BigInt) і некоректні вхідні"
+H18,hand,C6,Miller–Rabin round ignores x = n − 1,boundary,ok,True,5,111,3.46,"isPrime(2305843009213693951); isPrime(170141183460469231731687303715884105727); certainty(170141183460469231731687303715884105727); factorBig(318665857834031151167461); rsa(61,53,17,65)"
+H18,hand,C6,Miller–Rabin round ignores x = n − 1,invariant,ok,True,2,16,0.04,M61 Fermat-consistent; rsa round trip
+H18,hand,C6,Miller–Rabin round ignores x = n − 1,property,ok,True,111,2048,0.06,rsa round trip
+H18,hand,C6,Miller–Rabin round ignores x = n − 1,metamorphic,ok,True,5,856,54.66,isPrime == single factor
+H18,hand,C6,Miller–Rabin round ignores x = n − 1,differential,ok,True,117,1865,0.09,isPrime==oracle
+H18,hand,C6,Miller–Rabin round ignores x = n − 1,exhaustive,ok,True,2029,39423,0.22,isPrime
+H19,hand,C2,Miller–Rabin squaring loop one iteration short,unit,ok,True,1,192,8.86,"Захист 2.0: демонстрація RSA — контрольний приклад 61·53, e=17, m=65 → n=3233, d=2753, c=2790; великі прості (BigInt) і некоректні вхідні"
+H19,hand,C2,Miller–Rabin squaring loop one iteration short,boundary,ok,True,3,111,5.03,"factorBig(318665857834031151167461); factorBig(18446744073709551617); rsa(61,53,17,65)"
+H19,hand,C2,Miller–Rabin squaring loop one iteration short,invariant,ok,True,1,16,0.04,rsa round trip
+H19,hand,C2,Miller–Rabin squaring loop one iteration short,property,ok,True,80,2048,0.07,rsa round trip
+H19,hand,C2,Miller–Rabin squaring loop one iteration short,metamorphic,ok,True,2,856,17.1,isPrime == single factor
+H19,hand,C2,Miller–Rabin squaring loop one iteration short,differential,ok,True,90,1865,0.1,isPrime==oracle; rsa==pow
+H19,hand,C2,Miller–Rabin squaring loop one iteration short,exhaustive,ok,True,1119,39423,0.24,isPrime
+H20,hand,C6,strong Lucas: V_d = 0 not accepted,unit,ok,False,0,192,6.83,
+H20,hand,C6,strong Lucas: V_d = 0 not accepted,boundary,ok,False,0,111,0.48,
+H20,hand,C6,strong Lucas: V_d = 0 not accepted,invariant,ok,False,0,16,0.04,
+H20,hand,C6,strong Lucas: V_d = 0 not accepted,property,ok,False,0,2048,0.07,
+H20,hand,C6,strong Lucas: V_d = 0 not accepted,metamorphic,ok,False,0,856,0.21,
+H20,hand,C6,strong Lucas: V_d = 0 not accepted,differential,ok,False,0,1865,0.06,
+H20,hand,C6,strong Lucas: V_d = 0 not accepted,exhaustive,ok,False,0,39423,0.19,
+H21,hand,C6,strong Lucas: wrong Selfridge stopping rule (Jacobi = +1),unit,ok,False,0,192,6.8,
+H21,hand,C6,strong Lucas: wrong Selfridge stopping rule (Jacobi = +1),boundary,ok,True,2,111,0.48,isPrime(170141183460469231731687303715884105727); certainty(170141183460469231731687303715884105727)
+H21,hand,C6,strong Lucas: wrong Selfridge stopping rule (Jacobi = +1),invariant,ok,False,0,16,0.04,
+H21,hand,C6,strong Lucas: wrong Selfridge stopping rule (Jacobi = +1),property,ok,False,0,2048,0.07,
+H21,hand,C6,strong Lucas: wrong Selfridge stopping rule (Jacobi = +1),metamorphic,ok,False,0,856,0.25,
+H21,hand,C6,strong Lucas: wrong Selfridge stopping rule (Jacobi = +1),differential,ok,False,0,1865,0.07,
+H21,hand,C6,strong Lucas: wrong Selfridge stopping rule (Jacobi = +1),exhaustive,ok,False,0,39423,0.19,
+H22,hand,C8,dio: step not divided by g (solutions missed),unit,ok,False,0,192,6.78,
+H22,hand,C8,dio: step not divided by g (solutions missed),boundary,ok,False,0,111,0.52,
+H22,hand,C8,dio: step not divided by g (solutions missed),invariant,ok,False,0,16,0.05,
+H22,hand,C8,dio: step not divided by g (solutions missed),property,ok,False,0,2048,0.12,
+H22,hand,C8,dio: step not divided by g (solutions missed),metamorphic,ok,False,0,856,0.25,
+H22,hand,C8,dio: step not divided by g (solutions missed),differential,ok,True,16,1865,0.06,dio==oracle
+H22,hand,C8,dio: step not divided by g (solutions missed),exhaustive,ok,True,456,39423,0.2,dio
+H23,hand,C4,dio: solvability test with > 0 (negative c),unit,ok,False,0,192,6.78,
+H23,hand,C4,dio: solvability test with > 0 (negative c),boundary,ok,False,0,111,0.47,
+H23,hand,C4,dio: solvability test with > 0 (negative c),invariant,ok,False,0,16,0.04,
+H23,hand,C4,dio: solvability test with > 0 (negative c),property,ok,True,15,2048,0.08,dio substitution
+H23,hand,C4,dio: solvability test with > 0 (negative c),metamorphic,ok,False,0,856,0.28,
+H23,hand,C4,dio: solvability test with > 0 (negative c),differential,ok,True,13,1865,0.07,dio==oracle
+H23,hand,C4,dio: solvability test with > 0 (negative c),exhaustive,ok,True,384,39423,0.22,dio
+H24,hand,C7,dio: a = b = 0 special case removed,unit,ok,True,1,192,6.83,0x + 0y = 0 → будь-яка пара; 0x + 0y = 3 → немає
+H24,hand,C7,dio: a = b = 0 special case removed,boundary,ok,True,2,111,0.41,"dio(0, 0, 0); dio(0, 0, 5)"
+H24,hand,C7,dio: a = b = 0 special case removed,invariant,ok,False,0,16,0.04,
+H24,hand,C7,dio: a = b = 0 special case removed,property,ok,False,0,2048,0.08,
+H24,hand,C7,dio: a = b = 0 special case removed,metamorphic,ok,False,0,856,0.27,
+H24,hand,C7,dio: a = b = 0 special case removed,differential,ok,False,0,1865,0.09,
+H24,hand,C7,dio: a = b = 0 special case removed,exhaustive,ok,True,17,39423,0.22,dio
+H25,hand,C5,dio: y0 not scaled by c/g,unit,ok,True,4,192,6.66,"0·x + 5y = 10 → y = 2 (нульовий коефіцієнт); 3x + 5y = 7, x,y ≥ 0 → 0 розв’язків; 5x + 8y = 150, x,y ≥ 0 → 4 розв’язки"
+H25,hand,C5,dio: y0 not scaled by c/g,boundary,ok,True,5,111,0.43,"dio(0, 4, 8); dio(6, 10, 14); dio(-6, 10, 14); dio(1, -1, 0); dio(6, 10, -14)"
+H25,hand,C5,dio: y0 not scaled by c/g,invariant,ok,False,0,16,0.04,
+H25,hand,C5,dio: y0 not scaled by c/g,property,ok,True,112,2048,0.06,dio substitution
+H25,hand,C5,dio: y0 not scaled by c/g,metamorphic,ok,False,0,856,0.23,
+H25,hand,C5,dio: y0 not scaled by c/g,differential,ok,False,0,1865,0.06,
+H25,hand,C5,dio: y0 not scaled by c/g,exhaustive,ok,True,1448,39423,0.17,dio
+H26,hand,C8,dio: wrong sign of the y-step,unit,ok,True,3,192,6.53,"3x + 5y = 7, x,y ≥ 0 → 0 розв’язків; 5x + 8y = 150, x,y ≥ 0 → 4 розв’язки; Контроль: 5x + 8y = 150 — (6, 15) є розв’язком сім’ї"
+H26,hand,C8,dio: wrong sign of the y-step,boundary,ok,False,0,111,0.48,
+H26,hand,C8,dio: wrong sign of the y-step,invariant,ok,True,1,16,0.04,dio subst
+H26,hand,C8,dio: wrong sign of the y-step,property,ok,True,114,2048,0.07,dio substitution
+H26,hand,C8,dio: wrong sign of the y-step,metamorphic,ok,False,0,856,0.27,
+H26,hand,C8,dio: wrong sign of the y-step,differential,ok,False,0,1865,0.08,
+H26,hand,C8,dio: wrong sign of the y-step,exhaustive,ok,True,1920,39423,0.2,dio
+H27,hand,C1,crt: consistency tested modulo m instead of gcd,unit,ok,True,3,192,6.59,"КТО (Сунь-цзи): 2 mod 3, 3 mod 5, 2 mod 7 → 23 mod 105; КТО не взаємно прості: 2 mod 6, 6 mod 10 → 26 mod 30; Контроль: КТО → 23 mod 105"
+H27,hand,C1,crt: consistency tested modulo m instead of gcd,boundary,ok,True,2,111,0.5,"crt[[2, 3], [3, 5], [2, 7]]; crt[[1, 4], [3, 6]]"
+H27,hand,C1,crt: consistency tested modulo m instead of gcd,invariant,ok,True,1,16,0.05,crt congruences
+H27,hand,C1,crt: consistency tested modulo m instead of gcd,property,ok,False,0,2048,0.07,
+H27,hand,C1,crt: consistency tested modulo m instead of gcd,metamorphic,ok,True,2,856,0.28,crt permutation
+H27,hand,C1,crt: consistency tested modulo m instead of gcd,differential,ok,True,48,1865,0.08,crt==bruteforce
+H27,hand,C1,crt: consistency tested modulo m instead of gcd,exhaustive,ok,True,1092,39423,0.17,crt
+H28,hand,C3,crt: product of moduli instead of lcm,unit,ok,True,1,192,6.52,"КТО не взаємно прості: 2 mod 6, 6 mod 10 → 26 mod 30"
+H28,hand,C3,crt: product of moduli instead of lcm,boundary,ok,True,2,111,0.48,"crt[[1, 4], [3, 6]]; crt[[0, 6], [0, 4]]"
+H28,hand,C3,crt: product of moduli instead of lcm,invariant,ok,False,0,16,0.04,
+H28,hand,C3,crt: product of moduli instead of lcm,property,ok,False,0,2048,0.07,
+H28,hand,C3,crt: product of moduli instead of lcm,metamorphic,ok,True,3,856,0.26,crt permutation
+H28,hand,C3,crt: product of moduli instead of lcm,differential,ok,True,12,1865,0.1,crt==bruteforce
+H28,hand,C3,crt: product of moduli instead of lcm,exhaustive,ok,True,234,39423,0.25,crt
+H29,hand,C7,crt: m2 = 1 special case removed,unit,ok,False,0,192,6.66,
+H29,hand,C7,crt: m2 = 1 special case removed,boundary,ok,False,0,111,0.51,
+H29,hand,C7,crt: m2 = 1 special case removed,invariant,ok,False,0,16,0.04,
+H29,hand,C7,crt: m2 = 1 special case removed,property,ok,False,0,2048,0.08,
+H29,hand,C7,crt: m2 = 1 special case removed,metamorphic,ok,False,0,856,0.25,
+H29,hand,C7,crt: m2 = 1 special case removed,differential,ok,False,0,1865,0.08,
+H29,hand,C7,crt: m2 = 1 special case removed,exhaustive,ok,False,0,39423,0.17,
+H30,hand,C3,crt: merged residue not reduced,unit,ok,False,0,192,6.29,
+H30,hand,C3,crt: merged residue not reduced,boundary,ok,False,0,111,0.38,
+H30,hand,C3,crt: merged residue not reduced,invariant,ok,False,0,16,0.04,
+H30,hand,C3,crt: merged residue not reduced,property,ok,False,0,2048,0.07,
+H30,hand,C3,crt: merged residue not reduced,metamorphic,ok,False,0,856,0.23,
+H30,hand,C3,crt: merged residue not reduced,differential,ok,False,0,1865,0.06,
+H30,hand,C3,crt: merged residue not reduced,exhaustive,ok,False,0,39423,0.21,
+H31,hand,C4,crt: residues not normalised (r % m),unit,ok,False,0,192,6.79,
+H31,hand,C4,crt: residues not normalised (r % m),boundary,ok,True,1,111,0.56,"crt[[-1, 7]]"
+H31,hand,C4,crt: residues not normalised (r % m),invariant,ok,False,0,16,0.05,
+H31,hand,C4,crt: residues not normalised (r % m),property,ok,True,19,2048,0.07,crt congruences
+H31,hand,C4,crt: residues not normalised (r % m),metamorphic,ok,False,0,856,0.26,
+H31,hand,C4,crt: residues not normalised (r % m),differential,ok,True,19,1865,0.08,crt==bruteforce
+H31,hand,C4,crt: residues not normalised (r % m),exhaustive,ok,False,0,39423,0.22,
+H32,hand,C1,pell: stops on the negative Pell equation as well,unit,ok,True,6,192,6.73,"Пелль D=2 → (3, 2); Пелль D=13 → (649, 180); Пелль D=61 → (1766319049, 226153980)"
+H32,hand,C1,pell: stops on the negative Pell equation as well,boundary,ok,True,4,111,0.51,pell(2); pell(13); pell(61); pell(109)
+H32,hand,C1,pell: stops on the negative Pell equation as well,invariant,ok,True,3,16,0.05,pell eq 61; pell eq 13; pell eq 2
+H32,hand,C1,pell: stops on the negative Pell equation as well,property,ok,True,8,2048,0.08,pell equation
+H32,hand,C1,pell: stops on the negative Pell equation as well,metamorphic,ok,False,0,856,0.25,
+H32,hand,C1,pell: stops on the negative Pell equation as well,differential,ok,True,12,1865,0.06,pell==bruteforce
+H32,hand,C1,pell: stops on the negative Pell equation as well,exhaustive,ok,True,20,39423,0.19,pell
+H33,hand,C2,pell: continued-fraction partial quotient off by one,unit,ok,True,5,192,15.14,"Пелль D=2 → (3, 2); Пелль D=13 → (649, 180); Пелль D=61 → (1766319049, 226153980)"
+H33,hand,C2,pell: continued-fraction partial quotient off by one,boundary,ok,True,4,111,20.47,pell(2); pell(13); pell(61); pell(109)
+H33,hand,C2,pell: continued-fraction partial quotient off by one,invariant,ok,True,1,16,20.11,pell eq 2
+H33,hand,C2,pell: continued-fraction partial quotient off by one,property,ok,True,10,2048,0.08,pell equation
+H33,hand,C2,pell: continued-fraction partial quotient off by one,metamorphic,ok,True,2,856,0.26,pell D·k² solution maps to D
+H33,hand,C2,pell: continued-fraction partial quotient off by one,differential,ok,True,20,1865,0.06,pell==bruteforce
+H33,hand,C2,pell: continued-fraction partial quotient off by one,exhaustive,ok,True,29,39423,20.2,pell
+H34,hand,C7,pell: perfect-square check removed,unit,ok,True,1,192,6.84,Пелль D=9 (квадрат) → тривіальний випадок
+H34,hand,C7,pell: perfect-square check removed,boundary,ok,True,2,111,0.52,pell(1); pell(4)
+H34,hand,C7,pell: perfect-square check removed,invariant,ok,False,0,16,0.04,
+H34,hand,C7,pell: perfect-square check removed,property,ok,True,5,2048,0.08,pell equation
+H34,hand,C7,pell: perfect-square check removed,metamorphic,ok,False,0,856,0.28,
+H34,hand,C7,pell: perfect-square check removed,differential,ok,True,1,1865,0.07,pell==bruteforce
+H34,hand,C7,pell: perfect-square check removed,exhaustive,ok,True,9,39423,0.16,pell
+H35,hand,C1,jacobi: wrong residue classes for the (2/n) rule,unit,ok,True,1,192,6.62,"Якобі (5/21)=1, (2/15)=1, (3/7)=−1"
+H35,hand,C1,jacobi: wrong residue classes for the (2/n) rule,boundary,ok,True,3,111,0.54,"jacobi(2, 7); jacobi(1001, 9907); jacobi(2, 15)"
+H35,hand,C1,jacobi: wrong residue classes for the (2/n) rule,invariant,ok,False,0,16,0.04,
+H35,hand,C1,jacobi: wrong residue classes for the (2/n) rule,property,ok,False,0,2048,0.07,
+H35,hand,C1,jacobi: wrong residue classes for the (2/n) rule,metamorphic,ok,True,25,856,0.25,jacobi multiplicative/periodic
+H35,hand,C1,jacobi: wrong residue classes for the (2/n) rule,differential,ok,True,58,1865,0.06,jacobi==euler
+H35,hand,C1,jacobi: wrong residue classes for the (2/n) rule,exhaustive,ok,True,408,39423,0.17,jacobi
+H36,hand,C1,jacobi: reciprocity sign condition uses OR,unit,ok,True,1,192,6.69,"Якобі (5/21)=1, (2/15)=1, (3/7)=−1"
+H36,hand,C1,jacobi: reciprocity sign condition uses OR,boundary,ok,True,4,111,0.59,"jacobi(2, 7); jacobi(3, 7); jacobi(1001, 9907); jacobi(2, 15)"
+H36,hand,C1,jacobi: reciprocity sign condition uses OR,invariant,ok,False,0,16,0.05,
+H36,hand,C1,jacobi: reciprocity sign condition uses OR,property,ok,False,0,2048,0.07,
+H36,hand,C1,jacobi: reciprocity sign condition uses OR,metamorphic,ok,True,31,856,0.26,jacobi multiplicative/periodic
+H36,hand,C1,jacobi: reciprocity sign condition uses OR,differential,ok,True,61,1865,0.07,jacobi==euler
+H36,hand,C1,jacobi: reciprocity sign condition uses OR,exhaustive,ok,True,722,39423,0.21,jacobi
+H37,hand,C7,"jacobi: gcd(a, n) > 1 case not mapped to 0",unit,ok,False,0,192,6.71,
+H37,hand,C7,"jacobi: gcd(a, n) > 1 case not mapped to 0",boundary,ok,True,1,111,0.53,"jacobi(5, 15)"
+H37,hand,C7,"jacobi: gcd(a, n) > 1 case not mapped to 0",invariant,ok,False,0,16,0.04,
+H37,hand,C7,"jacobi: gcd(a, n) > 1 case not mapped to 0",property,ok,True,31,2048,0.07,jacobi range/zero
+H37,hand,C7,"jacobi: gcd(a, n) > 1 case not mapped to 0",metamorphic,ok,True,13,856,0.26,jacobi multiplicative/periodic
+H37,hand,C7,"jacobi: gcd(a, n) > 1 case not mapped to 0",differential,ok,True,27,1865,0.07,jacobi==euler
+H37,hand,C7,"jacobi: gcd(a, n) > 1 case not mapped to 0",exhaustive,ok,True,349,39423,0.2,jacobi
+H38,hand,C8,phi ignores prime multiplicities,unit,ok,True,4,192,7.08,"Контроль: φ(100) = 40; φ(36)=12, μ(30)=−1, τ(360)=24, σ(28)=56; Тотожність Гауса Σφ(d)=n для n=360"
+H38,hand,C8,phi ignores prime multiplicities,boundary,ok,True,2,111,0.49,phi(36); phi(1024)
+H38,hand,C8,phi ignores prime multiplicities,invariant,ok,False,0,16,0.04,
+H38,hand,C8,phi ignores prime multiplicities,property,ok,False,0,2048,0.08,
+H38,hand,C8,phi ignores prime multiplicities,metamorphic,ok,False,0,856,0.29,
+H38,hand,C8,phi ignores prime multiplicities,differential,ok,True,67,1865,0.06,phi==count
+H38,hand,C8,phi ignores prime multiplicities,exhaustive,ok,True,156,39423,0.18,phi
+H39,hand,C2,factorBig trial-division bound d*d < n,unit,ok,False,0,192,6.98,
+H39,hand,C2,factorBig trial-division bound d*d < n,boundary,ok,False,0,111,0.49,
+H39,hand,C2,factorBig trial-division bound d*d < n,invariant,ok,False,0,16,0.05,
+H39,hand,C2,factorBig trial-division bound d*d < n,property,ok,False,0,2048,0.08,
+H39,hand,C2,factorBig trial-division bound d*d < n,metamorphic,ok,False,0,856,0.28,
+H39,hand,C2,factorBig trial-division bound d*d < n,differential,ok,False,0,1865,0.07,
+H39,hand,C2,factorBig trial-division bound d*d < n,exhaustive,ok,False,0,39423,0.2,
+H40,hand,C6,factorBig: probable flag only far above ψ13,unit,ok,False,0,192,6.77,
+H40,hand,C6,factorBig: probable flag only far above ψ13,boundary,ok,False,0,111,0.47,
+H40,hand,C6,factorBig: probable flag only far above ψ13,invariant,ok,False,0,16,0.03,
+H40,hand,C6,factorBig: probable flag only far above ψ13,property,ok,False,0,2048,0.07,
+H40,hand,C6,factorBig: probable flag only far above ψ13,metamorphic,ok,False,0,856,0.25,
+H40,hand,C6,factorBig: probable flag only far above ψ13,differential,ok,False,0,1865,0.07,
+H40,hand,C6,factorBig: probable flag only far above ψ13,exhaustive,ok,False,0,39423,0.17,
+H41,hand,C8,Carmichael λ(2^e) = 2^(e−1) for e ≥ 3 (spec: 2^(e−2)),unit,ok,True,1,192,6.85,"λ(15)=4, λ(8)=2, λ(561)=80"
+H41,hand,C8,Carmichael λ(2^e) = 2^(e−1) for e ≥ 3 (spec: 2^(e−2)),boundary,ok,True,2,111,0.49,carm(8); carm(16)
+H41,hand,C8,Carmichael λ(2^e) = 2^(e−1) for e ≥ 3 (spec: 2^(e−2)),invariant,ok,False,0,16,0.05,
+H41,hand,C8,Carmichael λ(2^e) = 2^(e−1) for e ≥ 3 (spec: 2^(e−2)),property,ok,False,0,2048,0.08,
+H41,hand,C8,Carmichael λ(2^e) = 2^(e−1) for e ≥ 3 (spec: 2^(e−2)),metamorphic,ok,False,0,856,0.27,
+H41,hand,C8,Carmichael λ(2^e) = 2^(e−1) for e ≥ 3 (spec: 2^(e−2)),differential,ok,True,8,1865,0.08,carm==bruteforce
+H41,hand,C8,Carmichael λ(2^e) = 2^(e−1) for e ≥ 3 (spec: 2^(e−2)),exhaustive,ok,True,13,39423,0.2,carm
+A001,auto,AUTO,"core.js:44 'ction modinv(a,m){if(m===1n)return 0n;const r=xgcd(m' -> '0n'",unit,ok,False,0,192,6.99,
+A001,auto,AUTO,"core.js:44 'ction modinv(a,m){if(m===1n)return 0n;const r=xgcd(m' -> '0n'",boundary,ok,False,0,111,0.54,
+A001,auto,AUTO,"core.js:44 'ction modinv(a,m){if(m===1n)return 0n;const r=xgcd(m' -> '0n'",invariant,ok,False,0,16,0.05,
+A001,auto,AUTO,"core.js:44 'ction modinv(a,m){if(m===1n)return 0n;const r=xgcd(m' -> '0n'",property,ok,False,0,2048,0.08,
+A001,auto,AUTO,"core.js:44 'ction modinv(a,m){if(m===1n)return 0n;const r=xgcd(m' -> '0n'",metamorphic,ok,False,0,856,0.25,
+A001,auto,AUTO,"core.js:44 'ction modinv(a,m){if(m===1n)return 0n;const r=xgcd(m' -> '0n'",differential,ok,False,0,1865,0.08,
+A001,auto,AUTO,"core.js:44 'ction modinv(a,m){if(m===1n)return 0n;const r=xgcd(m' -> '0n'",exhaustive,ok,False,0,39423,0.17,
+A002,auto,AUTO,core.js:57 'i<s;i++){x=x*x%n;if(x===n-1n)return true}return fal' -> '+',unit,ok,True,1,192,8.74,"Захист 2.0: демонстрація RSA — контрольний приклад 61·53, e=17, m=65 → n=3233, d=2753, c=2790; великі прості (BigInt) і некоректні вхідні"
+A002,auto,AUTO,core.js:57 'i<s;i++){x=x*x%n;if(x===n-1n)return true}return fal' -> '+',boundary,ok,True,3,111,4.93,"factorBig(318665857834031151167461); factorBig(18446744073709551617); rsa(61,53,17,65)"
+A002,auto,AUTO,core.js:57 'i<s;i++){x=x*x%n;if(x===n-1n)return true}return fal' -> '+',invariant,ok,True,1,16,0.05,rsa round trip
+A002,auto,AUTO,core.js:57 'i<s;i++){x=x*x%n;if(x===n-1n)return true}return fal' -> '+',property,ok,True,80,2048,0.09,rsa round trip
+A002,auto,AUTO,core.js:57 'i<s;i++){x=x*x%n;if(x===n-1n)return true}return fal' -> '+',metamorphic,ok,True,2,856,17.88,isPrime == single factor
+A002,auto,AUTO,core.js:57 'i<s;i++){x=x*x%n;if(x===n-1n)return true}return fal' -> '+',differential,ok,True,90,1865,0.08,isPrime==oracle; rsa==pow
+A002,auto,AUTO,core.js:57 'i<s;i++){x=x*x%n;if(x===n-1n)return true}return fal' -> '+',exhaustive,ok,True,1119,39423,0.2,isPrime
+A003,auto,AUTO,"adv.js:52 'steps:L,coprime:cp.length===0,cp,bad:[i,g,diff]}}' -> '!=='",unit,ok,False,0,192,6.51,
+A003,auto,AUTO,"adv.js:52 'steps:L,coprime:cp.length===0,cp,bad:[i,g,diff]}}' -> '!=='",boundary,ok,False,0,111,0.51,
+A003,auto,AUTO,"adv.js:52 'steps:L,coprime:cp.length===0,cp,bad:[i,g,diff]}}' -> '!=='",invariant,ok,False,0,16,0.04,
+A003,auto,AUTO,"adv.js:52 'steps:L,coprime:cp.length===0,cp,bad:[i,g,diff]}}' -> '!=='",property,ok,False,0,2048,0.07,
+A003,auto,AUTO,"adv.js:52 'steps:L,coprime:cp.length===0,cp,bad:[i,g,diff]}}' -> '!=='",metamorphic,ok,False,0,856,0.25,
+A003,auto,AUTO,"adv.js:52 'steps:L,coprime:cp.length===0,cp,bad:[i,g,diff]}}' -> '!=='",differential,ok,False,0,1865,0.06,
+A003,auto,AUTO,"adv.js:52 'steps:L,coprime:cp.length===0,cp,bad:[i,g,diff]}}' -> '!=='",exhaustive,ok,False,0,39423,0.17,
+A004,auto,AUTO,"core.js:62 ';let d=n+1n,s=0;while((d&1n)===0n){d>>=1n;s++}' -> '0n'",unit,ok,False,0,192,7.11,
+A004,auto,AUTO,"core.js:62 ';let d=n+1n,s=0;while((d&1n)===0n){d>>=1n;s++}' -> '0n'",boundary,ok,True,timeout,111,90.1,timeout
+A004,auto,AUTO,"core.js:62 ';let d=n+1n,s=0;while((d&1n)===0n){d>>=1n;s++}' -> '0n'",invariant,ok,False,0,16,0.05,
+A004,auto,AUTO,"core.js:62 ';let d=n+1n,s=0;while((d&1n)===0n){d>>=1n;s++}' -> '0n'",property,ok,False,0,2048,0.07,
+A004,auto,AUTO,"core.js:62 ';let d=n+1n,s=0;while((d&1n)===0n){d>>=1n;s++}' -> '0n'",metamorphic,ok,False,0,856,0.33,
+A004,auto,AUTO,"core.js:62 ';let d=n+1n,s=0;while((d&1n)===0n){d>>=1n;s++}' -> '0n'",differential,ok,False,0,1865,0.07,
+A004,auto,AUTO,"core.js:62 ';let d=n+1n,s=0;while((d&1n)===0n){d>>=1n;s++}' -> '0n'",exhaustive,ok,False,0,39423,0.16,
+A005,auto,AUTO,"core.js:57 't x=modpow(a,d,n);if(x===1n||x===n-1n)return true;fo' -> '0n'",unit,ok,True,2,192,8.44,"Міллер — Рабін: 561 (Кармайкл) складене, 2⁶¹−1 просте, 2⁶⁷−1 складене; Захист 2.0: демонстрація RSA — контрольний приклад 61·53, e=17, m=65 → n=3233, d=2753, c=2790; великі прості (BigInt) і некоректні вхідні"
+A005,auto,AUTO,"core.js:57 't x=modpow(a,d,n);if(x===1n||x===n-1n)return true;fo' -> '0n'",boundary,ok,True,5,111,3.27,"isPrime(2305843009213693951); isPrime(170141183460469231731687303715884105727); certainty(170141183460469231731687303715884105727); factorBig(318665857834031151167461); rsa(61,53,17,65)"
+A005,auto,AUTO,"core.js:57 't x=modpow(a,d,n);if(x===1n||x===n-1n)return true;fo' -> '0n'",invariant,ok,True,2,16,0.05,M61 Fermat-consistent; rsa round trip
+A005,auto,AUTO,"core.js:57 't x=modpow(a,d,n);if(x===1n||x===n-1n)return true;fo' -> '0n'",property,ok,True,109,2048,0.1,rsa round trip
+A005,auto,AUTO,"core.js:57 't x=modpow(a,d,n);if(x===1n||x===n-1n)return true;fo' -> '0n'",metamorphic,ok,True,5,856,56.07,isPrime == single factor
+A005,auto,AUTO,"core.js:57 't x=modpow(a,d,n);if(x===1n||x===n-1n)return true;fo' -> '0n'",differential,ok,True,116,1865,0.07,isPrime==oracle
+A005,auto,AUTO,"core.js:57 't x=modpow(a,d,n);if(x===1n||x===n-1n)return true;fo' -> '0n'",exhaustive,ok,True,2010,39423,0.21,isPrime
+A006,auto,AUTO,core.js:46 'r(Math.sqrt(Number(n)))):1n<<BigInt(Math.ceil(n.toSt' -> '0n',unit,ok,False,0,192,7.78,
+A006,auto,AUTO,core.js:46 'r(Math.sqrt(Number(n)))):1n<<BigInt(Math.ceil(n.toSt' -> '0n',boundary,ok,True,timeout,111,90.09,timeout
+A006,auto,AUTO,core.js:46 'r(Math.sqrt(Number(n)))):1n<<BigInt(Math.ceil(n.toSt' -> '0n',invariant,ok,False,0,16,0.05,
+A006,auto,AUTO,core.js:46 'r(Math.sqrt(Number(n)))):1n<<BigInt(Math.ceil(n.toSt' -> '0n',property,ok,True,timeout,2048,90.09,timeout
+A006,auto,AUTO,core.js:46 'r(Math.sqrt(Number(n)))):1n<<BigInt(Math.ceil(n.toSt' -> '0n',metamorphic,ok,True,timeout,856,90.1,timeout
+A006,auto,AUTO,core.js:46 'r(Math.sqrt(Number(n)))):1n<<BigInt(Math.ceil(n.toSt' -> '0n',differential,ok,True,timeout,1865,90.09,timeout
+A006,auto,AUTO,core.js:46 'r(Math.sqrt(Number(n)))):1n<<BigInt(Math.ceil(n.toSt' -> '0n',exhaustive,ok,False,0,39423,0.19,
+A007,auto,AUTO,"adv.js:52 'g!==0n){L.push((i+1)+') '+T('НЕСУМІСНО: x ≡ ','INCO' -> '-'",unit,ok,True,1,192,7.68,"КТО несумісна: 1 mod 4, 2 mod 6 → немає розв’язку"
+A007,auto,AUTO,"adv.js:52 'g!==0n){L.push((i+1)+') '+T('НЕСУМІСНО: x ≡ ','INCO' -> '-'",boundary,ok,True,1,111,0.54,"crt[[1, 4], [2, 6]]"
+A007,auto,AUTO,"adv.js:52 'g!==0n){L.push((i+1)+') '+T('НЕСУМІСНО: x ≡ ','INCO' -> '-'",invariant,ok,False,0,16,0.04,
+A007,auto,AUTO,"adv.js:52 'g!==0n){L.push((i+1)+') '+T('НЕСУМІСНО: x ≡ ','INCO' -> '-'",property,ok,True,67,2048,0.07,crt congruences
+A007,auto,AUTO,"adv.js:52 'g!==0n){L.push((i+1)+') '+T('НЕСУМІСНО: x ≡ ','INCO' -> '-'",metamorphic,ok,True,32,856,0.24,crt permutation
+A007,auto,AUTO,"adv.js:52 'g!==0n){L.push((i+1)+') '+T('НЕСУМІСНО: x ≡ ','INCO' -> '-'",differential,ok,True,55,1865,0.07,crt==bruteforce
+A007,auto,AUTO,"adv.js:52 'g!==0n){L.push((i+1)+') '+T('НЕСУМІСНО: x ≡ ','INCO' -> '-'",exhaustive,ok,True,528,39423,0.15,crt
+A008,auto,AUTO,"core.js:57 '{let x=modpow(a,d,n);if(x===1n||x===n-1n)return true;' -> '!=='",unit,ok,True,3,192,7.73,"Міллер — Рабін: 561 (Кармайкл) складене, 2⁶¹−1 просте, 2⁶⁷−1 складене; Факторизація 2⁶⁴+1 (F₆) = 274177 · 67280421310721; Захист 2.0: демонстрація RSA — контрольний приклад 61·53, e=17, m=65 → n=3233, d=2753, c=2790; великі прості (BigInt) і некоректні вхідні"
+A008,auto,AUTO,"core.js:57 '{let x=modpow(a,d,n);if(x===1n||x===n-1n)return true;' -> '!=='",boundary,ok,True,6,111,3.1,isPrime(2305843009213693951); isPrime(170141183460469231731687303715884105727); certainty(170141183460469231731687303715884105727); factorBig(318665857834031151167461); factorBig(18446744073709551617)
+A008,auto,AUTO,"core.js:57 '{let x=modpow(a,d,n);if(x===1n||x===n-1n)return true;' -> '!=='",invariant,ok,True,2,16,0.04,M61 Fermat-consistent; rsa round trip
+A008,auto,AUTO,"core.js:57 '{let x=modpow(a,d,n);if(x===1n||x===n-1n)return true;' -> '!=='",property,ok,True,228,2048,0.09,prime => Fermat & no small factor
+A008,auto,AUTO,"core.js:57 '{let x=modpow(a,d,n);if(x===1n||x===n-1n)return true;' -> '!=='",metamorphic,ok,True,19,856,49.66,isPrime == single factor
+A008,auto,AUTO,"core.js:57 '{let x=modpow(a,d,n);if(x===1n||x===n-1n)return true;' -> '!=='",differential,ok,True,139,1865,0.07,isPrime==oracle
+A008,auto,AUTO,"core.js:57 '{let x=modpow(a,d,n);if(x===1n||x===n-1n)return true;' -> '!=='",exhaustive,ok,True,2634,39423,0.19,isPrime
+A009,auto,AUTO,"core.js:45 'dinv)');if(m===1n)return 0n;let r=1n;b=mod(b,m);whil' -> '1n'",unit,ok,False,0,192,7.45,
+A009,auto,AUTO,"core.js:45 'dinv)');if(m===1n)return 0n;let r=1n;b=mod(b,m);whil' -> '1n'",boundary,ok,True,1,111,0.49,"modpow(5, 0, 1)"
+A009,auto,AUTO,"core.js:45 'dinv)');if(m===1n)return 0n;let r=1n;b=mod(b,m);whil' -> '1n'",invariant,ok,False,0,16,0.05,
+A009,auto,AUTO,"core.js:45 'dinv)');if(m===1n)return 0n;let r=1n;b=mod(b,m);whil' -> '1n'",property,ok,True,6,2048,0.07,modpow range/identities
+A009,auto,AUTO,"core.js:45 'dinv)');if(m===1n)return 0n;let r=1n;b=mod(b,m);whil' -> '1n'",metamorphic,ok,True,5,856,0.26,modpow exponent additivity
+A009,auto,AUTO,"core.js:45 'dinv)');if(m===1n)return 0n;let r=1n;b=mod(b,m);whil' -> '1n'",differential,ok,True,10,1865,0.07,modpow==pow
+A009,auto,AUTO,"core.js:45 'dinv)');if(m===1n)return 0n;let r=1n;b=mod(b,m);whil' -> '1n'",exhaustive,ok,True,180,39423,0.17,modpow
+A010,auto,AUTO,core.js:66 ' if(U===0n||V===0n)return true;for(' -> '1n',unit,ok,False,0,192,6.93,
+A010,auto,AUTO,core.js:66 ' if(U===0n||V===0n)return true;for(' -> '1n',boundary,ok,False,0,111,0.66,
+A010,auto,AUTO,core.js:66 ' if(U===0n||V===0n)return true;for(' -> '1n',invariant,ok,False,0,16,0.06,
+A010,auto,AUTO,core.js:66 ' if(U===0n||V===0n)return true;for(' -> '1n',property,ok,False,0,2048,0.08,
+A010,auto,AUTO,core.js:66 ' if(U===0n||V===0n)return true;for(' -> '1n',metamorphic,ok,False,0,856,0.27,
+A010,auto,AUTO,core.js:66 ' if(U===0n||V===0n)return true;for(' -> '1n',differential,ok,False,0,1865,0.09,
+A010,auto,AUTO,core.js:66 ' if(U===0n||V===0n)return true;for(' -> '1n',exhaustive,ok,False,0,39423,0.22,
+A011,auto,AUTO,core.js:45 'nt (use modinv)');if(m===1n)return 0n;let r=1n;b=mod' -> '0n',unit,ok,False,0,192,7.07,
+A011,auto,AUTO,core.js:45 'nt (use modinv)');if(m===1n)return 0n;let r=1n;b=mod' -> '0n',boundary,ok,True,1,111,0.45,"modpow(5, 0, 1)"
+A011,auto,AUTO,core.js:45 'nt (use modinv)');if(m===1n)return 0n;let r=1n;b=mod' -> '0n',invariant,ok,False,0,16,0.04,
+A011,auto,AUTO,core.js:45 'nt (use modinv)');if(m===1n)return 0n;let r=1n;b=mod' -> '0n',property,ok,True,3,2048,0.06,modpow range/identities
+A011,auto,AUTO,core.js:45 'nt (use modinv)');if(m===1n)return 0n;let r=1n;b=mod' -> '0n',metamorphic,ok,False,0,856,0.23,
+A011,auto,AUTO,core.js:45 'nt (use modinv)');if(m===1n)return 0n;let r=1n;b=mod' -> '0n',differential,ok,True,1,1865,0.07,modpow==pow
+A011,auto,AUTO,core.js:45 'nt (use modinv)');if(m===1n)return 0n;let r=1n;b=mod' -> '0n',exhaustive,ok,True,15,39423,0.17,modpow
+A012,auto,AUTO,"m6.js:25 'd(a,n);let r=1;while(a!==0n){while(a%2n===0n){a/=2n;' -> '1n'",unit,ok,True,timeout,192,180.1,timeout
+A012,auto,AUTO,"m6.js:25 'd(a,n);let r=1;while(a!==0n){while(a%2n===0n){a/=2n;' -> '1n'",boundary,ok,True,timeout,111,90.09,timeout
+A012,auto,AUTO,"m6.js:25 'd(a,n);let r=1;while(a!==0n){while(a%2n===0n){a/=2n;' -> '1n'",invariant,ok,False,0,16,0.06,
+A012,auto,AUTO,"m6.js:25 'd(a,n);let r=1;while(a!==0n){while(a%2n===0n){a/=2n;' -> '1n'",property,ok,True,timeout,2048,90.1,timeout
+A012,auto,AUTO,"m6.js:25 'd(a,n);let r=1;while(a!==0n){while(a%2n===0n){a/=2n;' -> '1n'",metamorphic,ok,True,timeout,856,90.09,timeout
+A012,auto,AUTO,"m6.js:25 'd(a,n);let r=1;while(a!==0n){while(a%2n===0n){a/=2n;' -> '1n'",differential,ok,True,timeout,1865,90.09,timeout
+A012,auto,AUTO,"m6.js:25 'd(a,n);let r=1;while(a!==0n){while(a%2n===0n){a/=2n;' -> '1n'",exhaustive,ok,True,timeout,39423,90.09,timeout
+A013,auto,AUTO,m6.js:9 ' for(let d=17n;d<100000n&&d*d<=n;d+=2n){wh' -> '<=',unit,ok,False,0,192,6.74,
+A013,auto,AUTO,m6.js:9 ' for(let d=17n;d<100000n&&d*d<=n;d+=2n){wh' -> '<=',boundary,ok,False,0,111,0.56,
+A013,auto,AUTO,m6.js:9 ' for(let d=17n;d<100000n&&d*d<=n;d+=2n){wh' -> '<=',invariant,ok,False,0,16,0.04,
+A013,auto,AUTO,m6.js:9 ' for(let d=17n;d<100000n&&d*d<=n;d+=2n){wh' -> '<=',property,ok,False,0,2048,0.07,
+A013,auto,AUTO,m6.js:9 ' for(let d=17n;d<100000n&&d*d<=n;d+=2n){wh' -> '<=',metamorphic,ok,False,0,856,0.31,
+A013,auto,AUTO,m6.js:9 ' for(let d=17n;d<100000n&&d*d<=n;d+=2n){wh' -> '<=',differential,ok,False,0,1865,0.07,
+A013,auto,AUTO,m6.js:9 ' for(let d=17n;d<100000n&&d*d<=n;d+=2n){wh' -> '<=',exhaustive,ok,False,0,39423,0.2,
+A014,auto,AUTO,"core.js:66 '*Qk,n);Qk=Qk*Qk%n;if(V===0n)return true}return false' -> '1n'",unit,ok,False,0,192,7.15,
+A014,auto,AUTO,"core.js:66 '*Qk,n);Qk=Qk*Qk%n;if(V===0n)return true}return false' -> '1n'",boundary,ok,True,2,111,0.5,isPrime(170141183460469231731687303715884105727); certainty(170141183460469231731687303715884105727)
+A014,auto,AUTO,"core.js:66 '*Qk,n);Qk=Qk*Qk%n;if(V===0n)return true}return false' -> '1n'",invariant,ok,False,0,16,0.05,
+A014,auto,AUTO,"core.js:66 '*Qk,n);Qk=Qk*Qk%n;if(V===0n)return true}return false' -> '1n'",property,ok,False,0,2048,0.08,
+A014,auto,AUTO,"core.js:66 '*Qk,n);Qk=Qk*Qk%n;if(V===0n)return true}return false' -> '1n'",metamorphic,ok,False,0,856,0.27,
+A014,auto,AUTO,"core.js:66 '*Qk,n);Qk=Qk*Qk%n;if(V===0n)return true}return false' -> '1n'",differential,ok,False,0,1865,0.06,
+A014,auto,AUTO,"core.js:66 '*Qk,n);Qk=Qk*Qk%n;if(V===0n)return true}return false' -> '1n'",exhaustive,ok,False,0,39423,0.23,
+A015,auto,AUTO,m6.js:9 '*d<=n;d+=2n){while(n%d===0n){add(d);n/=d}}' -> '1n',unit,ok,True,3,192,24.71,Факторизація 10¹²+39 (просте); Властивість: factor(n) множиться назад до n (n ≤ 2000); Властивість: Ейлер a^φ(n) ≡ 1 для 300 пар
+A015,auto,AUTO,m6.js:9 '*d<=n;d+=2n){while(n%d===0n){add(d);n/=d}}' -> '1n',boundary,ok,True,2,111,0.13,factorBig(318665857834031151167461); factorBig(9409)
+A015,auto,AUTO,m6.js:9 '*d<=n;d+=2n){while(n%d===0n){add(d);n/=d}}' -> '1n',invariant,ok,False,0,16,0.04,
+A015,auto,AUTO,m6.js:9 '*d<=n;d+=2n){while(n%d===0n){add(d);n/=d}}' -> '1n',property,ok,True,18,2048,43.16,factor product
+A015,auto,AUTO,m6.js:9 '*d<=n;d+=2n){while(n%d===0n){add(d);n/=d}}' -> '1n',metamorphic,ok,True,20,856,0.18,isPrime == single factor
+A015,auto,AUTO,m6.js:9 '*d<=n;d+=2n){while(n%d===0n){add(d);n/=d}}' -> '1n',differential,ok,True,32,1865,43.54,phi==count; factor==oracle
+A015,auto,AUTO,m6.js:9 '*d<=n;d+=2n){while(n%d===0n){add(d);n/=d}}' -> '1n',exhaustive,ok,True,2,39423,17.97,phi; factor
+A016,auto,AUTO,m6.js:25 '=0n){while(a%2n===0n){a/=2n;const m=n%8n;if(m===3n||' -> '1n',unit,ok,True,timeout,192,180.1,timeout
+A016,auto,AUTO,m6.js:25 '=0n){while(a%2n===0n){a/=2n;const m=n%8n;if(m===3n||' -> '1n',boundary,ok,True,timeout,111,90.09,timeout
+A016,auto,AUTO,m6.js:25 '=0n){while(a%2n===0n){a/=2n;const m=n%8n;if(m===3n||' -> '1n',invariant,ok,False,0,16,0.04,
+A016,auto,AUTO,m6.js:25 '=0n){while(a%2n===0n){a/=2n;const m=n%8n;if(m===3n||' -> '1n',property,ok,True,timeout,2048,90.09,timeout
+A016,auto,AUTO,m6.js:25 '=0n){while(a%2n===0n){a/=2n;const m=n%8n;if(m===3n||' -> '1n',metamorphic,ok,True,timeout,856,90.09,timeout
+A016,auto,AUTO,m6.js:25 '=0n){while(a%2n===0n){a/=2n;const m=n%8n;if(m===3n||' -> '1n',differential,ok,True,timeout,1865,90.09,timeout
+A016,auto,AUTO,m6.js:25 '=0n){while(a%2n===0n){a/=2n;const m=n%8n;if(m===3n||' -> '1n',exhaustive,ok,True,timeout,39423,90.1,timeout
+A017,auto,AUTO,"m6.js:20 'e-2);else l=pw(p,e-1)*(p-1n);return lcm(r,l)},1n);' -> '0n'",unit,ok,True,1,192,7.17,"λ(15)=4, λ(8)=2, λ(561)=80"
+A017,auto,AUTO,"m6.js:20 'e-2);else l=pw(p,e-1)*(p-1n);return lcm(r,l)},1n);' -> '0n'",boundary,ok,True,1,111,0.56,carm(561)
+A017,auto,AUTO,"m6.js:20 'e-2);else l=pw(p,e-1)*(p-1n);return lcm(r,l)},1n);' -> '0n'",invariant,ok,False,0,16,0.04,
+A017,auto,AUTO,"m6.js:20 'e-2);else l=pw(p,e-1)*(p-1n);return lcm(r,l)},1n);' -> '0n'",property,ok,True,42,2048,0.08,carmichael exponent
+A017,auto,AUTO,"m6.js:20 'e-2);else l=pw(p,e-1)*(p-1n);return lcm(r,l)},1n);' -> '0n'",metamorphic,ok,False,0,856,0.3,
+A017,auto,AUTO,"m6.js:20 'e-2);else l=pw(p,e-1)*(p-1n);return lcm(r,l)},1n);' -> '0n'",differential,ok,True,46,1865,0.07,carm==bruteforce
+A017,auto,AUTO,"m6.js:20 'e-2);else l=pw(p,e-1)*(p-1n);return lcm(r,l)},1n);' -> '0n'",exhaustive,ok,True,121,39423,0.2,carm
+A018,auto,AUTO,"core.js:83 'xgcd(a,b),g=r.g;if(c%g!==0n)return{ok:false,g,steps:' -> '1n'",unit,ok,True,8,192,6.77,35x + 22y = 1 → розв’язок підставляється; 6x + 9y = 7 → розв’язків немає (3 ∤ 7); −12x + 18y = 6 (від’ємний коефіцієнт)
+A018,auto,AUTO,"core.js:83 'xgcd(a,b),g=r.g;if(c%g!==0n)return{ok:false,g,steps:' -> '1n'",boundary,ok,True,6,111,0.47,"dio(0, 4, 8); dio(6, 10, 14); dio(6, 10, 15); dio(-6, 10, 14); dio(1, -1, 0)"
+A018,auto,AUTO,"core.js:83 'xgcd(a,b),g=r.g;if(c%g!==0n)return{ok:false,g,steps:' -> '1n'",invariant,ok,True,1,16,0.05,dio subst
+A018,auto,AUTO,"core.js:83 'xgcd(a,b),g=r.g;if(c%g!==0n)return{ok:false,g,steps:' -> '1n'",property,ok,True,123,2048,0.08,dio substitution
+A018,auto,AUTO,"core.js:83 'xgcd(a,b),g=r.g;if(c%g!==0n)return{ok:false,g,steps:' -> '1n'",metamorphic,ok,True,6,856,0.33,dio scale/swap invariance
+A018,auto,AUTO,"core.js:83 'xgcd(a,b),g=r.g;if(c%g!==0n)return{ok:false,g,steps:' -> '1n'",differential,ok,True,122,1865,0.1,dio==oracle
+A018,auto,AUTO,"core.js:83 'xgcd(a,b),g=r.g;if(c%g!==0n)return{ok:false,g,steps:' -> '1n'",exhaustive,ok,True,2312,39423,0.2,dio
+A019,auto,AUTO,"core.js:45 'f(m===1n)return 0n;let r=1n;b=mod(b,m);while(e>0n){i' -> '0n'",unit,ok,True,timeout,192,180.11,timeout
+A019,auto,AUTO,"core.js:45 'f(m===1n)return 0n;let r=1n;b=mod(b,m);while(e>0n){i' -> '0n'",boundary,ok,True,12,111,5.06,"modpow(2, 10, 1000); modpow(0, 0, 7); modpow(-2, 3, 7); modpow(3, 1, 7); modpow(7, 560, 561)"
+A019,auto,AUTO,"core.js:45 'f(m===1n)return 0n;let r=1n;b=mod(b,m);while(e>0n){i' -> '0n'",invariant,ok,True,3,16,0.04,rsa roundtrip via modpow; M61 Fermat-consistent; rsa round trip
+A019,auto,AUTO,"core.js:45 'f(m===1n)return 0n;let r=1n;b=mod(b,m);while(e>0n){i' -> '0n'",property,ok,True,166,2048,0.09,modpow range/identities
+A019,auto,AUTO,"core.js:45 'f(m===1n)return 0n;let r=1n;b=mod(b,m);while(e>0n){i' -> '0n'",metamorphic,ok,True,5,856,56.0,isPrime == single factor
+A019,auto,AUTO,"core.js:45 'f(m===1n)return 0n;let r=1n;b=mod(b,m);while(e>0n){i' -> '0n'",differential,ok,True,253,1865,0.07,modpow==pow
+A019,auto,AUTO,"core.js:45 'f(m===1n)return 0n;let r=1n;b=mod(b,m);while(e>0n){i' -> '0n'",exhaustive,ok,True,4269,39423,0.17,modpow
+A020,auto,AUTO,"core.js:45 't r=1n;b=mod(b,m);while(e>0n){if(e&1n)r=r*b%m;b=b*b' -> '>='",unit,ok,True,timeout,192,180.1,timeout
+A020,auto,AUTO,"core.js:45 't r=1n;b=mod(b,m);while(e>0n){if(e&1n)r=r*b%m;b=b*b' -> '>='",boundary,ok,True,timeout,111,90.1,timeout
+A020,auto,AUTO,"core.js:45 't r=1n;b=mod(b,m);while(e>0n){if(e&1n)r=r*b%m;b=b*b' -> '>='",invariant,ok,True,timeout,16,90.09,timeout
+A020,auto,AUTO,"core.js:45 't r=1n;b=mod(b,m);while(e>0n){if(e&1n)r=r*b%m;b=b*b' -> '>='",property,ok,True,timeout,2048,90.09,timeout
+A020,auto,AUTO,"core.js:45 't r=1n;b=mod(b,m);while(e>0n){if(e&1n)r=r*b%m;b=b*b' -> '>='",metamorphic,ok,True,timeout,856,90.09,timeout
+A020,auto,AUTO,"core.js:45 't r=1n;b=mod(b,m);while(e>0n){if(e&1n)r=r*b%m;b=b*b' -> '>='",differential,ok,True,timeout,1865,90.09,timeout
+A020,auto,AUTO,"core.js:45 't r=1n;b=mod(b,m);while(e>0n){if(e&1n)r=r*b%m;b=b*b' -> '>='",exhaustive,ok,True,timeout,39423,90.09,timeout
+A021,auto,AUTO,"adv.js:52 ' x ≡ ')+x+' (mod '+M+') '+T('та','and')+' x ≡ '+ri+' -> '-'",unit,ok,False,0,192,7.5,
+A021,auto,AUTO,"adv.js:52 ' x ≡ ')+x+' (mod '+M+') '+T('та','and')+' x ≡ '+ri+' -> '-'",boundary,ok,False,0,111,0.49,
+A021,auto,AUTO,"adv.js:52 ' x ≡ ')+x+' (mod '+M+') '+T('та','and')+' x ≡ '+ri+' -> '-'",invariant,ok,False,0,16,0.04,
+A021,auto,AUTO,"adv.js:52 ' x ≡ ')+x+' (mod '+M+') '+T('та','and')+' x ≡ '+ri+' -> '-'",property,ok,False,0,2048,0.07,
+A021,auto,AUTO,"adv.js:52 ' x ≡ ')+x+' (mod '+M+') '+T('та','and')+' x ≡ '+ri+' -> '-'",metamorphic,ok,False,0,856,0.26,
+A021,auto,AUTO,"adv.js:52 ' x ≡ ')+x+' (mod '+M+') '+T('та','and')+' x ≡ '+ri+' -> '-'",differential,ok,False,0,1865,0.09,
+A021,auto,AUTO,"adv.js:52 ' x ≡ ')+x+' (mod '+M+') '+T('та','and')+' x ≡ '+ri+' -> '-'",exhaustive,ok,False,0,39423,0.26,
+A022,auto,AUTO,core.js:60 'ction strongLucas(n){if(n<3n||(n&1n)===0n)return n=' -> '<=',unit,ok,False,0,192,7.0,
+A022,auto,AUTO,core.js:60 'ction strongLucas(n){if(n<3n||(n&1n)===0n)return n=' -> '<=',boundary,ok,False,0,111,0.57,
+A022,auto,AUTO,core.js:60 'ction strongLucas(n){if(n<3n||(n&1n)===0n)return n=' -> '<=',invariant,ok,False,0,16,0.05,
+A022,auto,AUTO,core.js:60 'ction strongLucas(n){if(n<3n||(n&1n)===0n)return n=' -> '<=',property,ok,False,0,2048,0.08,
+A022,auto,AUTO,core.js:60 'ction strongLucas(n){if(n<3n||(n&1n)===0n)return n=' -> '<=',metamorphic,ok,False,0,856,0.24,
+A022,auto,AUTO,core.js:60 'ction strongLucas(n){if(n<3n||(n&1n)===0n)return n=' -> '<=',differential,ok,False,0,1865,0.07,
+A022,auto,AUTO,core.js:60 'ction strongLucas(n){if(n<3n||(n&1n)===0n)return n=' -> '<=',exhaustive,ok,False,0,39423,0.17,
+A023,auto,AUTO,"m6.js:25 ')r=-r}[a,n]=[n,a];if(a%4n===3n&&n%4n===3n)r=-r;a%=n}r' -> '!=='",unit,ok,True,1,192,7.14,"Якобі (5/21)=1, (2/15)=1, (3/7)=−1"
+A023,auto,AUTO,"m6.js:25 ')r=-r}[a,n]=[n,a];if(a%4n===3n&&n%4n===3n)r=-r;a%=n}r' -> '!=='",boundary,ok,True,2,111,0.48,"jacobi(3, 7); jacobi(1001, 9907)"
+A023,auto,AUTO,"m6.js:25 ')r=-r}[a,n]=[n,a];if(a%4n===3n&&n%4n===3n)r=-r;a%=n}r' -> '!=='",invariant,ok,False,0,16,0.04,
+A023,auto,AUTO,"m6.js:25 ')r=-r}[a,n]=[n,a];if(a%4n===3n&&n%4n===3n)r=-r;a%=n}r' -> '!=='",property,ok,False,0,2048,0.08,
+A023,auto,AUTO,"m6.js:25 ')r=-r}[a,n]=[n,a];if(a%4n===3n&&n%4n===3n)r=-r;a%=n}r' -> '!=='",metamorphic,ok,True,28,856,0.28,jacobi multiplicative/periodic
+A023,auto,AUTO,"m6.js:25 ')r=-r}[a,n]=[n,a];if(a%4n===3n&&n%4n===3n)r=-r;a%=n}r' -> '!=='",differential,ok,True,61,1865,0.07,jacobi==euler
+A023,auto,AUTO,"m6.js:25 ')r=-r}[a,n]=[n,a];if(a%4n===3n&&n%4n===3n)r=-r;a%=n}r' -> '!=='",exhaustive,ok,True,522,39423,0.17,jacobi
+A024,auto,AUTO,"m6.js:25 'tion jacobi(a,n){if(n<=0n||n%2n===0n)throw Error('n ' -> '&&'",unit,ok,False,0,192,6.28,
+A024,auto,AUTO,"m6.js:25 'tion jacobi(a,n){if(n<=0n||n%2n===0n)throw Error('n ' -> '&&'",boundary,ok,False,0,111,0.55,
+A024,auto,AUTO,"m6.js:25 'tion jacobi(a,n){if(n<=0n||n%2n===0n)throw Error('n ' -> '&&'",invariant,ok,False,0,16,0.04,
+A024,auto,AUTO,"m6.js:25 'tion jacobi(a,n){if(n<=0n||n%2n===0n)throw Error('n ' -> '&&'",property,ok,False,0,2048,0.07,
+A024,auto,AUTO,"m6.js:25 'tion jacobi(a,n){if(n<=0n||n%2n===0n)throw Error('n ' -> '&&'",metamorphic,ok,False,0,856,0.26,
+A024,auto,AUTO,"m6.js:25 'tion jacobi(a,n){if(n<=0n||n%2n===0n)throw Error('n ' -> '&&'",differential,ok,False,0,1865,0.07,
+A024,auto,AUTO,"m6.js:25 'tion jacobi(a,n){if(n<=0n||n%2n===0n)throw Error('n ' -> '&&'",exhaustive,ok,False,0,39423,0.17,
+A025,auto,AUTO,adv.js:8 '1)===0&&performance.now()-t0>bud))return{error:'ite' -> '+',unit,ok,True,6,192,6.73,"Пелль D=2 → (3, 2); Пелль D=13 → (649, 180); Пелль D=61 → (1766319049, 226153980)"
+A025,auto,AUTO,adv.js:8 '1)===0&&performance.now()-t0>bud))return{error:'ite' -> '+',boundary,ok,True,4,111,0.66,pell(2); pell(13); pell(61); pell(109)
+A025,auto,AUTO,adv.js:8 '1)===0&&performance.now()-t0>bud))return{error:'ite' -> '+',invariant,ok,True,3,16,0.04,pell eq 61; pell eq 13; pell eq 2
+A025,auto,AUTO,adv.js:8 '1)===0&&performance.now()-t0>bud))return{error:'ite' -> '+',property,ok,True,45,2048,0.09,pell equation
+A025,auto,AUTO,adv.js:8 '1)===0&&performance.now()-t0>bud))return{error:'ite' -> '+',metamorphic,ok,True,25,856,0.22,pell D·k² solution maps to D
+A025,auto,AUTO,adv.js:8 '1)===0&&performance.now()-t0>bud))return{error:'ite' -> '+',differential,ok,True,49,1865,0.07,pell==bruteforce
+A025,auto,AUTO,adv.js:8 '1)===0&&performance.now()-t0>bud))return{error:'ite' -> '+',exhaustive,ok,True,90,39423,0.15,pell
+A026,auto,AUTO,"adv.js:6 ' let m=0n,d=1n,a=a0,h1=1n,h0=a0,k1=0n,k' -> '0n'",unit,ok,True,6,192,7.79,"Пелль D=2 → (3, 2); Пелль D=13 → (649, 180); Пелль D=61 → (1766319049, 226153980)"
+A026,auto,AUTO,"adv.js:6 ' let m=0n,d=1n,a=a0,h1=1n,h0=a0,k1=0n,k' -> '0n'",boundary,ok,True,4,111,0.53,pell(2); pell(13); pell(61); pell(109)
+A026,auto,AUTO,"adv.js:6 ' let m=0n,d=1n,a=a0,h1=1n,h0=a0,k1=0n,k' -> '0n'",invariant,ok,True,3,16,0.04,pell eq 61; pell eq 13; pell eq 2
+A026,auto,AUTO,"adv.js:6 ' let m=0n,d=1n,a=a0,h1=1n,h0=a0,k1=0n,k' -> '0n'",property,ok,True,45,2048,0.08,pell equation
+A026,auto,AUTO,"adv.js:6 ' let m=0n,d=1n,a=a0,h1=1n,h0=a0,k1=0n,k' -> '0n'",metamorphic,ok,True,25,856,0.25,pell D·k² solution maps to D
+A026,auto,AUTO,"adv.js:6 ' let m=0n,d=1n,a=a0,h1=1n,h0=a0,k1=0n,k' -> '0n'",differential,ok,True,49,1865,0.08,pell==bruteforce
+A026,auto,AUTO,"adv.js:6 ' let m=0n,d=1n,a=a0,h1=1n,h0=a0,k1=0n,k' -> '0n'",exhaustive,ok,True,90,39423,0.15,pell
+A027,auto,AUTO,core.js:46 '(2).length/2));if(x<1n)x=1n;' -> '0n',unit,ok,False,0,192,6.85,
+A027,auto,AUTO,core.js:46 '(2).length/2));if(x<1n)x=1n;' -> '0n',boundary,ok,False,0,111,0.62,
+A027,auto,AUTO,core.js:46 '(2).length/2));if(x<1n)x=1n;' -> '0n',invariant,ok,False,0,16,0.05,
+A027,auto,AUTO,core.js:46 '(2).length/2));if(x<1n)x=1n;' -> '0n',property,ok,False,0,2048,0.08,
+A027,auto,AUTO,core.js:46 '(2).length/2));if(x<1n)x=1n;' -> '0n',metamorphic,ok,False,0,856,0.34,
+A027,auto,AUTO,core.js:46 '(2).length/2));if(x<1n)x=1n;' -> '0n',differential,ok,False,0,1865,0.08,
+A027,auto,AUTO,core.js:46 '(2).length/2));if(x<1n)x=1n;' -> '0n',exhaustive,ok,False,0,39423,0.2,
+A028,auto,AUTO,"core.js:65 '  if(bits[i]==='1'){const U2=mod(U+V,n),' -> '!=='",unit,ok,False,0,192,6.78,
+A028,auto,AUTO,"core.js:65 '  if(bits[i]==='1'){const U2=mod(U+V,n),' -> '!=='",boundary,ok,False,0,111,0.49,
+A028,auto,AUTO,"core.js:65 '  if(bits[i]==='1'){const U2=mod(U+V,n),' -> '!=='",invariant,ok,False,0,16,0.04,
+A028,auto,AUTO,"core.js:65 '  if(bits[i]==='1'){const U2=mod(U+V,n),' -> '!=='",property,ok,False,0,2048,0.08,
+A028,auto,AUTO,"core.js:65 '  if(bits[i]==='1'){const U2=mod(U+V,n),' -> '!=='",metamorphic,ok,False,0,856,0.25,
+A028,auto,AUTO,"core.js:65 '  if(bits[i]==='1'){const U2=mod(U+V,n),' -> '!=='",differential,ok,False,0,1865,0.07,
+A028,auto,AUTO,"core.js:65 '  if(bits[i]==='1'){const U2=mod(U+V,n),' -> '!=='",exhaustive,ok,False,0,39423,0.2,
+A029,auto,AUTO,"m6.js:25 '=mod(a,n);let r=1;while(a!==0n){while(a%2n===0n){a/=2' -> '==='",unit,ok,True,1,192,6.62,"Якобі (5/21)=1, (2/15)=1, (3/7)=−1"
+A029,auto,AUTO,"m6.js:25 '=mod(a,n);let r=1;while(a!==0n){while(a%2n===0n){a/=2' -> '==='",boundary,ok,True,timeout,111,90.09,timeout
+A029,auto,AUTO,"m6.js:25 '=mod(a,n);let r=1;while(a!==0n){while(a%2n===0n){a/=2' -> '==='",invariant,ok,False,0,16,0.04,
+A029,auto,AUTO,"m6.js:25 '=mod(a,n);let r=1;while(a!==0n){while(a%2n===0n){a/=2' -> '==='",property,ok,True,timeout,2048,90.09,timeout
+A029,auto,AUTO,"m6.js:25 '=mod(a,n);let r=1;while(a!==0n){while(a%2n===0n){a/=2' -> '==='",metamorphic,ok,True,timeout,856,90.09,timeout
+A029,auto,AUTO,"m6.js:25 '=mod(a,n);let r=1;while(a!==0n){while(a%2n===0n){a/=2' -> '==='",differential,ok,True,timeout,1865,90.1,timeout
+A029,auto,AUTO,"m6.js:25 '=mod(a,n);let r=1;while(a!==0n){while(a%2n===0n){a/=2' -> '==='",exhaustive,ok,True,timeout,39423,90.09,timeout
+A030,auto,AUTO,"core.js:41 't or=a,r=b,os=1n,s=0n,ot=0n,t=1n;const st=[];' -> '1n'",unit,ok,True,7,192,7.04,Безу: 240·x + 46·y = НСД; 35x + 22y = 1 → розв’язок підставляється; −12x + 18y = 6 (від’ємний коефіцієнт)
+A030,auto,AUTO,"core.js:41 't or=a,r=b,os=1n,s=0n,ot=0n,t=1n;const st=[];' -> '1n'",boundary,ok,True,6,111,0.38,"xgcd(-4, 6); xgcd(-7, -14); xgcd(18446744073709551616, 18446744073709551617); dio(6, 10, 14); dio(-6, 10, 14)"
+A030,auto,AUTO,"core.js:41 't or=a,r=b,os=1n,s=0n,ot=0n,t=1n;const st=[];' -> '1n'",invariant,ok,True,4,16,0.04,"bezout(240, 46); bezout(35, 22); bezout(252, 105); dio subst"
+A030,auto,AUTO,"core.js:41 't or=a,r=b,os=1n,s=0n,ot=0n,t=1n;const st=[];' -> '1n'",property,ok,True,252,2048,0.07,bezout
+A030,auto,AUTO,"core.js:41 't or=a,r=b,os=1n,s=0n,ot=0n,t=1n;const st=[];' -> '1n'",metamorphic,ok,False,0,856,0.26,
+A030,auto,AUTO,"core.js:41 't or=a,r=b,os=1n,s=0n,ot=0n,t=1n;const st=[];' -> '1n'",differential,ok,True,145,1865,0.06,xgcd==oracle
+A030,auto,AUTO,"core.js:41 't or=a,r=b,os=1n,s=0n,ot=0n,t=1n;const st=[];' -> '1n'",exhaustive,ok,True,2568,39423,0.17,xgcd
+A031,auto,AUTO,"m6.js:15 ',e])=>r*pw(p,e-1)*(p-1n),1n);' -> '0n'",unit,ok,True,6,192,6.74,"Контроль: φ(100) = 40; φ(36)=12, μ(30)=−1, τ(360)=24, σ(28)=56; Тотожність Гауса Σφ(d)=n для n=360"
+A031,auto,AUTO,"m6.js:15 ',e])=>r*pw(p,e-1)*(p-1n),1n);' -> '0n'",boundary,ok,True,5,111,0.47,phi(1); phi(2); phi(36); phi(97); phi(1024)
+A031,auto,AUTO,"m6.js:15 ',e])=>r*pw(p,e-1)*(p-1n),1n);' -> '0n'",invariant,ok,True,1,16,0.04,phi range
+A031,auto,AUTO,"m6.js:15 ',e])=>r*pw(p,e-1)*(p-1n),1n);' -> '0n'",property,ok,True,150,2048,0.07,phi bounds/parity
+A031,auto,AUTO,"m6.js:15 ',e])=>r*pw(p,e-1)*(p-1n),1n);' -> '0n'",metamorphic,ok,False,0,856,0.27,
+A031,auto,AUTO,"m6.js:15 ',e])=>r*pw(p,e-1)*(p-1n),1n);' -> '0n'",differential,ok,True,150,1865,0.07,phi==count
+A031,auto,AUTO,"m6.js:15 ',e])=>r*pw(p,e-1)*(p-1n),1n);' -> '0n'",exhaustive,ok,True,399,39423,0.18,phi
+A032,auto,AUTO,adv.js:52 '  if(diff%g!==0n){L.push((i+1)+') '+T('НЕ' -> '1n',unit,ok,True,4,192,7.13,"КТО (Сунь-цзи): 2 mod 3, 3 mod 5, 2 mod 7 → 23 mod 105; КТО не взаємно прості: 2 mod 6, 6 mod 10 → 26 mod 30; КТО несумісна: 1 mod 4, 2 mod 6 → немає розв’язку"
+A032,auto,AUTO,adv.js:52 '  if(diff%g!==0n){L.push((i+1)+') '+T('НЕ' -> '1n',boundary,ok,True,4,111,0.69,"crt[[2, 3], [3, 5], [2, 7]]; crt[[1, 4], [3, 6]]; crt[[1, 4], [2, 6]]; crt[[0, 6], [0, 4]]"
+A032,auto,AUTO,adv.js:52 '  if(diff%g!==0n){L.push((i+1)+') '+T('НЕ' -> '1n',invariant,ok,True,1,16,0.04,crt congruences
+A032,auto,AUTO,adv.js:52 '  if(diff%g!==0n){L.push((i+1)+') '+T('НЕ' -> '1n',property,ok,True,2,2048,0.09,crt congruences
+A032,auto,AUTO,adv.js:52 '  if(diff%g!==0n){L.push((i+1)+') '+T('НЕ' -> '1n',metamorphic,ok,True,2,856,0.26,crt permutation
+A032,auto,AUTO,adv.js:52 '  if(diff%g!==0n){L.push((i+1)+') '+T('НЕ' -> '1n',differential,ok,True,54,1865,0.06,crt==bruteforce
+A032,auto,AUTO,adv.js:52 '  if(diff%g!==0n){L.push((i+1)+') '+T('НЕ' -> '1n',exhaustive,ok,True,1634,39423,0.16,crt
+A033,auto,AUTO,adv.js:8 ' while(h0*h0-D*k0*k0!==1n){if(i>=maxIt' -> '+',unit,ok,True,6,192,35.09,"Пелль D=2 → (3, 2); Пелль D=13 → (649, 180); Пелль D=61 → (1766319049, 226153980)"
+A033,auto,AUTO,adv.js:8 ' while(h0*h0-D*k0*k0!==1n){if(i>=maxIt' -> '+',boundary,ok,True,4,111,84.73,pell(2); pell(13); pell(61); pell(109)
+A033,auto,AUTO,adv.js:8 ' while(h0*h0-D*k0*k0!==1n){if(i>=maxIt' -> '+',invariant,ok,True,3,16,64.16,pell eq 61; pell eq 13; pell eq 2
+A033,auto,AUTO,adv.js:8 ' while(h0*h0-D*k0*k0!==1n){if(i>=maxIt' -> '+',property,ok,True,timeout,2048,90.15,timeout
+A033,auto,AUTO,adv.js:8 ' while(h0*h0-D*k0*k0!==1n){if(i>=maxIt' -> '+',metamorphic,ok,True,timeout,856,90.14,timeout
+A033,auto,AUTO,adv.js:8 ' while(h0*h0-D*k0*k0!==1n){if(i>=maxIt' -> '+',differential,ok,True,timeout,1865,90.18,timeout
+A033,auto,AUTO,adv.js:8 ' while(h0*h0-D*k0*k0!==1n){if(i>=maxIt' -> '+',exhaustive,ok,True,timeout,39423,90.17,timeout
+A034,auto,AUTO,"core.js:70 ' let d=n-1n,s=0;while(!(d&1n)){d>>' -> '+'",unit,ok,True,timeout,192,180.11,timeout
+A034,auto,AUTO,"core.js:70 ' let d=n-1n,s=0;while(!(d&1n)){d>>' -> '+'",boundary,ok,True,6,111,4.99,isPrime(2305843009213693951); isPrime(170141183460469231731687303715884105727); certainty(170141183460469231731687303715884105727); factorBig(318665857834031151167461); factorBig(18446744073709551617)
+A034,auto,AUTO,"core.js:70 ' let d=n-1n,s=0;while(!(d&1n)){d>>' -> '+'",invariant,ok,True,2,16,0.04,M61 Fermat-consistent; rsa round trip
+A034,auto,AUTO,"core.js:70 ' let d=n-1n,s=0;while(!(d&1n)){d>>' -> '+'",property,ok,True,116,2048,0.07,rsa round trip
+A034,auto,AUTO,"core.js:70 ' let d=n-1n,s=0;while(!(d&1n)){d>>' -> '+'",metamorphic,ok,True,5,856,54.69,isPrime == single factor
+A034,auto,AUTO,"core.js:70 ' let d=n-1n,s=0;while(!(d&1n)){d>>' -> '+'",differential,ok,True,123,1865,0.09,isPrime==oracle
+A034,auto,AUTO,"core.js:70 ' let d=n-1n,s=0;while(!(d&1n)){d>>' -> '+'",exhaustive,ok,True,2249,39423,0.2,isPrime
+A035,auto,AUTO,"m6.js:25 'nction jacobi(a,n){if(n<=0n||n%2n===0n)throw Error('' -> '1n'",unit,ok,False,0,192,7.3,
+A035,auto,AUTO,"m6.js:25 'nction jacobi(a,n){if(n<=0n||n%2n===0n)throw Error('' -> '1n'",boundary,ok,True,2,111,0.5,"jacobi(0, 1); jacobi(1, 1)"
+A035,auto,AUTO,"m6.js:25 'nction jacobi(a,n){if(n<=0n||n%2n===0n)throw Error('' -> '1n'",invariant,ok,False,0,16,0.04,
+A035,auto,AUTO,"m6.js:25 'nction jacobi(a,n){if(n<=0n||n%2n===0n)throw Error('' -> '1n'",property,ok,False,0,2048,0.07,
+A035,auto,AUTO,"m6.js:25 'nction jacobi(a,n){if(n<=0n||n%2n===0n)throw Error('' -> '1n'",metamorphic,ok,False,0,856,0.34,
+A035,auto,AUTO,"m6.js:25 'nction jacobi(a,n){if(n<=0n||n%2n===0n)throw Error('' -> '1n'",differential,ok,True,2,1865,0.07,jacobi==euler
+A035,auto,AUTO,"m6.js:25 'nction jacobi(a,n){if(n<=0n||n%2n===0n)throw Error('' -> '1n'",exhaustive,ok,True,60,39423,0.19,jacobi
+A036,auto,AUTO,core.js:45 's must be positive');if(e<0n)throw RangeError('modp' -> '<=',unit,ok,False,0,192,6.87,
+A036,auto,AUTO,core.js:45 's must be positive');if(e<0n)throw RangeError('modp' -> '<=',boundary,ok,True,2,111,0.54,"modpow(0, 0, 7); modpow(5, 0, 1)"
+A036,auto,AUTO,core.js:45 's must be positive');if(e<0n)throw RangeError('modp' -> '<=',invariant,ok,False,0,16,0.05,
+A036,auto,AUTO,core.js:45 's must be positive');if(e<0n)throw RangeError('modp' -> '<=',property,ok,True,31,2048,0.08,modpow range/identities
+A036,auto,AUTO,core.js:45 's must be positive');if(e<0n)throw RangeError('modp' -> '<=',metamorphic,ok,True,30,856,0.24,modpow exponent additivity; modpow base periodic
+A036,auto,AUTO,core.js:45 's must be positive');if(e<0n)throw RangeError('modp' -> '<=',differential,ok,True,18,1865,0.07,modpow==pow
+A036,auto,AUTO,core.js:45 's must be positive');if(e<0n)throw RangeError('modp' -> '<=',exhaustive,ok,True,225,39423,0.16,modpow
+A037,auto,AUTO,"core.js:57 'x=modpow(a,d,n);if(x===1n||x===n-1n)return true;for(' -> '&&'",unit,ok,True,2,192,8.24,"Міллер — Рабін: 561 (Кармайкл) складене, 2⁶¹−1 просте, 2⁶⁷−1 складене; Захист 2.0: демонстрація RSA — контрольний приклад 61·53, e=17, m=65 → n=3233, d=2753, c=2790; великі прості (BigInt) і некоректні вхідні"
+A037,auto,AUTO,"core.js:57 'x=modpow(a,d,n);if(x===1n||x===n-1n)return true;for(' -> '&&'",boundary,ok,True,5,111,3.23,"isPrime(2305843009213693951); isPrime(170141183460469231731687303715884105727); certainty(170141183460469231731687303715884105727); factorBig(318665857834031151167461); rsa(61,53,17,65)"
+A037,auto,AUTO,"core.js:57 'x=modpow(a,d,n);if(x===1n||x===n-1n)return true;for(' -> '&&'",invariant,ok,True,2,16,0.04,M61 Fermat-consistent; rsa round trip
+A037,auto,AUTO,"core.js:57 'x=modpow(a,d,n);if(x===1n||x===n-1n)return true;for(' -> '&&'",property,ok,True,112,2048,0.08,rsa round trip
+A037,auto,AUTO,"core.js:57 'x=modpow(a,d,n);if(x===1n||x===n-1n)return true;for(' -> '&&'",metamorphic,ok,True,5,856,55.36,isPrime == single factor
+A037,auto,AUTO,"core.js:57 'x=modpow(a,d,n);if(x===1n||x===n-1n)return true;for(' -> '&&'",differential,ok,True,117,1865,0.07,isPrime==oracle
+A037,auto,AUTO,"core.js:57 'x=modpow(a,d,n);if(x===1n||x===n-1n)return true;for(' -> '&&'",exhaustive,ok,True,2143,39423,0.15,isPrime
+A038,auto,AUTO,core.js:66 ' if(U===0n||V===0n)return true;fo' -> '!==',unit,ok,False,0,192,6.58,
+A038,auto,AUTO,core.js:66 ' if(U===0n||V===0n)return true;fo' -> '!==',boundary,ok,True,2,111,0.53,isPrime(3317044064679887385961981); certainty(3317044064679887385961981)
+A038,auto,AUTO,core.js:66 ' if(U===0n||V===0n)return true;fo' -> '!==',invariant,ok,False,0,16,0.04,
+A038,auto,AUTO,core.js:66 ' if(U===0n||V===0n)return true;fo' -> '!==',property,ok,False,0,2048,0.07,
+A038,auto,AUTO,core.js:66 ' if(U===0n||V===0n)return true;fo' -> '!==',metamorphic,ok,False,0,856,0.29,
+A038,auto,AUTO,core.js:66 ' if(U===0n||V===0n)return true;fo' -> '!==',differential,ok,False,0,1865,0.08,
+A038,auto,AUTO,core.js:66 ' if(U===0n||V===0n)return true;fo' -> '!==',exhaustive,ok,False,0,39423,0.19,
+A039,auto,AUTO,"core.js:68 'nction primality(n){if(n<2n)return{prime:false,certa' -> '1n'",unit,ok,False,0,192,6.62,
+A039,auto,AUTO,"core.js:68 'nction primality(n){if(n<2n)return{prime:false,certa' -> '1n'",boundary,ok,True,timeout,111,90.1,timeout
+A039,auto,AUTO,"core.js:68 'nction primality(n){if(n<2n)return{prime:false,certa' -> '1n'",invariant,ok,False,0,16,0.05,
+A039,auto,AUTO,"core.js:68 'nction primality(n){if(n<2n)return{prime:false,certa' -> '1n'",property,ok,False,0,2048,0.1,
+A039,auto,AUTO,"core.js:68 'nction primality(n){if(n<2n)return{prime:false,certa' -> '1n'",metamorphic,ok,False,0,856,0.39,
+A039,auto,AUTO,"core.js:68 'nction primality(n){if(n<2n)return{prime:false,certa' -> '1n'",differential,ok,False,0,1865,0.12,
+A039,auto,AUTO,"core.js:68 'nction primality(n){if(n<2n)return{prime:false,certa' -> '1n'",exhaustive,ok,True,timeout,39423,90.1,timeout
+A040,auto,AUTO,adv.js:50 'lse;L.push((i+1)+') x ≡ '+ri+' (mod '+m+')');contin' -> '-',unit,ok,True,4,192,7.41,"КТО (Сунь-цзи): 2 mod 3, 3 mod 5, 2 mod 7 → 23 mod 105; КТО не взаємно прості: 2 mod 6, 6 mod 10 → 26 mod 30; КТО несумісна: 1 mod 4, 2 mod 6 → немає розв’язку"
+A040,auto,AUTO,adv.js:50 'lse;L.push((i+1)+') x ≡ '+ri+' (mod '+m+')');contin' -> '-',boundary,ok,True,6,111,0.66,"crt[[2, 3], [3, 5], [2, 7]]; crt[[1, 4], [3, 6]]; crt[[1, 4], [2, 6]]; crt[[5, 1]]; crt[[-1, 7]]"
+A040,auto,AUTO,adv.js:50 'lse;L.push((i+1)+') x ≡ '+ri+' (mod '+m+')');contin' -> '-',invariant,ok,True,1,16,0.05,crt congruences
+A040,auto,AUTO,adv.js:50 'lse;L.push((i+1)+') x ≡ '+ri+' (mod '+m+')');contin' -> '-',property,ok,True,150,2048,0.1,crt congruences
+A040,auto,AUTO,adv.js:50 'lse;L.push((i+1)+') x ≡ '+ri+' (mod '+m+')');contin' -> '-',metamorphic,ok,True,75,856,0.35,crt permutation
+A040,auto,AUTO,adv.js:50 'lse;L.push((i+1)+') x ≡ '+ri+' (mod '+m+')');contin' -> '-',differential,ok,True,150,1865,0.09,crt==bruteforce
+A040,auto,AUTO,adv.js:50 'lse;L.push((i+1)+') x ≡ '+ri+' (mod '+m+')');contin' -> '-',exhaustive,ok,True,2025,39423,0.23,crt
+A041,auto,AUTO,"m6.js:15 'educe((r,[p,e])=>r*pw(p,e-1)*(p-1n),1n);' -> '+'",unit,ok,True,5,192,7.9,"Контроль: φ(100) = 40; φ(36)=12, μ(30)=−1, τ(360)=24, σ(28)=56; Тотожність Гауса Σφ(d)=n для n=360"
+A041,auto,AUTO,"m6.js:15 'educe((r,[p,e])=>r*pw(p,e-1)*(p-1n),1n);' -> '+'",boundary,ok,True,4,111,0.5,phi(2); phi(36); phi(97); phi(1024)
+A041,auto,AUTO,"m6.js:15 'educe((r,[p,e])=>r*pw(p,e-1)*(p-1n),1n);' -> '+'",invariant,ok,True,1,16,0.04,phi range
+A041,auto,AUTO,"m6.js:15 'educe((r,[p,e])=>r*pw(p,e-1)*(p-1n),1n);' -> '+'",property,ok,True,150,2048,0.07,phi bounds/parity
+A041,auto,AUTO,"m6.js:15 'educe((r,[p,e])=>r*pw(p,e-1)*(p-1n),1n);' -> '+'",metamorphic,ok,False,0,856,0.29,
+A041,auto,AUTO,"m6.js:15 'educe((r,[p,e])=>r*pw(p,e-1)*(p-1n),1n);' -> '+'",differential,ok,True,150,1865,0.1,phi==count
+A041,auto,AUTO,"m6.js:15 'educe((r,[p,e])=>r*pw(p,e-1)*(p-1n),1n);' -> '+'",exhaustive,ok,True,398,39423,0.29,phi
+A042,auto,AUTO,m6.js:9 ' for(let d=17n;d<100000n&&d*d<=n;d+=2n){while(n%d==' -> '||',unit,ok,False,0,192,9.86,
+A042,auto,AUTO,m6.js:9 ' for(let d=17n;d<100000n&&d*d<=n;d+=2n){while(n%d==' -> '||',boundary,ok,True,timeout,111,90.09,timeout
+A042,auto,AUTO,m6.js:9 ' for(let d=17n;d<100000n&&d*d<=n;d+=2n){while(n%d==' -> '||',invariant,ok,False,0,16,0.06,
+A042,auto,AUTO,m6.js:9 ' for(let d=17n;d<100000n&&d*d<=n;d+=2n){while(n%d==' -> '||',property,ok,False,0,2048,0.33,
+A042,auto,AUTO,m6.js:9 ' for(let d=17n;d<100000n&&d*d<=n;d+=2n){while(n%d==' -> '||',metamorphic,ok,True,timeout,856,90.09,timeout
+A042,auto,AUTO,m6.js:9 ' for(let d=17n;d<100000n&&d*d<=n;d+=2n){while(n%d==' -> '||',differential,ok,False,0,1865,0.26,
+A042,auto,AUTO,m6.js:9 ' for(let d=17n;d<100000n&&d*d<=n;d+=2n){while(n%d==' -> '||',exhaustive,ok,False,0,39423,0.85,
+A043,auto,AUTO,core.js:66 ' if(U===0n||V===0n)return true;for(let k=' -> '!==',unit,ok,False,0,192,8.29,
+A043,auto,AUTO,core.js:66 ' if(U===0n||V===0n)return true;for(let k=' -> '!==',boundary,ok,True,2,111,0.54,isPrime(3317044064679887385961981); certainty(3317044064679887385961981)
+A043,auto,AUTO,core.js:66 ' if(U===0n||V===0n)return true;for(let k=' -> '!==',invariant,ok,False,0,16,0.04,
+A043,auto,AUTO,core.js:66 ' if(U===0n||V===0n)return true;for(let k=' -> '!==',property,ok,False,0,2048,0.07,
+A043,auto,AUTO,core.js:66 ' if(U===0n||V===0n)return true;for(let k=' -> '!==',metamorphic,ok,False,0,856,0.27,
+A043,auto,AUTO,core.js:66 ' if(U===0n||V===0n)return true;for(let k=' -> '!==',differential,ok,False,0,1865,0.07,
+A043,auto,AUTO,core.js:66 ' if(U===0n||V===0n)return true;for(let k=' -> '!==',exhaustive,ok,False,0,39423,0.25,
+A044,auto,AUTO,adv.js:8 '(h0*h0-D*k0*k0!==1n){if(i>=maxIter||((i&31)===0&&per' -> '>',unit,ok,False,0,192,7.61,
+A044,auto,AUTO,adv.js:8 '(h0*h0-D*k0*k0!==1n){if(i>=maxIter||((i&31)===0&&per' -> '>',boundary,ok,False,0,111,0.67,
+A044,auto,AUTO,adv.js:8 '(h0*h0-D*k0*k0!==1n){if(i>=maxIter||((i&31)===0&&per' -> '>',invariant,ok,False,0,16,0.05,
+A044,auto,AUTO,adv.js:8 '(h0*h0-D*k0*k0!==1n){if(i>=maxIter||((i&31)===0&&per' -> '>',property,ok,False,0,2048,0.09,
+A044,auto,AUTO,adv.js:8 '(h0*h0-D*k0*k0!==1n){if(i>=maxIter||((i&31)===0&&per' -> '>',metamorphic,ok,False,0,856,0.36,
+A044,auto,AUTO,adv.js:8 '(h0*h0-D*k0*k0!==1n){if(i>=maxIter||((i&31)===0&&per' -> '>',differential,ok,False,0,1865,0.09,
+A044,auto,AUTO,adv.js:8 '(h0*h0-D*k0*k0!==1n){if(i>=maxIter||((i&31)===0&&per' -> '>',exhaustive,ok,False,0,39423,0.21,
+A045,auto,AUTO,"adv.js:52 ''+T('НСД(','gcd(')+M+', '+m+') = '+g+T(' не ділить ' -> '-'",unit,ok,True,1,192,7.41,"КТО несумісна: 1 mod 4, 2 mod 6 → немає розв’язку"
+A045,auto,AUTO,"adv.js:52 ''+T('НСД(','gcd(')+M+', '+m+') = '+g+T(' не ділить ' -> '-'",boundary,ok,True,1,111,0.57,"crt[[1, 4], [2, 6]]"
+A045,auto,AUTO,"adv.js:52 ''+T('НСД(','gcd(')+M+', '+m+') = '+g+T(' не ділить ' -> '-'",invariant,ok,False,0,16,0.05,
+A045,auto,AUTO,"adv.js:52 ''+T('НСД(','gcd(')+M+', '+m+') = '+g+T(' не ділить ' -> '-'",property,ok,True,67,2048,0.08,crt congruences
+A045,auto,AUTO,"adv.js:52 ''+T('НСД(','gcd(')+M+', '+m+') = '+g+T(' не ділить ' -> '-'",metamorphic,ok,True,32,856,0.28,crt permutation
+A045,auto,AUTO,"adv.js:52 ''+T('НСД(','gcd(')+M+', '+m+') = '+g+T(' не ділить ' -> '-'",differential,ok,True,55,1865,0.07,crt==bruteforce
+A045,auto,AUTO,"adv.js:52 ''+T('НСД(','gcd(')+M+', '+m+') = '+g+T(' не ділить ' -> '-'",exhaustive,ok,True,528,39423,0.2,crt
+A046,auto,AUTO,core.js:57 'return true;for(let i=1;i<s;i++){x=x*x%n;if(x===n-1' -> '<=',unit,ok,False,0,192,8.17,
+A046,auto,AUTO,core.js:57 'return true;for(let i=1;i<s;i++){x=x*x%n;if(x===n-1' -> '<=',boundary,ok,False,0,111,0.59,
+A046,auto,AUTO,core.js:57 'return true;for(let i=1;i<s;i++){x=x*x%n;if(x===n-1' -> '<=',invariant,ok,False,0,16,0.05,
+A046,auto,AUTO,core.js:57 'return true;for(let i=1;i<s;i++){x=x*x%n;if(x===n-1' -> '<=',property,ok,False,0,2048,0.09,
+A046,auto,AUTO,core.js:57 'return true;for(let i=1;i<s;i++){x=x*x%n;if(x===n-1' -> '<=',metamorphic,ok,False,0,856,0.27,
+A046,auto,AUTO,core.js:57 'return true;for(let i=1;i<s;i++){x=x*x%n;if(x===n-1' -> '<=',differential,ok,False,0,1865,0.07,
+A046,auto,AUTO,core.js:57 'return true;for(let i=1;i<s;i++){x=x*x%n;if(x===n-1' -> '<=',exhaustive,ok,False,0,39423,0.2,
+A047,auto,AUTO,core.js:46 'row Error('isqrt<0');if(n<2n)return n;/* v7: Number' -> '<=',unit,ok,True,3,192,7.11,"Пелль D=2 → (3, 2); √2 = [1; 2, 2, …], період 1; Контроль: Пелль D=2 → (3, 2)"
+A047,auto,AUTO,core.js:46 'row Error('isqrt<0');if(n<2n)return n;/* v7: Number' -> '<=',boundary,ok,True,2,111,0.49,isqrt(2); pell(2)
+A047,auto,AUTO,core.js:46 'row Error('isqrt<0');if(n<2n)return n;/* v7: Number' -> '<=',invariant,ok,False,0,16,0.05,
+A047,auto,AUTO,core.js:46 'row Error('isqrt<0');if(n<2n)return n;/* v7: Number' -> '<=',property,ok,True,2,2048,0.1,isqrt bracket
+A047,auto,AUTO,core.js:46 'row Error('isqrt<0');if(n<2n)return n;/* v7: Number' -> '<=',metamorphic,ok,False,0,856,0.28,
+A047,auto,AUTO,core.js:46 'row Error('isqrt<0');if(n<2n)return n;/* v7: Number' -> '<=',differential,ok,True,3,1865,0.06,isqrt==math.isqrt
+A047,auto,AUTO,core.js:46 'row Error('isqrt<0');if(n<2n)return n;/* v7: Number' -> '<=',exhaustive,ok,True,2,39423,0.18,isqrt; pell
+A048,auto,AUTO,"m6.js:20 'e===1?1n:e===2?2n:pw(2n,e-2);else l=pw(p,e-1)*(p-1n' -> '+'",unit,ok,True,1,192,7.04,"λ(15)=4, λ(8)=2, λ(561)=80"
+A048,auto,AUTO,"m6.js:20 'e===1?1n:e===2?2n:pw(2n,e-2);else l=pw(p,e-1)*(p-1n' -> '+'",boundary,ok,True,2,111,0.58,carm(8); carm(16)
+A048,auto,AUTO,"m6.js:20 'e===1?1n:e===2?2n:pw(2n,e-2);else l=pw(p,e-1)*(p-1n' -> '+'",invariant,ok,False,0,16,0.05,
+A048,auto,AUTO,"m6.js:20 'e===1?1n:e===2?2n:pw(2n,e-2);else l=pw(p,e-1)*(p-1n' -> '+'",property,ok,False,0,2048,0.1,
+A048,auto,AUTO,"m6.js:20 'e===1?1n:e===2?2n:pw(2n,e-2);else l=pw(p,e-1)*(p-1n' -> '+'",metamorphic,ok,False,0,856,0.27,
+A048,auto,AUTO,"m6.js:20 'e===1?1n:e===2?2n:pw(2n,e-2);else l=pw(p,e-1)*(p-1n' -> '+'",differential,ok,True,10,1865,0.08,carm==bruteforce
+A048,auto,AUTO,"m6.js:20 'e===1?1n:e===2?2n:pw(2n,e-2);else l=pw(p,e-1)*(p-1n' -> '+'",exhaustive,ok,True,16,39423,0.22,carm
+A049,auto,AUTO,"core.js:72 ' if(n<PSI13)return{prime:true,c' -> '<='",unit,ok,False,0,192,8.51,
+A049,auto,AUTO,"core.js:72 ' if(n<PSI13)return{prime:true,c' -> '<='",boundary,ok,True,1,111,0.55,isPrime(3317044064679887385961981)
+A049,auto,AUTO,"core.js:72 ' if(n<PSI13)return{prime:true,c' -> '<='",invariant,ok,False,0,16,0.04,
+A049,auto,AUTO,"core.js:72 ' if(n<PSI13)return{prime:true,c' -> '<='",property,ok,False,0,2048,0.11,
+A049,auto,AUTO,"core.js:72 ' if(n<PSI13)return{prime:true,c' -> '<='",metamorphic,ok,False,0,856,0.27,
+A049,auto,AUTO,"core.js:72 ' if(n<PSI13)return{prime:true,c' -> '<='",differential,ok,False,0,1865,0.07,
+A049,auto,AUTO,"core.js:72 ' if(n<PSI13)return{prime:true,c' -> '<='",exhaustive,ok,False,0,39423,0.21,
+A050,auto,AUTO,"core.js:62 'n),Dm=mod(Dv,n),h=(n+1n)/2n;let d=n+1n,s=0;while((d&' -> '1n'",unit,ok,False,0,192,7.57,
+A050,auto,AUTO,"core.js:62 'n),Dm=mod(Dv,n),h=(n+1n)/2n;let d=n+1n,s=0;while((d&' -> '1n'",boundary,ok,False,0,111,0.63,
+A050,auto,AUTO,"core.js:62 'n),Dm=mod(Dv,n),h=(n+1n)/2n;let d=n+1n,s=0;while((d&' -> '1n'",invariant,ok,False,0,16,0.04,
+A050,auto,AUTO,"core.js:62 'n),Dm=mod(Dv,n),h=(n+1n)/2n;let d=n+1n,s=0;while((d&' -> '1n'",property,ok,False,0,2048,0.08,
+A050,auto,AUTO,"core.js:62 'n),Dm=mod(Dv,n),h=(n+1n)/2n;let d=n+1n,s=0;while((d&' -> '1n'",metamorphic,ok,False,0,856,0.27,
+A050,auto,AUTO,"core.js:62 'n),Dm=mod(Dv,n),h=(n+1n)/2n;let d=n+1n,s=0;while((d&' -> '1n'",differential,ok,False,0,1865,0.08,
+A050,auto,AUTO,"core.js:62 'n),Dm=mod(Dv,n),h=(n+1n)/2n;let d=n+1n,s=0;while((d&' -> '1n'",exhaustive,ok,False,0,39423,0.23,
+A051,auto,AUTO,"m6.js:20 ':pw(2n,e-2);else l=pw(p,e-1)*(p-1n);return lcm(r,l)' -> '+'",unit,ok,True,1,192,7.96,"λ(15)=4, λ(8)=2, λ(561)=80"
+A051,auto,AUTO,"m6.js:20 ':pw(2n,e-2);else l=pw(p,e-1)*(p-1n);return lcm(r,l)' -> '+'",boundary,ok,True,1,111,0.55,carm(561)
+A051,auto,AUTO,"m6.js:20 ':pw(2n,e-2);else l=pw(p,e-1)*(p-1n);return lcm(r,l)' -> '+'",invariant,ok,False,0,16,0.04,
+A051,auto,AUTO,"m6.js:20 ':pw(2n,e-2);else l=pw(p,e-1)*(p-1n);return lcm(r,l)' -> '+'",property,ok,False,0,2048,0.07,
+A051,auto,AUTO,"m6.js:20 ':pw(2n,e-2);else l=pw(p,e-1)*(p-1n);return lcm(r,l)' -> '+'",metamorphic,ok,False,0,856,0.21,
+A051,auto,AUTO,"m6.js:20 ':pw(2n,e-2);else l=pw(p,e-1)*(p-1n);return lcm(r,l)' -> '+'",differential,ok,True,46,1865,0.06,carm==bruteforce
+A051,auto,AUTO,"m6.js:20 ':pw(2n,e-2);else l=pw(p,e-1)*(p-1n);return lcm(r,l)' -> '+'",exhaustive,ok,True,121,39423,0.18,carm
+A052,auto,AUTO,"core.js:44 'mod(a,m),m);return r.g===1n?mod(r.x,m):null}' -> '0n'",unit,ok,True,10,192,7.79,"Обернений 3⁻¹ mod 11 = 4; RSA p=61,q=53,e=17: n=3233, d=2753, c(65)=2790; КТО (Сунь-цзи): 2 mod 3, 3 mod 5, 2 mod 7 → 23 mod 105"
+A052,auto,AUTO,"core.js:44 'mod(a,m),m);return r.g===1n?mod(r.x,m):null}' -> '0n'",boundary,ok,True,7,111,0.54,"modinv(3, 7); modinv(-3, 7); modinv(1, 2); modinv(10, 17); crt[[2, 3], [3, 5], [2, 7]]"
+A052,auto,AUTO,"core.js:44 'mod(a,m),m);return r.g===1n?mod(r.x,m):null}' -> '0n'",invariant,ok,True,2,16,0.04,inv; crt congruences
+A052,auto,AUTO,"core.js:44 'mod(a,m),m);return r.g===1n?mod(r.x,m):null}' -> '0n'",property,ok,True,162,2048,0.07,inverse
+A052,auto,AUTO,"core.js:44 'mod(a,m),m);return r.g===1n?mod(r.x,m):null}' -> '0n'",metamorphic,ok,True,47,856,0.29,crt permutation
+A052,auto,AUTO,"core.js:44 'mod(a,m),m);return r.g===1n?mod(r.x,m):null}' -> '0n'",differential,ok,True,151,1865,0.08,modinv==oracle
+A052,auto,AUTO,"core.js:44 'mod(a,m),m);return r.g===1n?mod(r.x,m):null}' -> '0n'",exhaustive,ok,True,1991,39423,0.21,modinv
+A053,auto,AUTO,core.js:60 'gLucas(n){if(n<3n||(n&1n)===0n)return n===2n;const r=' -> '!==',unit,ok,False,0,192,7.76,
+A053,auto,AUTO,core.js:60 'gLucas(n){if(n<3n||(n&1n)===0n)return n===2n;const r=' -> '!==',boundary,ok,True,2,111,0.63,isPrime(170141183460469231731687303715884105727); certainty(170141183460469231731687303715884105727)
+A053,auto,AUTO,core.js:60 'gLucas(n){if(n<3n||(n&1n)===0n)return n===2n;const r=' -> '!==',invariant,ok,False,0,16,0.05,
+A053,auto,AUTO,core.js:60 'gLucas(n){if(n<3n||(n&1n)===0n)return n===2n;const r=' -> '!==',property,ok,False,0,2048,0.08,
+A053,auto,AUTO,core.js:60 'gLucas(n){if(n<3n||(n&1n)===0n)return n===2n;const r=' -> '!==',metamorphic,ok,False,0,856,0.23,
+A053,auto,AUTO,core.js:60 'gLucas(n){if(n<3n||(n&1n)===0n)return n===2n;const r=' -> '!==',differential,ok,False,0,1865,0.08,
+A053,auto,AUTO,core.js:60 'gLucas(n){if(n<3n||(n&1n)===0n)return n===2n;const r=' -> '!==',exhaustive,ok,False,0,39423,0.21,
+A054,auto,AUTO,m6.js:9 '(let d=17n;d<100000n&&d*d<=n;d+=2n){while(n%d===0n){' -> '<',unit,ok,False,0,192,6.7,
+A054,auto,AUTO,m6.js:9 '(let d=17n;d<100000n&&d*d<=n;d+=2n){while(n%d===0n){' -> '<',boundary,ok,False,0,111,0.51,
+A054,auto,AUTO,m6.js:9 '(let d=17n;d<100000n&&d*d<=n;d+=2n){while(n%d===0n){' -> '<',invariant,ok,False,0,16,0.04,
+A054,auto,AUTO,m6.js:9 '(let d=17n;d<100000n&&d*d<=n;d+=2n){while(n%d===0n){' -> '<',property,ok,False,0,2048,0.08,
+A054,auto,AUTO,m6.js:9 '(let d=17n;d<100000n&&d*d<=n;d+=2n){while(n%d===0n){' -> '<',metamorphic,ok,False,0,856,0.35,
+A054,auto,AUTO,m6.js:9 '(let d=17n;d<100000n&&d*d<=n;d+=2n){while(n%d===0n){' -> '<',differential,ok,False,0,1865,0.09,
+A054,auto,AUTO,m6.js:9 '(let d=17n;d<100000n&&d*d<=n;d+=2n){while(n%d===0n){' -> '<',exhaustive,ok,False,0,39423,0.15,
+A055,auto,AUTO,"m6.js:20 '(r,[p,e])=>{let l;if(p===2n)l=e===1?1n:e===2?2n:pw(2' -> '1n'",unit,ok,True,1,192,7.23,"λ(15)=4, λ(8)=2, λ(561)=80"
+A055,auto,AUTO,"m6.js:20 '(r,[p,e])=>{let l;if(p===2n)l=e===1?1n:e===2?2n:pw(2' -> '1n'",boundary,ok,True,2,111,0.49,carm(8); carm(16)
+A055,auto,AUTO,"m6.js:20 '(r,[p,e])=>{let l;if(p===2n)l=e===1?1n:e===2?2n:pw(2' -> '1n'",invariant,ok,False,0,16,0.04,
+A055,auto,AUTO,"m6.js:20 '(r,[p,e])=>{let l;if(p===2n)l=e===1?1n:e===2?2n:pw(2' -> '1n'",property,ok,False,0,2048,0.09,
+A055,auto,AUTO,"m6.js:20 '(r,[p,e])=>{let l;if(p===2n)l=e===1?1n:e===2?2n:pw(2' -> '1n'",metamorphic,ok,False,0,856,0.28,
+A055,auto,AUTO,"m6.js:20 '(r,[p,e])=>{let l;if(p===2n)l=e===1?1n:e===2?2n:pw(2' -> '1n'",differential,ok,True,8,1865,0.09,carm==bruteforce
+A055,auto,AUTO,"m6.js:20 '(r,[p,e])=>{let l;if(p===2n)l=e===1?1n:e===2?2n:pw(2' -> '1n'",exhaustive,ok,True,13,39423,0.22,carm
+A056,auto,AUTO,"adv.js:53 'modinv(M/g,m2),u=m2===1n?0n:mod((diff/g)*inv,m2),nx=' -> '1n'",unit,ok,False,0,192,6.98,
+A056,auto,AUTO,"adv.js:53 'modinv(M/g,m2),u=m2===1n?0n:mod((diff/g)*inv,m2),nx=' -> '1n'",boundary,ok,False,0,111,0.47,
+A056,auto,AUTO,"adv.js:53 'modinv(M/g,m2),u=m2===1n?0n:mod((diff/g)*inv,m2),nx=' -> '1n'",invariant,ok,False,0,16,0.03,
+A056,auto,AUTO,"adv.js:53 'modinv(M/g,m2),u=m2===1n?0n:mod((diff/g)*inv,m2),nx=' -> '1n'",property,ok,False,0,2048,0.07,
+A056,auto,AUTO,"adv.js:53 'modinv(M/g,m2),u=m2===1n?0n:mod((diff/g)*inv,m2),nx=' -> '1n'",metamorphic,ok,False,0,856,0.27,
+A056,auto,AUTO,"adv.js:53 'modinv(M/g,m2),u=m2===1n?0n:mod((diff/g)*inv,m2),nx=' -> '1n'",differential,ok,False,0,1865,0.08,
+A056,auto,AUTO,"adv.js:53 'modinv(M/g,m2),u=m2===1n?0n:mod((diff/g)*inv,m2),nx=' -> '1n'",exhaustive,ok,False,0,39423,0.18,
+A057,auto,AUTO,"core.js:62 'v,n),h=(n+1n)/2n;let d=n+1n,s=0;while((d&1n)===0n){d' -> '0n'",unit,ok,False,0,192,7.32,
+A057,auto,AUTO,"core.js:62 'v,n),h=(n+1n)/2n;let d=n+1n,s=0;while((d&1n)===0n){d' -> '0n'",boundary,ok,True,2,111,0.48,isPrime(170141183460469231731687303715884105727); certainty(170141183460469231731687303715884105727)
+A057,auto,AUTO,"core.js:62 'v,n),h=(n+1n)/2n;let d=n+1n,s=0;while((d&1n)===0n){d' -> '0n'",invariant,ok,False,0,16,0.06,
+A057,auto,AUTO,"core.js:62 'v,n),h=(n+1n)/2n;let d=n+1n,s=0;while((d&1n)===0n){d' -> '0n'",property,ok,False,0,2048,0.09,
+A057,auto,AUTO,"core.js:62 'v,n),h=(n+1n)/2n;let d=n+1n,s=0;while((d&1n)===0n){d' -> '0n'",metamorphic,ok,False,0,856,0.24,
+A057,auto,AUTO,"core.js:62 'v,n),h=(n+1n)/2n;let d=n+1n,s=0;while((d&1n)===0n){d' -> '0n'",differential,ok,False,0,1865,0.06,
+A057,auto,AUTO,"core.js:62 'v,n),h=(n+1n)/2n;let d=n+1n,s=0;while((d&1n)===0n){d' -> '0n'",exhaustive,ok,False,0,39423,0.19,
+A058,auto,AUTO,"adv.js:6 ' let m=0n,d=1n,a=a0,h1=1n,h0=a0,k1=0n,k0=1n;const ' -> '0n'",unit,ok,True,6,192,35.94,"Пелль D=2 → (3, 2); Пелль D=13 → (649, 180); Пелль D=61 → (1766319049, 226153980)"
+A058,auto,AUTO,"adv.js:6 ' let m=0n,d=1n,a=a0,h1=1n,h0=a0,k1=0n,k0=1n;const ' -> '0n'",boundary,ok,True,4,111,85.01,pell(2); pell(13); pell(61); pell(109)
+A058,auto,AUTO,"adv.js:6 ' let m=0n,d=1n,a=a0,h1=1n,h0=a0,k1=0n,k0=1n;const ' -> '0n'",invariant,ok,True,3,16,64.19,pell eq 61; pell eq 13; pell eq 2
+A058,auto,AUTO,"adv.js:6 ' let m=0n,d=1n,a=a0,h1=1n,h0=a0,k1=0n,k0=1n;const ' -> '0n'",property,ok,True,timeout,2048,90.17,timeout
+A058,auto,AUTO,"adv.js:6 ' let m=0n,d=1n,a=a0,h1=1n,h0=a0,k1=0n,k0=1n;const ' -> '0n'",metamorphic,ok,True,timeout,856,90.15,timeout
+A058,auto,AUTO,"adv.js:6 ' let m=0n,d=1n,a=a0,h1=1n,h0=a0,k1=0n,k0=1n;const ' -> '0n'",differential,ok,True,timeout,1865,90.21,timeout
+A058,auto,AUTO,"adv.js:6 ' let m=0n,d=1n,a=a0,h1=1n,h0=a0,k1=0n,k0=1n;const ' -> '0n'",exhaustive,ok,True,timeout,39423,90.2,timeout
+A059,auto,AUTO,m6.js:9 '&&d*d<=n;d+=2n){while(n%d===0n){add(d);n/=d}}' -> '!==',unit,ok,True,6,192,33.5,Факторизація F₅ = 641 · 6700417; Факторизація 2⁶⁴+1 (F₆) = 274177 · 67280421310721; Факторизація 10¹²+39 (просте)
+A059,auto,AUTO,m6.js:9 '&&d*d<=n;d+=2n){while(n%d===0n){add(d);n/=d}}' -> '!==',boundary,ok,True,3,111,27.17,factorBig(318665857834031151167461); factorBig(18446744073709551617); factorBig(9409)
+A059,auto,AUTO,m6.js:9 '&&d*d<=n;d+=2n){while(n%d===0n){add(d);n/=d}}' -> '!==',invariant,ok,True,2,16,16.41,factor product; phi range
+A059,auto,AUTO,m6.js:9 '&&d*d<=n;d+=2n){while(n%d===0n){add(d);n/=d}}' -> '!==',property,ok,True,timeout,2048,90.12,timeout
+A059,auto,AUTO,m6.js:9 '&&d*d<=n;d+=2n){while(n%d===0n){add(d);n/=d}}' -> '!==',metamorphic,ok,True,timeout,856,90.23,timeout
+A059,auto,AUTO,m6.js:9 '&&d*d<=n;d+=2n){while(n%d===0n){add(d);n/=d}}' -> '!==',differential,ok,True,timeout,1865,90.22,timeout
+A059,auto,AUTO,m6.js:9 '&&d*d<=n;d+=2n){while(n%d===0n){add(d);n/=d}}' -> '!==',exhaustive,ok,True,timeout,39423,90.16,timeout
+A060,auto,AUTO,core.js:61 '1)break;if(j===0&&abs(Dv)!==n)return false;D+=2n;sg=-' -> '===',unit,ok,False,0,192,7.05,
+A060,auto,AUTO,core.js:61 '1)break;if(j===0&&abs(Dv)!==n)return false;D+=2n;sg=-' -> '===',boundary,ok,False,0,111,0.49,
+A060,auto,AUTO,core.js:61 '1)break;if(j===0&&abs(Dv)!==n)return false;D+=2n;sg=-' -> '===',invariant,ok,False,0,16,0.04,
+A060,auto,AUTO,core.js:61 '1)break;if(j===0&&abs(Dv)!==n)return false;D+=2n;sg=-' -> '===',property,ok,False,0,2048,0.07,
+A060,auto,AUTO,core.js:61 '1)break;if(j===0&&abs(Dv)!==n)return false;D+=2n;sg=-' -> '===',metamorphic,ok,False,0,856,0.29,
+A060,auto,AUTO,core.js:61 '1)break;if(j===0&&abs(Dv)!==n)return false;D+=2n;sg=-' -> '===',differential,ok,False,0,1865,0.08,
+A060,auto,AUTO,core.js:61 '1)break;if(j===0&&abs(Dv)!==n)return false;D+=2n;sg=-' -> '===',exhaustive,ok,False,0,39423,0.18,

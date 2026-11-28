@@ -113,6 +113,13 @@ def analyse(name, n, m, A_of_i, N, exhaustive):
                    bic_reject_bh=int((bh(p_bic) < .05).sum()),
                    bic_expected_raw_rejections_under_H0=round(.05 * p_bic.size, 1))
         lo, hi = wilson(K, N); row["sac_cells_ci_excluding_0.5"] = int(((lo > .5) | (hi < .5)).sum())
+    sig = []
+    if not exhaustive:
+        iu = np.triu_indices(m, 1); ph_holm = holm(p_bic)
+        for idx in np.where(ph_holm < .05)[0]:
+            i, q = divmod(int(idx), iu[0].size)
+            sig.append((i, int(iu[0][q]), int(iu[1][q]), float(phis[idx]), float(ph_holm[idx])))
+    row["_sig"] = sig
     return row, P, K, phis
 
 
@@ -154,6 +161,13 @@ def main():
         for i in range(P.shape[0]):
             for j in range(P.shape[1]):
                 sac_rows.append([name, N, i, j, f"{P[i, j]:.6f}", int(K[i, j]), f"{lo[i, j]:.6f}", f"{hi[i, j]:.6f}"])
+    with open(os.path.join(OUT, "bic_significant_pairs.csv"), "w", newline="") as fh:
+        w = csv.writer(fh); w.writerow(["function", "N", "input_bit_i", "output_bit_j", "output_bit_k", "k_minus_j", "phi", "holm_p"])
+        for r in rows:
+            if r["function"].startswith("mulberry32") or r["function"].startswith("sha256"):
+                for i, j, k, ph, hp in r["_sig"]:
+                    w.writerow([r["function"], r["N"], i, j, k, k - j, f"{ph:.4f}", f"{hp:.3g}"])
+    for r in rows: r.pop("_sig", None)
     fields = list(dict.fromkeys(k for r in rows for k in r))
     with open(os.path.join(OUT, "avalanche_results.csv"), "w", newline="") as fh:
         w = csv.writer(fh); w.writerow(["function", "n_in", "m_out", "N", "exhaustive", "avalanche_mean", "avalanche_sd"])

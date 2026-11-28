@@ -1,0 +1,16 @@
+variant,full_differential_suite_quick,failing_property
+H20,detected,strongLucas vs linear-recurrence oracle
+H39,missed,
+H40,missed,
+A001,missed,
+A003,missed,
+A010,detected,strongLucas vs linear-recurrence oracle
+A021,missed,
+A022,missed,
+A024,missed,
+A028,detected,strongLucas vs linear-recurrence oracle
+A044,missed,
+A046,missed,
+A050,detected,strongLucas vs linear-recurrence oracle
+A054,missed,
+A060,detected,strongLucas vs linear-recurrence oracle

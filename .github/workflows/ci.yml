@@ -2,7 +2,7 @@ name: CI
 
 on:
   push:
-    branches: [main]
+    branches: [main, "research/**"]
   pull_request:
   workflow_dispatch:
 
@@ -24,6 +24,34 @@ jobs:
         run: ruff check --select E9,F63,F7,F82 source/build.py examples tests/python
       - name: Unit tests and repository checks
         run: python -m pytest tests/python -v
+
+  research:
+    name: Research layer smoke run (differential, SAC/BIC, complexity, mutation control)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install pinned research dependencies
+        run: python -m pip install -r requirements-research.txt
+      - name: Differential verification (quick)
+        run: python verification/differential.py --quick --out /tmp/diff --label ci
+      - name: SAC/BIC (quick)
+        run: python experiments/sac_bic.py --quick
+      - name: Complexity benchmark (quick)
+        run: node benchmarks/complexity.js --quick /tmp/bench
+      - name: Mutation study — control and real defects only (must show 0 false positives)
+        run: |
+          python verification/mutation_study.py --only-real --jobs 2
+          python - <<'PY'
+          import csv, sys
+          bad = [r for r in csv.DictReader(open("results/verification/verification_raw_data.csv")) if r["variant"] == "REF" and r["detected"] == "True"]
+          sys.exit(1 if bad else 0)
+          PY
 
   browser:
     name: Built-in suite (Chromium)

@@ -1,0 +1,10 @@
+strategy,false_positives_on_control,real_detected,real_total,mutants_detected,mutants_non_equivalent,mutation_score,ci95_low,ci95_high,false_negative_rate,hand_detected,hand_total,auto_detected,auto_total,median_seconds_per_variant,checks
+unit,0,0,4,53,93,0.570,0.468,0.666,0.430,22,36,31,57,7.23,192
+boundary,0,4,4,75,93,0.806,0.715,0.874,0.194,30,36,45,57,0.54,111
+invariant,0,0,4,31,93,0.333,0.246,0.434,0.667,12,36,19,57,0.04,16
+property,0,1,4,53,93,0.570,0.468,0.666,0.430,22,36,31,57,0.08,2048
+metamorphic,0,1,4,43,93,0.462,0.365,0.563,0.538,16,36,27,57,0.28,856
+differential,0,1,4,63,93,0.677,0.577,0.764,0.323,27,36,36,57,0.08,1865
+exhaustive,0,1,4,65,93,0.699,0.599,0.783,0.301,29,36,36,57,0.20,39423
+ANY oracle-free (invariant+property+metamorphic),0,1,4,59,93,0.634,0.533,0.725,0.366,,,,,,
+ANY strategy,0,4,4,78,93,0.839,0.751,0.900,0.161,,,,,,

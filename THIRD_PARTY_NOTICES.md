@@ -29,7 +29,9 @@ Used only to build and test the program; none of their code is contained in `sit
 | Chromium | headless browser for the tests and the sample PDF | BSD-3-Clause and other open-source licenses |
 | Node.js | runs the test scripts | MIT (with bundled third-party licenses) |
 | Python | `source/build.py`, `tests/refs/*.py` | PSF License |
-| SciPy, NumPy | `tests/refs/*.py` computed reference values; only the resulting numbers are embedded in the tests | BSD-3-Clause |
+| SciPy, NumPy | `tests/refs/*.py` computed reference values; only the resulting numbers are embedded in the tests; v7 research scripts (`experiments/`, `scripts/`, `verification/`) | BSD-3-Clause |
+| Matplotlib | figures in `figures/` (v7 research scripts) | Matplotlib License (PSF-based, BSD-compatible) |
+| pytest | `tests/python/` | MIT |
 
 ## 4. External services and links
 

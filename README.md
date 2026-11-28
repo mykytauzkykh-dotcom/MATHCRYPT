@@ -26,6 +26,15 @@ automated self-tests and reproducible experiments. The interface is available in
 > are **not** secure implementations and must **not** be used to protect real data. MATHCRYPT has not been
 > independently audited or certified.
 
+> [!IMPORTANT]
+> **Research branch `research/v7.0` (not yet released).** An audit of 6.0.0 found that its Miller–Rabin test used
+> 12 prime bases (2…37) while claiming the deterministic bound of 13 bases (n < 3.3·10²⁴); the composite
+> ψ₁₂ = 318 665 857 834 031 151 167 461 was reported prime. This and four smaller defects are fixed on this branch
+> and documented in [`docs/research/MATHEMATICAL_ISSUES.md`](docs/research/MATHEMATICAL_ISSUES.md). The 248 built-in
+> tests passed on the defective code; see [`docs/research/`](docs/research/) for the independent verification,
+> the verification-strategy study, complexity and SAC/BIC experiments, and [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md).
+> The DOI below describes the published 6.0.0; v7.0.0 will receive its own version DOI only when it is published.
+
 ## Contents
 
 [Abstract](#abstract) · [Scientific background](#scientific-background) · [Research objectives](#research-objectives) ·
@@ -233,6 +242,10 @@ publications, reports, backups), 48 from stage 3b (statistics vs SciPy, quantum 
 14 from stage 3c (knowledge graph, dashboard, defence mode, PWA), 10 in the final stage (ZIP/CRC,
 reproducibility packages, hostile input, SVG sanitiser, resource limits) and 6 for the Zenodo citation
 metadata.
+
+**What the tests did not catch (found in the v7.0 audit):** the suite passed on code with a false primality
+guarantee and four other defects (see [`docs/research/BASELINE_TEST_RESULTS.md`](docs/research/BASELINE_TEST_RESULTS.md)).
+A passing count is evidence that the *examples* work, not that the stated mathematical guarantees hold.
 
 **What the tests do not establish:** browser compatibility beyond Chromium (Firefox and Safari are untested),
 cryptographic security, or correctness for inputs outside the tested ranges. The test results are the

@@ -26,6 +26,7 @@ const F = {
   isqrt: n => S(M5.isqrt(B(n))),
   strongLucas: n => M5.strongLucas ? M5.strongLucas(B(n)) : null,
   phi: n => S(M5.phi(B(n))),
+  carm: n => S(M5.carm(B(n))),
   jacobi: (a, n) => M5.jacobi(B(a), B(n)),
   rsa2: (p, q, e, m) => { const r = rsaCalc2(B(p), B(q), B(e), B(m)); return { d: S(r.d), c: S(r.c), m2: S(r.m2) }; },
 };

@@ -1,0 +1,38 @@
+{
+ "seed": 20261128,
+ "timeout_s": 90,
+ "auto_candidates": 183,
+ "auto_sampled": 60,
+ "hand": 41,
+ "real": 4,
+ "unit_tests": 192,
+ "strategy_sizes": {
+  "boundary": {
+   "calls": 111,
+   "checks": 111
+  },
+  "invariant": {
+   "calls": 17,
+   "checks": 16
+  },
+  "property": {
+   "calls": 2048,
+   "checks": 2048
+  },
+  "metamorphic": {
+   "calls": 2318,
+   "checks": 856
+  },
+  "differential": {
+   "calls": 1865,
+   "checks": 1865
+  },
+  "exhaustive": {
+   "calls": 39423,
+   "checks": 39423
+  }
+ },
+ "seconds": 3493.2,
+ "node": "v22.23.5",
+ "python": "3.13.18"
+}

@@ -1,0 +1,8 @@
+# Exact versions used for the MATHCRYPT 7.0 research runs (28 Nov 2026, Python 3.13.18).
+# Only needed to re-run experiments/, scripts/ and verification/ (the app itself has no dependencies).
+# verification/differential.py and verification/mutation_study.py need only the standard library + scipy (McNemar/statistics).
+numpy==2.5.3
+scipy==1.18.1
+matplotlib==3.11.2
+pytest==9.1.1
+PyYAML>=6.0

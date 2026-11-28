@@ -1,0 +1,28 @@
+# MATHCRYPT 7.0.0 — Mathematical Verification & Research Release (DRAFT — not published)
+
+**Status:** prepared on branch `research/v7.0`; awaiting the author's approval. Do not publish before reading
+`docs/research/` and `paper/`.
+
+## Why this release
+Version 6.0.0 claimed that its Miller–Rabin test was deterministic below 3.3·10²⁴ while using 12 bases, for which the
+proven bound is ψ₁₂ ≈ 3.19·10²³. The composite ψ₁₂ = 318 665 857 834 031 151 167 461 was reported prime. 7.0.0
+corrects this and four smaller defects, and adds an independent verification and research layer.
+
+## Highlights
+* Correct primality guarantee: 13 bases (deterministic for n < ψ₁₃), strong Lucas test above, explicit certainty.
+* Independent differential verification: 20 properties, 2 126 334 cases, 0 failures.
+* Verification-strategy study on real defects and mutants; complexity and SAC/BIC experiments; all raw data.
+* New *Research Lab 2.0* tab.
+
+## Files
+* `MATHCRYPT_7.0.0_source.zip` — full source, tests, research scripts, data and documentation (git archive of the
+  release commit).
+* `site/index.html` — the application (single file; also `offline/mathcrypt.html`, byte-identical).
+* `SHA256SUMS` — checksums.
+
+## Citation
+Until Zenodo assigns the v7.0.0 version DOI, cite the concept DOI **10.5281/zenodo.24540764** (resolves to the latest
+version) or the published 6.0.0 version DOI 10.5281/zenodo.24540765. No v7.0.0 DOI exists yet; none is invented here.
+
+## Not changed
+The published 6.0.0 tag, GitHub Release and Zenodo record are untouched.

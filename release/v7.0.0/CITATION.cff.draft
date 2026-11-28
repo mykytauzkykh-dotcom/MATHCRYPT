@@ -1,0 +1,26 @@
+# DRAFT for v7.0.0 — copy over CITATION.cff ONLY after Zenodo has assigned the version DOI.
+# Replace every "TO-BE-ASSIGNED" and the release date. Keep in sync with source/build.py and source/modules/m9j.js.
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "MATHCRYPT 7.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography"
+version: "7.0.0"
+date-released: "YYYY-MM-DD"        # TO-BE-ASSIGNED (release date)
+doi: "10.5281/zenodo.TO-BE-ASSIGNED"  # version DOI given by Zenodo on publication
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/mykytauzkykh-dotcom/MATHCRYPT"
+url: "https://quiet-haupia-3167e1.netlify.app"
+authors:
+  - family-names: "Uzkykh"
+    given-names: "Mykyta"
+    orcid: "https://orcid.org/0009-0001-7704-8083"
+    affiliation: "Kharkiv Private Lyceum \"Kharkiv Collegium\", Kharkiv, Ukraine"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24540764"
+    description: "Concept DOI (all versions; resolves to the latest)"
+  - type: doi
+    value: "10.5281/zenodo.24540765"
+    description: "Version DOI of MATHCRYPT 6.0.0"

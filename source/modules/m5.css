@@ -200,3 +200,18 @@ a.zlink{color:var(--acc2)}
 .zstat{margin:8px 0 0;font-size:12.5px;color:var(--mut);border-top:1px dashed var(--line);padding-top:6px}
 .zlicf{margin-top:6px;font-size:12px}.zlicf a{color:var(--acc2)}
 .zmit summary{cursor:pointer;color:var(--mut);margin:6px 0}.zmit pre{margin:6px 0;padding:10px;background:#000;border:1px solid var(--line);color:#d4d4d8;font:12px/1.5 Consolas,Menlo,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+
+/* ===== v7.0 Research Lab 2.0 ===== */
+.l2{border:1px solid var(--line);background:var(--bg);margin:10px 0;padding:0 14px}
+.l2>summary{cursor:pointer;padding:12px 0;font-weight:600;color:#fff;font-size:15px}
+.l2>summary:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.l2dl{display:grid;grid-template-columns:minmax(140px,max-content) 1fr;gap:4px 14px;margin:4px 0 12px;font-size:13px}
+.l2dl dt{color:var(--mut)}.l2dl dd{margin:0}
+@media(max-width:600px){.l2dl{grid-template-columns:1fr}}
+.l2lim{font-size:12.5px;color:var(--mut);border-top:1px dashed var(--line);padding-top:8px}
+.l2tag{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.06em;padding:1px 6px;border:1px solid;margin-right:4px}
+.l2live{color:#7fd3a5;border-color:#2f7a52}.l2rec{color:#e6e6e6;border-color:#6b6b6b}.l2th{color:#ffb3bb;border-color:#7a0f1f}
+.l2pre{white-space:pre-wrap;font-size:12.5px}
+#t-lab2 .l2{min-width:0;max-width:100%;overflow-x:auto}
+#t-lab2 .tbw{max-width:100%;overflow-x:auto}
+#t-lab2 input.w{max-width:100%;box-sizing:border-box}

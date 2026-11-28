@@ -1,6 +1,6 @@
 /* ===== MATHCRYPT 5.0 — ядро: i18n, BigInt-математика, графіки, архів, вкладки ===== */
 (()=>{'use strict';
-const M5=window.M5={ver:'6.0',mods:{},rerun:{}};
+const M5=window.M5={ver:'7.0.0-dev',mods:{},rerun:{}};
 const q=s=>document.querySelector(s),qa=s=>[...document.querySelectorAll(s)];
 M5.q=q;M5.qa=qa;
 /* ---------- i18n ---------- */
@@ -148,7 +148,7 @@ M5.askSave=(defTitle,cb)=>{let d=q('#savedlg');if(!d){d=document.createElement('
  d.onkeydown=e=>{if(e.key==='Escape')close();if(e.key==='Enter'&&e.target.tagName==='INPUT')q('#sdok').click()}};
 M5.saveEntry=(type,title,params,results,extra)=>M5.askSave(title,(t,c)=>{const e=M5.arch.add(Object.assign({type,title:t,params,results,comment:c,settings:{}},extra||{}));if(e)M5.toast(T('Збережено в архів: ','Saved to archive: ')+t)});
 /* ---------- вкладки та бічна панель ---------- */
-const GROUPS=[['Основне','Basics',['dash','dio','rsa','anim','prime','gen','about']],['Дослідження','Research',['lab','bench','stat','stat2','cx','exp','nb','terminal','archive','report','sci','pub','data','repro']],['Розширена математика','Advanced mathematics',['graph','nt','obs','lattice','quantum','dioadv','pell','crt','cf']],['Криптографічна лабораторія','Cryptography lab',['rsa5','dh','ecc','hash','classic','pqc']],['Навчання та історія','Learning and history',['proofs','viz','theory','prac','hist','math']],['Сервіс','Service',['tests']]];
+const GROUPS=[['Основне','Basics',['dash','dio','rsa','anim','prime','gen','about']],['Дослідження','Research',['lab','lab2','bench','stat','stat2','cx','exp','nb','terminal','archive','report','sci','pub','data','repro']],['Розширена математика','Advanced mathematics',['graph','nt','obs','lattice','quantum','dioadv','pell','crt','cf']],['Криптографічна лабораторія','Cryptography lab',['rsa5','dh','ecc','hash','classic','pqc']],['Навчання та історія','Learning and history',['proofs','viz','theory','prac','hist','math']],['Сервіс','Service',['tests']]];
 const TABEN={dio:'Diophantine equations',rsa:'RSA: text and keys',anim:'RSA animation',prime:'Prime numbers',gen:'Task generator',theory:'Theory',prac:'Practice',hist:'History and projects',math:'History of mathematics'};
 M5.tabs={};
 function openTab(id,noHash){qa('#tabs button[data-t]').forEach(x=>x.setAttribute('aria-selected',String(x.dataset.t===id)));qa('main section').forEach(s=>s.classList.toggle('on',s.id==='t-'+id));

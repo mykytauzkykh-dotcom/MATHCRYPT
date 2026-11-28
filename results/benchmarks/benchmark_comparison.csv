@@ -1,0 +1,17 @@
+algorithm,bits,system,version,median_ns_per_call,q1_ns,q3_ns,trials,inputs,results_agree
+gcd,64,MATHCRYPT (V8 BigInt),Node v22.23.5 / V8 12.4.254.21-node.57,1309.5,1284.8,1387.5,21,50,True
+gcd,64,CPython int,Python 3.13.18,298.2,295.2,315.0,21,50,True
+gcd,256,MATHCRYPT (V8 BigInt),Node v22.23.5 / V8 12.4.254.21-node.57,16168.6,15448.1,16335.8,21,50,True
+gcd,256,CPython int,Python 3.13.18,1258.4,1245.4,1274.8,21,50,True
+gcd,1024,MATHCRYPT (V8 BigInt),Node v22.23.5 / V8 12.4.254.21-node.57,64973.1,62619.7,66207.2,21,50,True
+gcd,1024,CPython int,Python 3.13.18,6499.4,6451.1,6573.1,21,50,True
+gcd,2048,MATHCRYPT (V8 BigInt),Node v22.23.5 / V8 12.4.254.21-node.57,223942.7,165679.5,237428.5,21,50,True
+gcd,2048,CPython int,Python 3.13.18,14773.5,14326.1,15264.6,21,50,True
+modpow,64,MATHCRYPT (V8 BigInt),Node v22.23.5 / V8 12.4.254.21-node.57,6032.8,5917.6,6123.8,21,50,True
+modpow,64,CPython int,Python 3.13.18,9842.8,9754.3,9915.9,21,50,True
+modpow,256,MATHCRYPT (V8 BigInt),Node v22.23.5 / V8 12.4.254.21-node.57,93245.8,92286.1,93598.9,21,50,True
+modpow,256,CPython int,Python 3.13.18,104484.6,103861.6,105134.6,21,50,True
+modpow,1024,MATHCRYPT (V8 BigInt),Node v22.23.5 / V8 12.4.254.21-node.57,1783753.6,1401780.0,1870400.5,21,50,True
+modpow,1024,CPython int,Python 3.13.18,3765023.1,3645975.0,4286738.0,21,50,True
+modpow,2048,MATHCRYPT (V8 BigInt),Node v22.23.5 / V8 12.4.254.21-node.57,11607977.9,10529246.1,12621367.9,21,50,True
+modpow,2048,CPython int,Python 3.13.18,23980655.8,23399092.5,24646757.3,21,50,True

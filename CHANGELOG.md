@@ -2,6 +2,35 @@
 
 All notable changes to this project are documented here. Versions follow the Zenodo releases.
 
+## 7.0.0 — unreleased (research branch `research/v7.0`, 2026-11-28)
+Scientific modernisation following expert feedback (Prof. S. [external expert]). **Not yet published**; no DOI yet.
+
+**Mathematical corrections** (details: `docs/research/MATHEMATICAL_ISSUES.md`)
+* **Critical:** Miller–Rabin used 12 prime bases (2…37) but claimed the 13-base deterministic bound (< 3.3·10²⁴); ψ₁₂ was
+  reported prime. Now 13 bases (deterministic for n < ψ₁₃, Sorenson & Webster 2017) plus a strong Lucas test above ψ₁₃;
+  new `M5.primality(n)` returns an explicit certainty (`deterministic` / `probable`).
+* `factorBig`: no longer reports ψ₁₂ as a certain prime factor; "probable" threshold = ψ₁₃.
+* `isqrt`: no overflow for n > 2¹⁰²⁴. `modpow`: rejects negative exponents and non-positive moduli.
+* Dashboard RSA (`m9g.js`): rejects composite or equal p, q.
+* 9 new in-app regression tests (v7 prefix); 248 original tests unchanged and passing.
+
+**Research layer (development only, not shipped in the app file)**
+* `verification/`: Node harness for the shipped modules; independent differential verification (20 properties,
+  2 126 334 cases); verification-strategy study (7 strategies, 4 real defects, 101 mutants, control).
+* `benchmarks/`, `scripts/`: complexity experiments (operation counts vs bit-cost model vs time, 8–2048 bits);
+  MATHCRYPT vs CPython on identical inputs.
+* `experiments/sac_bic.py`: SAC matrices and BIC with Holm/BH corrections; finding: MATHCRYPT's mulberry32 passes SAC
+  but fails BIC (bits j, j+14).
+* `results/`, `figures/`: all raw data and figures; `REPRODUCIBILITY.md`, `DATA_AVAILABILITY.md`,
+  `requirements-research.txt`.
+* `docs/research/`: audit, issues, gaps, plan, baseline, research questions and methodology, verification,
+  complexity, SAC/BIC, AI-verification study, platform comparison, expert-feedback response, plain-language notes.
+* `paper/`: draft paper (Markdown + LaTeX).
+
+**Application**
+* New tab **Research Lab 2.0** (Research group): live primality-certainty checks, operation counts, SAC and BIC on
+  MATHCRYPT's generator and a control function, recorded results with SHA-256 provenance, CSV/JSON export.
+
 ## Unreleased — repository infrastructure (2026-11-27)
 Documentation and tooling only. **No change to the application:** `source/`, `site/` and `offline/` are
 unchanged and `site/index.html` is still byte-identical to the file deposited on Zenodo.

@@ -1,0 +1,117 @@
+{
+ "H08": {
+  "decision": "equivalent",
+  "detail": "equivalent",
+  "argument": "For m = 1: xgcd(mod(a,1)=0, 1) returns g = 1, x = 0, so mod(0,1) = 0 — identical to the removed shortcut."
+ },
+ "H14": {
+  "decision": "equivalent",
+  "detail": "equivalent",
+  "argument": "After Newton (seed ≥ 1, first step ≥ ⌊√n⌋ by AM–GM, then monotone descent) and the decrement loop, x = ⌊√n⌋ already, so the increment loop never runs; argued, assumes convergence within the 200-iteration cap, which holds for any n that fits in memory."
+ },
+ "H15": {
+  "decision": "equivalent",
+  "detail": "equivalent",
+  "argument": "n = 1 now enters Newton: seed 1, y = ⌊(1 + 1)/2⌋ = 1 = x → returns 1, same as the shortcut."
+ },
+ "H20": {
+  "decision": "not equivalent",
+  "detail": "not equivalent",
+  "argument": "A prime with V_d ≡ 0 but U_d ≢ 0 is rejected (V_{2d} = −2Q^d ≢ 0). Reachable only for n ≥ ψ13; strategies used only Mersenne primes there, for which d = 1 and the case does not arise. Detected post hoc by the full differential suite (direct strongLucas oracle)."
+ },
+ "H29": {
+  "decision": "equivalent",
+  "detail": "equivalent",
+  "argument": "modinv(·,1) = 0 and mod(·,1) = 0, so u = 0 with or without the m2 = 1 branch."
+ },
+ "H30": {
+  "decision": "equivalent",
+  "detail": "equivalent",
+  "argument": "By induction 0 ≤ x < M and 0 ≤ u ≤ m2 − 1, so nx = x + M·u ≤ M·m2 − 1 = nM − 1: the value is already reduced."
+ },
+ "H39": {
+  "decision": "not equivalent",
+  "detail": "not equivalent (not proven)",
+  "argument": "For n = p² (17 ≤ p < 10⁵) trial division stops early and Pollard ρ must find p; outputs agreed on all tests, but ρ success is not proven, so equivalence is not established."
+ },
+ "H40": {
+  "decision": "not equivalent",
+  "detail": "not equivalent",
+  "argument": "Factors in [ψ13, 1000·ψ13) would be labelled certain instead of probable. No strategy checked the probable flag on such inputs."
+ },
+ "A001": {
+  "decision": "not equivalent",
+  "detail": "not equivalent",
+  "argument": "m = 0 (outside the precondition m ≥ 1) now returns 0 instead of throwing; m = 1 still returns 0. No strategy tested modinv(a, 0)."
+ },
+ "A003": {
+  "decision": "not equivalent",
+  "detail": "not equivalent",
+  "argument": "Changes the 'coprime' field of an inconsistent CRT result; that field is not exposed through the evaluator interface (UI information)."
+ },
+ "A010": {
+  "decision": "not equivalent",
+  "detail": "not equivalent",
+  "argument": "U_d ≡ 1 is accepted, U_d ≡ 0 alone is not — affects the Lucas step above ψ13; Mersenne primes have d = 1 so the ladder is empty. Detected post hoc by the full differential suite."
+ },
+ "A013": {
+  "decision": "equivalent",
+  "detail": "equivalent",
+  "argument": "d runs over odd numbers 17, 19, …; d = 100000 is never reached, so d < 100000 and d ≤ 100000 coincide."
+ },
+ "A021": {
+  "decision": "not equivalent",
+  "detail": "not equivalent",
+  "argument": "Breaks the text of an error message (string − string = NaN); mathematical outputs unchanged. Presentation defect outside the evaluator interface."
+ },
+ "A022": {
+  "decision": "not equivalent",
+  "detail": "not equivalent",
+  "argument": "strongLucas(3) returns false instead of true; n = 3 is handled before Lucas in primality(), so only the exported strongLucas API differs; oracle range started at 5."
+ },
+ "A024": {
+  "decision": "not equivalent",
+  "detail": "not equivalent",
+  "argument": "jacobi no longer rejects even n > 0 (invalid input) — outside the precondition; no strategy tested invalid Jacobi input."
+ },
+ "A027": {
+  "decision": "equivalent",
+  "detail": "equivalent",
+  "argument": "x < 1 is impossible at that point (n ≥ 2 ⇒ seed ≥ 1), so the assignment never executes."
+ },
+ "A028": {
+  "decision": "not equivalent",
+  "detail": "not equivalent",
+  "argument": "Inverts which ladder steps add 1 to the index ⇒ wrong U, V for n ≥ ψ13 whose n + 1 is not a power of two; Mersenne primes (d = 1) hide it. Detected post hoc by the full differential suite."
+ },
+ "A044": {
+  "decision": "not equivalent",
+  "detail": "not equivalent",
+  "argument": "Allows one extra Pell iteration at the iteration cap; differs only when the budget is exhausted (D ≤ 400 never reaches it)."
+ },
+ "A046": {
+  "decision": "not equivalent",
+  "detail": "not equivalent (not proven)",
+  "argument": "One extra squaring accepts composites with a^(n−1) ≡ −1 (mod n) for a witness base; primes unaffected. No such composite in the tested ranges; equivalence not proven and very unlikely."
+ },
+ "A050": {
+  "decision": "not equivalent",
+  "detail": "not equivalent",
+  "argument": "h = n + 1 ≡ 1 instead of (n + 1)/2 ≡ 2⁻¹ in the ladder; hidden by Mersenne inputs. Detected post hoc by the full differential suite."
+ },
+ "A054": {
+  "decision": "not equivalent",
+  "detail": "not equivalent (not proven)",
+  "argument": "Same as H39."
+ },
+ "A056": {
+  "decision": "equivalent",
+  "detail": "equivalent",
+  "argument": "If m2 = 1 then nM = M, so x + M·1 ≡ x (mod nM); the reduced result is unchanged."
+ },
+ "A060": {
+  "decision": "not equivalent",
+  "detail": "not equivalent",
+  "argument": "Jacobi = 0 with |D| ≠ n no longer proves compositeness; inside primality() unreachable for n ≥ ψ13 that passed trial division by 2…41 unless D > 41, but the exported strongLucas differs (e.g. small composites). Detected post hoc by the full differential suite."
+ }
+}
