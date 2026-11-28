@@ -1,0 +1,11 @@
+function,N,pairs,mean_abs_phi,max_abs_phi,reject_raw,reject_holm,reject_bh,expected_raw_under_H0,constant_columns
+mulberry32_output (MATHCRYPT M5.rng),1000,15872,0.026977,1.000000,849,27,31,793.6,0
+knuth_multiplicative_hash (negative control),1000,15872,0.031488,0.743188,1546,938,1218,793.6,544
+sha256 (64-bit inputs),1000,2088960,0.025254,0.172955,105500,0,0,104448.0,0
+mulberry32_output (MATHCRYPT M5.rng),10000,15872,0.009625,1.000000,837,29,31,793.6,0
+knuth_multiplicative_hash (negative control),10000,15872,0.029744,0.702232,2294,1612,1930,793.6,544
+sha256 (64-bit inputs),10000,2088960,0.007973,0.049574,104261,0,0,104448.0,0
+mulberry32_output (MATHCRYPT M5.rng),100000,15872,0.004217,1.000000,807,31,37,793.6,0
+knuth_multiplicative_hash (negative control),100000,15872,0.028843,0.693524,2635,2142,2398,793.6,544
+sha256 (64-bit inputs),100000,2088960,0.002522,0.016511,104355,0,0,104448.0,0
+aes_sbox (exhaustive),256,224,0.052153,0.134125,exact,exact,exact,,0

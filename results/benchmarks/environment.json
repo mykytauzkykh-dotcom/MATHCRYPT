@@ -1,0 +1,56 @@
+{
+ "date": "2026-11-28T08:48:28.259Z",
+ "node": "v22.23.5",
+ "v8": "12.4.254.21-node.57",
+ "platform": "Linux 6.18.44-fc-v880 x64",
+ "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+ "logical_cpus": 2,
+ "total_mem_gb": 7.8,
+ "seed": 20261128,
+ "bits": [
+  8,
+  16,
+  32,
+  64,
+  128,
+  256,
+  512,
+  1024,
+  2048
+ ],
+ "inputs_per_size": {
+  "8": 100,
+  "16": 100,
+  "32": 100,
+  "64": 100,
+  "128": 100,
+  "256": 100,
+  "512": 50,
+  "1024": 20,
+  "2048": 10
+ },
+ "trials": {
+  "8": 31,
+  "16": 31,
+  "32": 31,
+  "64": 31,
+  "128": 31,
+  "256": 31,
+  "512": 31,
+  "1024": 11,
+  "2048": 11
+ },
+ "warmup_trials": 3,
+ "timer": "process.hrtime.bigint (ns)",
+ "quick": false,
+ "factor_time_limit_ms": 10000,
+ "factor_inputs_per_size": 5,
+ "theory": {
+  "euclid_gcd": "Iterations O(n) (Lamé: ≤ log_φ(min)+O(1) ≈ 1.44·n); bit complexity O(n²) with schoolbook division",
+  "extended_euclid": "Iterations O(n); bit complexity O(n²) with schoolbook arithmetic",
+  "modpow": "≤ 2n modular multiplications (square-and-multiply, ≈1.5n on average); bit complexity O(n³) schoolbook, O(n^(2+log₂3−1))… depends on multiplication algorithm",
+  "miller_rabin_prime": "Primes (worst case): 13 rounds × O(n) multiplications ⇒ O(n) multiplications, O(n³) bit ops schoolbook; for n ≥ 82 bits a strong Lucas test is added",
+  "miller_rabin_random_odd": "Random odd inputs: most are rejected by trial division by 13 small primes or by the first MR round"
+ },
+ "sink": "1"
+}

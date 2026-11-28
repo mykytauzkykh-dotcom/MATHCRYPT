@@ -1,0 +1,16 @@
+algorithm,metric,bits_range,slope,ci95_low,ci95_high,r2
+euclid_gcd,time,128-2048,1.328,1.296,1.36,0.9998
+euclid_gcd,operations,128-2048,1.002,0.99,1.015,1.0
+euclid_gcd,bit-cost model,128-2048,2.004,1.997,2.012,1.0
+extended_euclid,time,128-2048,1.258,1.17,1.347,0.9985
+extended_euclid,operations,128-2048,1.002,0.994,1.01,1.0
+extended_euclid,bit-cost model,128-2048,2.006,2.003,2.008,1.0
+modpow,time,128-2048,2.127,1.692,2.562,0.9878
+modpow,operations,128-2048,1.002,1.001,1.004,1.0
+modpow,bit-cost model,128-2048,3.002,3.001,3.004,1.0
+miller_rabin_prime,time,128-2048,2.111,1.644,2.578,0.9857
+miller_rabin_prime,operations,128-2048,1.001,0.997,1.006,1.0
+miller_rabin_prime,bit-cost model,128-2048,3.001,2.997,3.006,1.0
+miller_rabin_random_odd,time,128-2048,1.88,1.25,2.51,0.9678
+miller_rabin_random_odd,operations,128-2048,0.672,-0.036,1.38,0.7527
+miller_rabin_random_odd,bit-cost model,128-2048,2.672,1.964,3.38,0.9796
