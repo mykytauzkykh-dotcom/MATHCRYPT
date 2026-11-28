@@ -1,0 +1,284 @@
+{
+ "timeouts": {
+  "mutants_detected_only_by_timeout": [
+   "B006",
+   "B019",
+   "B022",
+   "B032",
+   "B033",
+   "B052",
+   "B059",
+   "B075",
+   "B086",
+   "B089",
+   "B090",
+   "B092"
+  ],
+  "scores_B_if_timeouts_not_counted": {
+   "unit": 0.369,
+   "boundary": 0.5357,
+   "invariant": 0.2857,
+   "property": 0.3333,
+   "metamorphic": 0.381,
+   "differential": 0.4167,
+   "exhaustive": 0.4167,
+   "lucas_p2": 0.3095,
+   "ANY_P1": 0.5595,
+   "ANY_P2": 0.7024
+  },
+  "ranking_B_if_timeouts_not_counted": [
+   "boundary",
+   "differential",
+   "exhaustive",
+   "metamorphic",
+   "unit",
+   "property",
+   "invariant"
+  ]
+ },
+ "sampled": 100,
+ "valid": 100,
+ "syntax_or_load_error": [],
+ "false_positives_on_control": {
+  "unit": false,
+  "boundary": false,
+  "invariant": false,
+  "property": false,
+  "metamorphic": false,
+  "differential": false,
+  "exhaustive": false,
+  "lucas_p2": false
+ },
+ "survivors": [
+  "B002",
+  "B008",
+  "B009",
+  "B013",
+  "B015",
+  "B016",
+  "B018",
+  "B024",
+  "B031",
+  "B037",
+  "B038",
+  "B039",
+  "B040",
+  "B042",
+  "B046",
+  "B049",
+  "B051",
+  "B053",
+  "B062",
+  "B064",
+  "B069",
+  "B071",
+  "B072",
+  "B081",
+  "B083",
+  "B088",
+  "B093",
+  "B096",
+  "B097"
+ ],
+ "survivor_classes": {
+  "B002": "not_equivalent_restricted",
+  "B008": "undecided",
+  "B009": "not_equivalent_restricted",
+  "B013": "not_equivalent_restricted",
+  "B015": "equivalent_proved",
+  "B016": "equivalent_proved",
+  "B018": "equivalent_proved",
+  "B024": "not_equivalent_restricted",
+  "B031": "not_equivalent_restricted",
+  "B037": "equivalent_proved",
+  "B038": "equivalent_proved",
+  "B039": "equivalent_proved",
+  "B040": "equivalent_proved",
+  "B042": "equivalent_proved",
+  "B046": "not_equivalent_restricted",
+  "B049": "undecided",
+  "B051": "equivalent_proved",
+  "B053": "equivalent_proved",
+  "B062": "equivalent_proved",
+  "B064": "not_equivalent_restricted",
+  "B069": "equivalent_proved",
+  "B071": "not_equivalent_restricted",
+  "B072": "equivalent_proved",
+  "B081": "equivalent_proved",
+  "B083": "equivalent_proved",
+  "B088": "equivalent_proved",
+  "B093": "not_equivalent",
+  "B096": "not_equivalent_restricted",
+  "B097": "not_equivalent_restricted"
+ },
+ "counts_by_category": {
+  "equivalent_proved": 16,
+  "equivalent_bounded": 0,
+  "not_equivalent_restricted": 10,
+  "not_equivalent": 1,
+  "undecided": 2
+ },
+ "ranking_phase1_strategies": {
+  "A_none_equivalent": [
+   "boundary",
+   "differential",
+   "metamorphic",
+   "exhaustive",
+   "property",
+   "unit",
+   "invariant"
+  ],
+  "B_proved_only": [
+   "boundary",
+   "differential",
+   "metamorphic",
+   "exhaustive",
+   "property",
+   "unit",
+   "invariant"
+  ],
+  "C_plus_bounded_and_restricted": [
+   "boundary",
+   "differential",
+   "metamorphic",
+   "exhaustive",
+   "property",
+   "unit",
+   "invariant"
+  ],
+  "D_C_plus_undecided": [
+   "boundary",
+   "differential",
+   "metamorphic",
+   "exhaustive",
+   "property",
+   "unit",
+   "invariant"
+  ]
+ },
+ "ranking_stable": true,
+ "mcnemar": [
+  {
+   "a": "boundary",
+   "b": "unit",
+   "a_only": 18,
+   "b_only": 2,
+   "p_exact": 0.0004
+  },
+  {
+   "a": "boundary",
+   "b": "invariant",
+   "a_only": 27,
+   "b_only": 0,
+   "p_exact": 0.0
+  },
+  {
+   "a": "boundary",
+   "b": "property",
+   "a_only": 15,
+   "b_only": 1,
+   "p_exact": 0.0005
+  },
+  {
+   "a": "boundary",
+   "b": "metamorphic",
+   "a_only": 12,
+   "b_only": 2,
+   "p_exact": 0.0129
+  },
+  {
+   "a": "boundary",
+   "b": "differential",
+   "a_only": 9,
+   "b_only": 2,
+   "p_exact": 0.0654
+  },
+  {
+   "a": "boundary",
+   "b": "exhaustive",
+   "a_only": 15,
+   "b_only": 2,
+   "p_exact": 0.0023
+  },
+  {
+   "a": "unit",
+   "b": "property",
+   "a_only": 5,
+   "b_only": 7,
+   "p_exact": 0.7744
+  },
+  {
+   "a": "ANY_P2",
+   "b": "ANY_P1",
+   "a_only": 14,
+   "b_only": 0,
+   "p_exact": 0.0001
+  }
+ ],
+ "by_operator_class": {
+  "AOR": {
+   "n": 43,
+   "detected_any": 36,
+   "survived": 7
+  },
+  "ROR": {
+   "n": 32,
+   "detected_any": 16,
+   "survived": 16
+  },
+  "LCR": {
+   "n": 11,
+   "detected_any": 8,
+   "survived": 3
+  },
+  "SOR": {
+   "n": 6,
+   "detected_any": 4,
+   "survived": 2
+  },
+  "UOI": {
+   "n": 4,
+   "detected_any": 4,
+   "survived": 0
+  },
+  "RVR": {
+   "n": 1,
+   "detected_any": 1,
+   "survived": 0
+  },
+  "SDL": {
+   "n": 3,
+   "detected_any": 2,
+   "survived": 1
+  }
+ },
+ "uniquely_detected_by": {
+  "unit": [
+   "B030"
+  ],
+  "boundary": [
+   "B010"
+  ],
+  "invariant": [],
+  "property": [],
+  "metamorphic": [],
+  "differential": [],
+  "exhaustive": [],
+  "lucas_p2": [
+   "B004",
+   "B012",
+   "B027",
+   "B033",
+   "B036",
+   "B047",
+   "B054",
+   "B063",
+   "B070",
+   "B073",
+   "B084",
+   "B085",
+   "B089",
+   "B099"
+  ]
+ }
+}

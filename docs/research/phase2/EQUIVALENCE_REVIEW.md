@@ -46,10 +46,25 @@ two independent ways:
 | A044 | Differs only when the Pell iteration cap is reached; not reached for D ≤ 400. | not equivalent; budget-dependent |
 | H39, A054 | Depend on Pollard ρ finding p for n = p². No distinguishing input found (see §4); no proof either. | undecided |
 | A046 | One extra squaring would accept a composite with a^(n−1) ≡ −1 for a witness base. No such input in the domains. | undecided |
-| H40 | Factors in [ψ₁₃, 1000·ψ₁₃) mislabelled as certain. A distinguishing input (ψ₁₃·3) is in the domain. | not equivalent (confirmed if §4 shows a difference) |
+| H40 | Factors in [ψ₁₃, 1000·ψ₁₃) mislabelled as certain. The planned input ψ₁₃·3 does **not** distinguish (ψ₁₃ is composite with small factors); the prime p = 3 317 044 064 679 887 385 962 123 just above ψ₁₃ does: `factorBig(p).probable` is true in v7 and false in the mutant (`h40_distinguishing_input.json`). No strategy checks the `probable` flag. | not equivalent (confirmed) |
 
 ## 4. Behavioural comparison results
-See `results/phase2/equivalence/behavioural_comparison.csv`. The summary is in the Phase 2 audit report, §6.
+Run on 28 Nov 2026 (`equivalence_review_log.txt`, 6 min 52 s; outputs compared through the evaluator interface of
+`verification/js_eval.js`, error class only):
+
+| Mutant(s) | Inputs that differ (first example) |
+|---|---|
+| H08, H14, H15, H29, H30, A013, A027, A056 (the 8 equivalents) | **none** — consistent with the proofs in §2 |
+| H20, A010, A028, A050 | 71 / 194 / 452 / 446 (`strongLucas(5)`, `(13)`, `(5)`, `(11)`; also via `primality`) |
+| A022, A060 | 1 (`strongLucas(3)`) / 2 (`strongLucas(5)`) — exported function only |
+| A001 | 121 (`modinv(−60, 0)`: RangeError vs "0") — outside the precondition m ≥ 1 |
+| A024 | 4 941 (`jacobi(−30, −3)`: Error vs 0) — outside the precondition (n odd, positive) |
+| A003, A021 | none through the evaluator interface (they differ only in the `coprime` flag / error text, which it does not expose) |
+| A044 | none (Pell cap not reached for D ≤ 400) |
+| H39, A054, A046 | none — remain **undecided** |
+| H40 | none in this domain; distinguished by a separate input (see §3) |
+
+No Phase 1 "equivalent" decision was contradicted. The Phase 2 audit report (§6) summarises this.
 
 ## 5. Sensitivity analysis
 Equivalent mutants are undetected by every strategy by definition, so a decision changes only the denominator.

@@ -1,0 +1,36 @@
+B002 crt 92 DIFF crt(0,2;1,2) steps
+B008 strongLucas 200001 agree
+B008 primality 204001 agree
+B009 pell 6 DIFF pellSolve(5) periodLen
+B013 strongLucas 27 DIFF strongLucas(18) <value>
+B013 primality 204001 agree
+B015 strongLucas 200001 agree
+B015 primality 204001 agree
+B016 factor 34900 agree
+B018 factor 34900 agree
+B024 crt 91 DIFF crt(0,2;0,2) steps
+B031 crt 83 DIFF crt(0,2;0,2) coprime;cp
+B037 factor 34900 agree
+B038 crt 11084 agree
+B039 jacobi 37026 agree
+B040 strongLucas 200001 agree
+B040 primality 204001 agree
+B042 factor 34900 agree
+B046 pell 5 DIFF pellSolve(2) steps
+B049 factor 34900 agree
+B051 strongLucas 200001 agree
+B051 primality 204001 agree
+B053 pell 2999 agree
+B062 isqrt 104504 agree
+B064 pell 6 DIFF pellSolve(5) periodLen
+B069 isqrt 104504 agree
+B071 isqrt 3 DIFF isqrt(-3) <exception>
+B072 strongLucas 200001 agree
+B072 primality 204001 agree
+B081 jacobi 37026 agree
+B083 strongLucas 200001 agree
+B083 primality 204001 agree
+B088 modinv 5324 agree
+B093 factor 23 DIFF factorBig(17) probable
+B096 crt 3 DIFF crt(0,1;0,1) steps
+B097 factor 33413 DIFF factorBig(3333619*843629) f

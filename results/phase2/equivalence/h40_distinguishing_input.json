@@ -1,0 +1,8 @@
+{"mutant": "H40", "edit": "m6.js: if(m>=LIM)probable=true -> if(m>LIM*1000n)probable=true",
+ "input": "factorBig(3317044064679887385962123)",
+ "input_note": "smallest n > psi13 passing strong tests to the 16 prime bases 2..53 (Python check, probable prime; not certified)",
+ "reference_output": {"list": [["3317044064679887385962123", 1]], "complete": true, "probable": true},
+ "mutant_output": {"list": [["3317044064679887385962123", 1]], "complete": true, "probable": false},
+ "also": "factorBig(3*p): reference probable=true, mutant probable=false",
+ "why_missed_by_behavioural_domain": "equivalence_review.py used psi13*k (k=1,3,999); psi13 is composite with factors far below psi13, so no prime factor in [psi13, 1000*psi13) arose",
+ "produced_by": "inline check in Phase 2 session using verification/js_eval.js on the reference tree and the materialised H40 tree"}

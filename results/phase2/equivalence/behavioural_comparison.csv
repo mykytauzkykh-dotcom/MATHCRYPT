@@ -1,0 +1,24 @@
+variant,phase1_decision,inputs_compared,differing_inputs,differing_functions,first_difference
+H08,equivalent,186871,0,,
+H14,equivalent,186871,0,,
+H15,equivalent,186871,0,,
+H20,not equivalent,186871,71,primality;strongLucas,"[[""strongLucas"", [""5""]], ""true"", ""false""]"
+H29,equivalent,186871,0,,
+H30,equivalent,186871,0,,
+H39,not equivalent,186871,0,,
+H40,not equivalent,186871,0,,
+A001,not equivalent,186871,121,modinv,"[[""modinv"", [""-60"", ""0""]], ""ERR:RangeError"", ""\""0\""""]"
+A003,not equivalent,186871,0,,
+A010,not equivalent,186871,194,primality;strongLucas,"[[""strongLucas"", [""13""]], ""true"", ""false""]"
+A013,equivalent,186871,0,,
+A021,not equivalent,186871,0,,
+A022,not equivalent,186871,1,strongLucas,"[[""strongLucas"", [""3""]], ""true"", ""false""]"
+A024,not equivalent,186871,4941,jacobi,"[[""jacobi"", [""-30"", ""-3""]], ""ERR:Error"", ""0""]"
+A027,equivalent,186871,0,,
+A028,not equivalent,186871,452,primality;strongLucas,"[[""strongLucas"", [""5""]], ""true"", ""false""]"
+A044,not equivalent,186871,0,,
+A046,not equivalent,186871,0,,
+A050,not equivalent,186871,446,primality;strongLucas,"[[""strongLucas"", [""11""]], ""true"", ""false""]"
+A054,not equivalent,186871,0,,
+A056,equivalent,186871,0,,
+A060,not equivalent,186871,2,strongLucas,"[[""strongLucas"", [""5""]], ""true"", ""false""]"

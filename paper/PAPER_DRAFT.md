@@ -31,7 +31,9 @@ questions:
 * **Complexity.** We separate theoretical complexity, operation counts, a bit-cost model and measured time.
 * **Avalanche criteria.** We distinguish average avalanche, SAC and BIC for the platform's pseudo-random generator.
 
-@@ABSTRACT_BLINDED@@ Every strong-Lucas mutant that had survived the first phase is detected once the suite includes
+On 100 blinded mutants, boundary tests again rank first (0.64, range 0.54–0.75) and textbook invariants last, but
+the middle of the ranking changes, and five of the seven scores are lower than on the Phase 1 mutants. One blinded mutant
+reveals a real oracle gap: no strategy checks the "probable" flag of the factorisation routine. Every strong-Lucas mutant that had survived the first phase is detected once the suite includes
 52 Pocklington-certified non-Mersenne primes. The first phase had used only Mersenne primes, for which the Lucas
 ladder is empty. Lean 4 formalisations of three models were written but could not be machine-checked in our
 environment. We report them as unverified.
@@ -286,7 +288,7 @@ and A022 is a sixth that changes only `strongLucas(3)`.
 Phase 2 re-examined all 23 Phase 1 survivors (`docs/research/phase2/EQUIVALENCE_REVIEW.md`).
 
 * **The eight Phase 1 equivalents are confirmed by proof.** For H14 the earlier argument assumed Newton convergence
-  within 200 iterations; a new integer AM–GM argument removes that assumption. @@EQUIV_BEHAVIOUR@@
+  within 200 iterations; a new integer AM–GM argument removes that assumption. A behavioural comparison on targeted domains found no input that separates any of the eight from the original code. It confirmed H40 as non-equivalent with a prime just above ψ₁₃: the factorisation routine's `probable` flag differs, and no strategy checks that flag.
 * **Equivalence changes only the denominator**, because equivalent mutants are undetected by definition. We
   therefore recompute every score under five scenarios:
   * S4: no equivalents (101 mutants);
@@ -339,7 +341,59 @@ V_d never executes (Section [3](#sec:foundations)). Phase 2 added three groups o
    and committed before evaluation.
 4. Results carry only opaque IDs until reveal.
 
-@@BLINDED_RESULTS@@
+**Execution.**
+
+* All 100 sampled mutants compiled.
+* The control run raised no false alarm in any of the eight strategies.
+* After reveal, the 29 mutants that no strategy detected were classified by the pre-registered rules, supported by
+  behavioural probes that compare complete outputs:
+
+  | Category | Count |
+  |---|---|
+  | proved equivalent | 16 |
+  | differ only outside the evaluator interface or the documented precondition | 10 |
+  | not equivalent | 1 |
+  | undecided | 2 |
+
+Table: Blinded mutation scores. Main column: proved equivalents removed (denominator 84). Range: from no equivalents (100) to proved, restricted and undecided all removed (72).
+
+| Strategy | Detected (of 100) | Score [95 % CI] | Range | Phase 1 (S0) |
+|---|---|---|---|---|
+| boundary | 54 | 0.643 [0.536, 0.737] | 0.540–0.750 | 0.806 |
+| differential | 47 | 0.559 [0.453, 0.661] | 0.470–0.653 | 0.677 |
+| metamorphic | 44 | 0.524 [0.418, 0.627] | 0.440–0.611 | 0.462 |
+| bounded exhaustive | 41 | 0.488 [0.384, 0.593] | 0.410–0.569 | 0.699 |
+| property-based | 40 | 0.476 [0.373, 0.582] | 0.400–0.556 | 0.570 |
+| unit | 38 | 0.452 [0.350, 0.559] | 0.380–0.528 | 0.570 |
+| invariant | 27 | 0.321 [0.231, 0.427] | 0.270–0.375 | 0.333 |
+| `lucas_p2` (Phase 2) | 36 | 0.429 [0.328, 0.535] | 0.360–0.500 | — |
+| any Phase 1 strategy | 57 | 0.679 [0.573, 0.769] | 0.570–0.792 | 0.839 |
+| any strategy | 71 | 0.845 [0.753, 0.907] | 0.710–0.986 | — |
+
+**Findings.**
+
+* **Ranking.** The order of the seven Phase 1 strategies is identical in all four equivalence scenarios. Against
+  Phase 1, the extremes are preserved: boundary testing is first, and textbook invariants are last. The middle
+  changes: differential and metamorphic testing move up, exhaustive and unit testing move down (Spearman ρ ≈ 0.70
+  between the two rankings). H1.4 is therefore only partially supported.
+* **Absolute scores are mostly lower** than on the Phase 1 mutants: lower by 0.09–0.21 for five strategies, about
+  equal for invariants (−0.01), and higher for metamorphic testing (+0.06). This is consistent with the design bias
+  that the blinded experiment was meant to remove.
+* **Boundary testing** detected more blinded mutants than unit, invariant, property-based, exhaustive and
+  metamorphic testing (exact McNemar p ≤ 0.013, unadjusted). Against differential testing the difference was not
+  significant (p = 0.065). Unit and property-based testing tied again (p = 0.77).
+* **The Lucas gap is confirmed on mutants that did not exist when the suite was frozen.** Fourteen mutants, all in
+  the strong Lucas and Jacobi code, are detected only by `lucas_p2`. The union rises from 57 to 71 of 100
+  (p = 0.0001).
+* **B093 exposes an oracle gap.** The mutant inverts the `probable` flag of `factorBig` (for example, 17 becomes
+  "probable"), and no strategy checks that flag.
+* **Value-only oracles miss user-visible errors.** Several restricted survivors change what a learner sees: the
+  displayed period length of √D, CRT step texts, or a Pell step value. In an educational tool these are real
+  defects.
+* **Timeouts.** Twelve mutants were detected only through timeouts (hangs or large slowdowns; the control never
+  timed out). Without them the union falls to 0.70. Boundary testing still ranks first and invariant testing last.
+
+Full details are in `docs/research/phase2/BLINDED_RESULTS.md`.
 
 # Comparison with existing platforms {#sec:platforms}
 
@@ -386,6 +440,8 @@ Three further lessons generalise beyond this project, with the caveat of a singl
 * **Oracles are code too.** A negative control run is cheap. It caught an oracle defect that would otherwise have
   been reported as a bug in MATHCRYPT.
 * **Equivalent-mutant decisions move scores** by up to ±0.10 here. Single-point mutation scores overstate precision.
+* **Mutants written by the test designer flatter the tests.** Five of the seven strategies scored 0.09–0.21 lower on
+  blinded mutants generated after the suite was frozen.
 
 For AI-assisted code, the main risk we observed is not arithmetic slips, which random and property-based tests
 catch, but confident documentation of guarantees that the implementation does not meet.
@@ -411,7 +467,11 @@ catch, but confident documentation of guarantees that the implementation does no
 * *Oracle independence.* The JavaScript cross-check of the extended Euclid uses the same algorithm, so it tests the
   arithmetic library, not the algorithm design. The Python oracles use different algorithms.
 * *Equivalence judgements.* These were made by the same investigator. The sensitivity analysis bounds their effect.
-* *Timing.* Shared virtual CPUs are noisy, and timeouts count as detection.
+* *Timing.* Shared virtual CPUs are noisy, and timeouts count as detection. In the blinded experiment, 12 of the 71
+  detected mutants were detected only through timeouts. Scores without them are reported.
+* *Oracle coverage of output fields.* Strategies compare values, not every returned field or displayed text. Phase 2
+  found two surviving mutants (H40, B093) that change the returned `probable` flag, and several that change only
+  displayed explanations.
 
 **External validity.**
 
@@ -443,6 +503,8 @@ confirmed independently in Phase 2 for the differential summaries and the built-
 
 * Check the Lean files with `lake build` and extend them to Jacobi, CRT and the strong Lucas recurrence.
 * Run the external comparison with PARI/GP as a proving oracle.
+* Add a check of the `probable` flag and of displayed step texts. This was deliberately *not* done in Phase 2,
+  because the suite was frozen for the blinded experiment.
 * Repeat the blinded experiment with mutants generated by an established tool and by a second person.
 * Study other AI-assisted mathematical code bases.
 
@@ -456,7 +518,9 @@ effective additions were:
 * inputs chosen to exercise the structure of an algorithm;
 * a negative control.
 
-The ranking of verification strategies is stable under every defensible equivalent-mutant decision. Operation counts
+The ranking of verification strategies is stable under every defensible equivalent-mutant decision. On blinded
+mutants, its extremes persist (boundary testing first, textbook invariants last), but its middle does not, and most
+scores are lower. Operation counts
 confirmed known constants, while timing on V8 grew more slowly than schoolbook bit complexity in the tested range.
 MATHCRYPT's generator passes SAC but fails BIC for a structural reason. All results come from one project and are
 offered as a reproducible case study.

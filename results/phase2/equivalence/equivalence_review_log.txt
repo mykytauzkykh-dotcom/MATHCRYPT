@@ -1,0 +1,27 @@
+H08 0 [] 
+H14 0 [] 
+H15 0 [] 
+H20 71 ['primality', 'strongLucas'] [["strongLucas", ["5"]], "true", "false"]
+H29 0 [] 
+H30 0 [] 
+H39 0 [] 
+H40 0 [] 
+A001 121 ['modinv'] [["modinv", ["-60", "0"]], "ERR:RangeError", "\"0\""]
+A003 0 [] 
+A010 194 ['primality', 'strongLucas'] [["strongLucas", ["13"]], "true", "false"]
+A013 0 [] 
+A021 0 [] 
+A022 1 ['strongLucas'] [["strongLucas", ["3"]], "true", "false"]
+A024 4941 ['jacobi'] [["jacobi", ["-30", "-3"]], "ERR:Error", "0"]
+A027 0 [] 
+A028 452 ['primality', 'strongLucas'] [["strongLucas", ["5"]], "true", "false"]
+A044 0 [] 
+A046 0 [] 
+A050 446 ['primality', 'strongLucas'] [["strongLucas", ["11"]], "true", "false"]
+A054 0 [] 
+A056 0 [] 
+A060 2 ['strongLucas'] [["strongLucas", ["5"]], "true", "false"]
+
+real	6m51.771s
+user	6m45.214s
+sys	0m9.678s

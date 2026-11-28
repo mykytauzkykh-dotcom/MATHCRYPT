@@ -1,0 +1,123 @@
+{
+ "protocol": "docs/research/phase2/BLINDED_MUTATION_PROTOCOL.md §4",
+ "classified_after_reveal": true,
+ "note": "Classification uses the mutant text, the source and the behavioural probes (survivor_probes.csv, extra_probe_B008_B049.jsonl); 'not_equivalent_restricted' = differs only outside the evaluator interface or the documented precondition (Phase 1 scenario S2 category).",
+ "classification": {
+  "B002": {
+   "category": "not_equivalent_restricted",
+   "argument": "crtSolve: step text of the inconsistent branch becomes 'NaN…' ((i+1)*') '); values, ok, coprime and cp unchanged. User-visible in the step list."
+  },
+  "B008": {
+   "category": "undecided",
+   "argument": "strongLucas: when jacobi(D, n) = 0 with |D| < n (n composite) the mutant keeps searching instead of returning false; it differs only if the composite then passes the strong Lucas test with a later D. No such n among all odd n < 4·10⁶ (exported function) and 204 001 primality inputs; no proof that none exists."
+  },
+  "B009": {
+   "category": "not_equivalent_restricted",
+   "argument": "pellSolve: periodLen computed with m2/m2 instead of m2*m2; x, y unchanged; periodLen differs from D = 5 on. periodLen is displayed in the UI (period length of √D), so this is a user-visible defect outside the evaluator interface."
+  },
+  "B013": {
+   "category": "not_equivalent_restricted",
+   "argument": "strongLucas: n ≡ 2 (mod 4), n ≥ 6, now passes the parity guard. Differs on the exported function for even n (first: strongLucas(18)), which is outside its documented precondition (`n odd, n > 2`); primality() never passes an even n. Probe: primality agrees on 204 001 inputs."
+  },
+  "B015": {
+   "category": "equivalent_proved",
+   "argument": "strongLucas: (d&1n) is 0n or 1n, so (d&1n)<=0n ⟺ (d&1n)===0n."
+  },
+  "B016": {
+   "category": "equivalent_proved",
+   "argument": "rho: d = gcd(|x−y|, n) ≥ 1 for n ≥ 1 (gcd(0,n) = n), so d<=1n ⟺ d===1n."
+  },
+  "B018": {
+   "category": "equivalent_proved",
+   "argument": "factorBig: every stack entry is ≥ 1 (n ≥ 1 is enforced; rho returns a proper divisor d with 1 < d < m, and m/d ≥ 2), so m<=1n ⟺ m===1n."
+  },
+  "B024": {
+   "category": "not_equivalent_restricted",
+   "argument": "crtSolve: the step text reports M*g instead of M/g as the inverted number; values unchanged. User-visible in the step list."
+  },
+  "B031": {
+   "category": "not_equivalent_restricted",
+   "argument": "crtSolve: the pair loop never runs, so cp = [] and coprime = true always; x, M and ok are unchanged (consistency is decided by the merge loop). Fields outside the evaluator interface; shown as 'pairwise coprime' in the UI."
+  },
+  "B037": {
+   "category": "equivalent_proved",
+   "argument": "rho is not exported and is called only from factorBig after trial division by 2, 3, 5, 7, 11, 13; its argument is odd and not divisible by 3, so both n%2n===0n and n%3n===0n are false and the guarded return is never taken."
+  },
+  "B038": {
+   "category": "equivalent_proved",
+   "argument": "crtSolve: cp.length is a non-negative integer, so cp.length<=0 ⟺ cp.length===0."
+  },
+  "B039": {
+   "category": "equivalent_proved",
+   "argument": "jacobi: a ≥ 0 after mod() and stays ≥ 0 (halving, swap with positive n, a%=n), so a%2n ∈ {0,1} and <=0n ⟺ ===0n; the error path is unchanged."
+  },
+  "B040": {
+   "category": "equivalent_proved",
+   "argument": "strongLucas: U is always a reduced residue ≥ 0 (products reduced with %, operands non-negative; initial 1), so U<=0n ⟺ U===0n."
+  },
+  "B042": {
+   "category": "equivalent_proved",
+   "argument": "rho: d ≥ 1 (see B016), so d>1n ⟺ d!==1n."
+  },
+  "B046": {
+   "category": "not_equivalent_restricted",
+   "argument": "pellSolve: the per-step check value v in steps is wrong (D*k0/k0); x and y unchanged. User-visible in the step table."
+  },
+  "B049": {
+   "category": "undecided",
+   "argument": "rho tries c = 1..3 instead of 1..7; differs only if rho fails for c ≤ 3 and succeeds for some c in 4..7. No such input among 34 900 probe inputs and 20 000 semiprimes with factors in (10⁵, 3·10⁶); no proof that none exists."
+  },
+  "B051": {
+   "category": "equivalent_proved",
+   "argument": "jacobiC: called only from strongLucas with n ≥ 3; the loop keeps n > 0 and ends with n = gcd ≥ 1, so n<=1n ⟺ n===1n."
+  },
+  "B053": {
+   "category": "equivalent_proved",
+   "argument": "pellSolve: i is a non-negative integer counter, so (i&31) ≥ 0 and (i&31)<=0 ⟺ (i&31)===0."
+  },
+  "B062": {
+   "category": "equivalent_proved",
+   "argument": "isqrt: removes the exit `y===x+1 && y*y>n` (y/y>n is 1>n, false for n ≥ 2). By the integer AM–GM argument of EQUIVALENCE_REVIEW.md (H14) every Newton iterate is ≥ ⌊√n⌋, so at any exit (including the 200-iteration cap) x ≥ ⌊√n⌋ and the correction loops return ⌊√n⌋. Only running time can change (probe: 0.39 s vs 0.19 s)."
+  },
+  "B064": {
+   "category": "not_equivalent_restricted",
+   "argument": "pellSolve: the period loop condition a2!==2n/a0 makes periodLen wrong (runs to the cap for a0 ≥ 3); x, y unchanged. User-visible (period length), outside the evaluator interface."
+  },
+  "B069": {
+   "category": "equivalent_proved",
+   "argument": "isqrt: 1n>>1000n = 0n, so the Number-based seed is never used and the bit-length seed 2^⌈b/2⌉ ≥ 1 is always used. The H14 argument holds for any seed ≥ 1, so the result is ⌊√n⌋. Running time may change."
+  },
+  "B071": {
+   "category": "not_equivalent_restricted",
+   "argument": "isqrt: only the error message changes ('isqrt>0' instead of 'isqrt<0'); the error class is the same."
+  },
+  "B072": {
+   "category": "equivalent_proved",
+   "argument": "strongLucas: jacobiC returns −1, 0 or 1, and j===−1 has already broken the loop, so j<=0 ⟺ j===0 at that point."
+  },
+  "B081": {
+   "category": "equivalent_proved",
+   "argument": "jacobi: a ≥ 0 throughout (see B039), so a>0n ⟺ a!==0n."
+  },
+  "B083": {
+   "category": "equivalent_proved",
+   "argument": "strongLucas: V is produced by mod() and is ≥ 0, so V<=0n ⟺ V===0n."
+  },
+  "B088": {
+   "category": "equivalent_proved",
+   "argument": "modinv: removing the m===1n shortcut is the same mutation as Phase 1 H08: xgcd(mod(a,1),1) = xgcd(0,1) gives g = 1, x = 0, and mod(0,1) = 0."
+  },
+  "B093": {
+   "category": "not_equivalent",
+   "argument": "factorBig: probable is set for prime cofactors m ≤ ψ₁₃ instead of m ≥ ψ₁₃ — the flag is inverted. Distinguishing input factorBig(17): probable = true instead of false. This is a value-level defect in a returned field that no strategy checks (the same oracle gap that let Phase 1 H40 survive)."
+  },
+  "B096": {
+   "category": "not_equivalent_restricted",
+   "argument": "crtSolve: step text of the merge branch becomes 'NaN…'; values unchanged. User-visible in the step list."
+  },
+  "B097": {
+   "category": "not_equivalent_restricted",
+   "argument": "rho: start value y = 3. Factors, multiplicities, complete and probable agreed on all 34 900 inputs; the only difference found is the insertion order of the internal Map field f (first: 3333619·843629), and much longer running time on that input (25 s vs 0.7 s). No input found where the factorisation itself differs."
+  }
+ }
+}

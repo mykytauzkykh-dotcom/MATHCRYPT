@@ -1,0 +1,82 @@
+[
+ {
+  "rule": "R1 CITATION.cff = 6.0.0 + version DOI",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "rule": "R1 CITATION.cff unchanged from main",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "rule": "R1 build.py metadata cites 6.0.0",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "rule": "R1 m9j.js cites 6.0.0",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "rule": "R2 app label == package.json",
+  "pass": true,
+  "detail": "7.0.0-dev / 7.0.0-dev"
+ },
+ {
+  "rule": "R2 not a bare 7.0.0 before deposit",
+  "pass": true,
+  "detail": "7.0.0-dev"
+ },
+ {
+  "rule": "R3 titles agree",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "rule": "R3 versions agree",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "rule": "R3 ORCID agrees",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "rule": "R3 affiliation agrees with published 6.0.0 record",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "rule": "R3 author agrees with 6.0.0",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "rule": "R3 licence MIT (+ CC BY 4.0 docs)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "rule": "R3 no invented 7.0.0 DOI",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "rule": "R4 no other Zenodo DOI in tracked files",
+  "pass": true,
+  "detail": "[]"
+ },
+ {
+  "rule": "R5 private/ excluded from archive",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "rule": "R5 expert not named in release archive",
+  "pass": true,
+  "detail": "[]"
+ }
+]

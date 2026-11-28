@@ -1,0 +1,101 @@
+id,op_class,file,line,original,replaced,status,detected_by,survived
+B001,AOR,adv.js,11,"let m2=0n,d2=1n,a2=a0;do{m2=d2*a2-m2;d2=(D-m2*m2)/d2;a2=(a0+m",'*' -> '/',ok,boundary;differential;exhaustive;invariant;metamorphic;property;unit,False
+B002,AOR,adv.js,52,"  if(diff%g!==0n){L.push((i+1)+') '+T('НЕСУМІСНО: x ≡ ','INCO",'+' -> '*',ok,,True
+B003,ROR,core.js,57,n-1n)return true;for(let i=1;i<s;i++){x=x*x%n;if(x===n-1n)ret,'<' -> '>',ok,boundary;differential;exhaustive;invariant;lucas_p2;metamorphic;property;unit,False
+B004,ROR,core.js,64, for(let i=1;i<bits.length;i++){U=U*V%n;V=mod,'<' -> '>',ok,lucas_p2,False
+B005,AOR,adv.js,52,"d '+m+'): '+T('НСД(','gcd(')+M+', '+m+') = '+g+T(' не ділить ",'+' -> '*',ok,boundary;differential;exhaustive;metamorphic;property;unit,False
+B006,AOR,m6.js,25,;let r=1;while(a!==0n){while(a%2n===0n){a/=2n;const m=n%8n;if,'%' -> '/',ok,boundary;differential;exhaustive;metamorphic;property;unit,False
+B007,LCR,m6.js,25,"0n){a/=2n;const m=n%8n;if(m===3n||m===5n)r=-r}[a,n]=[n,a];if(a",'3n' -> '1n',ok,boundary;differential;exhaustive;metamorphic,False
+B008,ROR,core.js,61,j===-1)break;if(j===0&&abs(Dv)!==n)return false;D+=2n;sg=-sg},'!==' -> '>',ok,,True
+B009,AOR,adv.js,11,",a2=a0;do{m2=d2*a2-m2;d2=(D-m2*m2)/d2;a2=(a0+m2)/d2;pl++}whil",'*' -> '/',ok,,True
+B010,AOR,m6.js,5,"y=2n,d=1n,it=0;const f=v=>(v*v+c)%n;while(d===1n&&it<250000){",'+' -> '*',ok,boundary,False
+B011,LCR,core.js,46,n)throw Error('isqrt<0');if(n<2n)return n;/* v7: Number(n) ove,'2n' -> '3n',ok,boundary;differential;exhaustive;property;unit,False
+B012,ROR,core.js,58,"=5n)r=-r}[a,n]=[n,a];if((a&3n)===3n&&(n&3n)===3n)r=-r;a%=n}retu",'===' -> '<=',ok,lucas_p2,False
+B013,SOR,core.js,60,ion strongLucas(n){if(n<3n||(n&1n)===0n)return n===2n;const r=i,'&1n' -> '&3n',ok,,True
+B014,LCR,core.js,68,"function primality(n){if(n<2n)return{prime:false,certainty:",'2n' -> '3n',ok,boundary;exhaustive,False
+B015,ROR,core.js,62,"2n;let d=n+1n,s=0;while((d&1n)===0n){d>>=1n;s++}",'===' -> '<=',ok,,True
+B016,ROR,m6.js,5,0;const f=v=>(v*v+c)%n;while(d===1n&&it<250000){x=f(x);y=f(f(y),'===' -> '<=',ok,,True
+B017,ROR,core.js,42, while(r!==0n){const d=or/r;st.push({a:or,'!==' -> '>',ok,boundary;differential;exhaustive;metamorphic;property;unit,False
+B018,ROR,m6.js,11,.length){const m=st.pop();if(m===1n)continue;if(isPrime(m)){add,'===' -> '<=',ok,,True
+B019,AOR,adv.js,9,"  m=d*a-m;d=(D-m*m)/d;a=(a0+m)/d;period.push(a);[h1,h0]=[h0,a",'/' -> '*',ok,boundary;differential;exhaustive;invariant;metamorphic;property;unit,False
+B020,AOR,m6.js,25,"ile(a%2n===0n){a/=2n;const m=n%8n;if(m===3n||m===5n)r=-r}[a,n",'%' -> '/',ok,differential;exhaustive;metamorphic,False
+B021,AOR,m6.js,25,"nction jacobi(a,n){if(n<=0n||n%2n===0n)throw Error('n має бут",'%' -> '/',ok,boundary;differential;exhaustive,False
+B022,AOR,core.js,46,Math.ceil(n.toString(2).length/2));if(x<1n)x=1n;,'/' -> '*',ok,boundary;differential;lucas_p2;metamorphic;property,False
+B023,UOI,core.js,61,"g;const j=jacobiC(Dv,n);if(j===-1)break;if(j===0&&abs(Dv)!==n)",'=-' -> '=',ok,boundary;lucas_p2,False
+B024,AOR,adv.js,54,"ернений до ','inverse of ')+(M/g)+' (mod '+m2+') = '+inv+', '",'/' -> '*',ok,,True
+B025,AOR,core.js,62,"=mod(Dv,n),h=(n+1n)/2n;let d=n+1n,s=0;while((d&1n)===0n){d>>=",'+' -> '*',ok,boundary;lucas_p2,False
+B026,ROR,core.js,46,0n)throw Error('isqrt<0');if(n<2n)return n;/* v7: Number(n) o,'<' -> '>',ok,boundary;differential;exhaustive;invariant;lucas_p2;metamorphic;property;unit,False
+B027,RVR,core.js,61,1)break;if(j===0&&abs(Dv)!==n)return false;D+=2n;sg=-sg},'return false' -> 'return true',ok,lucas_p2,False
+B028,AOR,m6.js,6,"(p,e=1)=>f.set(p,(f.get(p)||0)+e);",'+' -> '*',ok,boundary;differential;exhaustive;invariant;metamorphic;property;unit,False
+B029,AOR,core.js,45,le(e>0n){if(e&1n)r=r*b%m;b=b*b%m;e>>=1n}return r},'%' -> '/',ok,boundary;differential;exhaustive;invariant;lucas_p2;metamorphic;property;unit,False
+B030,ROR,m6.js,12,".f.entries()].sort((a,b)=>a[0]<b[0]?-1:1);return{f,complete,p",'<' -> '>',ok,unit,False
+B031,ROR,adv.js,48,eqs.length;i++)for(let j=i+1;j<eqs.length;j++){const g=gcd(eq,'<' -> '>',ok,,True
+B032,SOR,core.js,46,loor(Math.sqrt(Number(n)))):1n<<BigInt(Math.ceil(n.toString(2),'<<' -> '>>',ok,boundary;differential;lucas_p2;metamorphic;property,False
+B033,SDL,core.js,60,eturn n===2n;const r=isqrt(n);if(r*r===n)return false;,'if(r*r===n)return false;' -> '',ok,lucas_p2,False
+B034,AOR,adv.js,54,"→ x ≡ '+mod(nx,nM)+' (mod '+nM+')');",'+' -> '*',ok,boundary;differential;exhaustive;invariant;metamorphic;property;unit,False
+B035,LCR,m6.js,25,"n;const m=n%8n;if(m===3n||m===5n)r=-r}[a,n]=[n,a];if(a%4n===3n",'5n' -> '7n',ok,boundary;differential;exhaustive;metamorphic;unit,False
+B036,AOR,core.js,66,";k++){V=mod(V*V-2n*Qk,n);Qk=Qk*Qk%n;if(V===0n)return true}ret",'*' -> '/',ok,lucas_p2,False
+B037,LCR,m6.js,5,function rho(n){if(n%2n===0n)return 2n;for(let c=1n;c,'2n' -> '3n',ok,,True
+B038,ROR,adv.js,56,",x,M,steps:L,coprime:cp.length===0,cp}}",'===' -> '<=',ok,,True
+B039,ROR,m6.js,25,t r=1;while(a!==0n){while(a%2n===0n){a/=2n;const m=n%8n;if(m===,'===' -> '<=',ok,,True
+B040,ROR,core.js,66, if(U===0n||V===0n)return true;for(let,'===' -> '<=',ok,,True
+B041,AOR,m6.js,25,"||m===5n)r=-r}[a,n]=[n,a];if(a%4n===3n&&n%4n===3n)r=-r;a%=n}r",'%' -> '/',ok,boundary;differential;exhaustive;metamorphic;unit,False
+B042,ROR,m6.js,5,"d=gcd(x>y?x-y:y-x,n);it++}if(d!==1n&&d!==n)return d}return null",'!==' -> '>',ok,,True
+B043,ROR,core.js,60,n===2n;const r=isqrt(n);if(r*r===n)return false;,'===' -> '<=',ok,boundary;lucas_p2,False
+B044,ROR,core.js,46,e bit length instead */let x=n<(1n<<1000n)?BigInt(Math.floor(,'<' -> '>',ok,boundary;differential;lucas_p2;metamorphic;property,False
+B045,AOR,adv.js,8, while(h0*h0-D*k0*k0!==1n){if(i>=maxIter,'*' -> '/',ok,boundary;differential;exhaustive;invariant;metamorphic;property;unit,False
+B046,AOR,adv.js,9,"sh({i,a,h:h0,k:k0,v:h0*h0-D*k0*k0})}",'*' -> '/',ok,,True
+B047,AOR,core.js,64,"t i=1;i<bits.length;i++){U=U*V%n;V=mod(V*V-2n*Qk,n);Qk=Qk*Qk%",'%' -> '/',ok,lucas_p2,False
+B048,AOR,core.js,39,"const mod=(a,m)=>((a%m)+m)%m;",'%' -> '/',ok,boundary;differential;exhaustive;invariant;lucas_p2;metamorphic;property;unit,False
+B049,LCR,m6.js,5,"==0n)return 2n;for(let c=1n;c<8n;c++){let x=2n,y=2n,d=1n,it=0;",'8n' -> '4n',ok,,True
+B050,ROR,adv.js,8,while(h0*h0-D*k0*k0!==1n){if(i>=maxIter||((i&31)===0&&performa,'>=' -> '<=',ok,boundary;differential;exhaustive;invariant;metamorphic;property;unit,False
+B051,ROR,core.js,58,(n&3n)===3n)r=-r;a%=n}return n===1n?r:0},'===' -> '<=',ok,,True
+B052,AOR,core.js,47,(let i=0;i<200;i++){const y=(x+n/x)>>1n;if(y===x||y===x+1n&&y,'+' -> '*',ok,boundary;differential;invariant;lucas_p2;metamorphic;property,False
+B053,ROR,adv.js,8,0!==1n){if(i>=maxIter||((i&31)===0&&performance.now()-t0>bud))r,'===' -> '<=',ok,,True
+B054,AOR,core.js,65,"=mod(Dm*U+V,n);U=U2*h%n;V=V2*h%n;Qk=Qk*Qm%n}}",'%' -> '/',ok,lucas_p2,False
+B055,AOR,adv.js,54,"nverse of ')+(M/g)+' (mod '+m2+') = '+inv+', '+T('u = ','u = ",'+' -> '*',ok,boundary;differential;exhaustive;invariant;metamorphic;property;unit,False
+B056,AOR,adv.js,54," = '+inv+', '+T('u = ','u = ')+u+' → x ≡ '+mod(nx,nM)+' (mod ",'+' -> '*',ok,boundary;differential;exhaustive;invariant;metamorphic;property;unit,False
+B057,AOR,adv.js,54,"'u = ')+u+' → x ≡ '+mod(nx,nM)+' (mod '+nM+')');",'+' -> '*',ok,boundary;differential;exhaustive;invariant;metamorphic;property;unit,False
+B058,ROR,adv.js,5,"000;const a0=isqrt(D);if(a0*a0===D)return{square:true,a0};",'===' -> '<=',ok,boundary;differential;exhaustive;invariant;property;unit,False
+B059,ROR,core.js,47,;i++){const y=(x+n/x)>>1n;if(y===x||y===x+1n&&y*y>n)break;x=y}w,'===' -> '<=',ok,boundary;differential;lucas_p2;metamorphic;property,False
+B060,AOR,core.js,47,k;x=y}while(x*x>n)x--;while((x+1n)*(x+1n)<=n)x++;return x},'+' -> '*',ok,boundary;differential;exhaustive;metamorphic;property;unit,False
+B061,SOR,core.js,45,>0n){if(e&1n)r=r*b%m;b=b*b%m;e>>=1n}return r},'>>=1n' -> '>>=2n',ok,boundary;differential;exhaustive;invariant;lucas_p2;metamorphic;property;unit,False
+B062,AOR,core.js,47,n/x)>>1n;if(y===x||y===x+1n&&y*y>n)break;x=y}while(x*x>n)x--;,'*' -> '/',ok,,True
+B063,UOI,core.js,61,(Dv)!==n)return false;D+=2n;sg=-sg},'=-' -> '=',ok,lucas_p2,False
+B064,AOR,adv.js,11,=(a0+m2)/d2;pl++}while(a2!==2n*a0&&pl<maxIter)},'*' -> '/',ok,,True
+B065,AOR,adv.js,53,"0n:mod((diff/g)*inv,m2),nx=x+M*u,nM=M/g*m;",'*' -> '/',ok,boundary;differential;exhaustive;invariant;metamorphic;property;unit,False
+B066,AOR,core.js,57, true;for(let i=1;i<s;i++){x=x*x%n;if(x===n-1n)return true}re,'*' -> '/',ok,boundary;differential;exhaustive;invariant;lucas_p2;metamorphic;property;unit,False
+B067,AOR,adv.js,54,"о з x ≡ ','merge with x ≡ ')+x+' (mod '+M+'): '+T('НСД = ','g",'+' -> '*',ok,boundary;differential;exhaustive;invariant;metamorphic;property;unit,False
+B068,AOR,m6.js,5,"n,y=2n,d=1n,it=0;const f=v=>(v*v+c)%n;while(d===1n&&it<250000",'*' -> '/',ok,boundary;metamorphic;unit,False
+B069,SOR,core.js,46,t length instead */let x=n<(1n<<1000n)?BigInt(Math.floor(Math.,'<<' -> '>>',ok,,True
+B070,SOR,core.js,62,"1n)/2n;let d=n+1n,s=0;while((d&1n)===0n){d>>=1n;s++}",'&1n' -> '&3n',ok,lucas_p2,False
+B071,ROR,core.js,46,(n){if(n<0n)throw Error('isqrt<0');if(n<2n)return n;/* v7: Nu,'<' -> '>',ok,,True
+B072,ROR,core.js,61,"biC(Dv,n);if(j===-1)break;if(j===0&&abs(Dv)!==n)return false;D+",'===' -> '<=',ok,,True
+B073,AOR,core.js,64,"let i=1;i<bits.length;i++){U=U*V%n;V=mod(V*V-2n*Qk,n);Qk=Qk*Q",'*' -> '/',ok,lucas_p2,False
+B074,UOI,m6.js,25,"nst m=n%8n;if(m===3n||m===5n)r=-r}[a,n]=[n,a];if(a%4n===3n&&n%",'=-' -> '=',ok,boundary;differential;exhaustive;metamorphic,False
+B075,AOR,adv.js,11,2*a2-m2;d2=(D-m2*m2)/d2;a2=(a0+m2)/d2;pl++}while(a2!==2n*a0&&,'+' -> '*',ok,boundary;differential;exhaustive;invariant;lucas_p2;metamorphic;property;unit,False
+B076,AOR,adv.js,54,"ений до ','inverse of ')+(M/g)+' (mod '+m2+') = '+inv+', '+T(",'+' -> '*',ok,boundary;differential;exhaustive;invariant;metamorphic;property;unit,False
+B077,AOR,core.js,39,"const mod=(a,m)=>((a%m)+m)%m;",'%' -> '/',ok,boundary;differential;exhaustive;invariant;lucas_p2;metamorphic;property;unit,False
+B078,AOR,adv.js,52,"): '+T('НСД(','gcd(')+M+', '+m+') = '+g+T(' не ділить ',' doe",'+' -> '*',ok,boundary;differential;exhaustive;metamorphic;property;unit,False
+B079,LCR,core.js,66,"or(let k=1;k<s;k++){V=mod(V*V-2n*Qk,n);Qk=Qk*Qk%n;if(V===0n)re",'2n' -> '3n',ok,boundary;lucas_p2,False
+B080,AOR,adv.js,54,"ємо з x ≡ ','merge with x ≡ ')+x+' (mod '+M+'): '+T('НСД = ',",'+' -> '*',ok,boundary;differential;exhaustive;invariant;metamorphic;property;unit,False
+B081,ROR,m6.js,25,"м');a=mod(a,n);let r=1;while(a!==0n){while(a%2n===0n){a/=2n;con",'!==' -> '>',ok,,True
+B082,AOR,adv.js,54,"'обернений до ','inverse of ')+(M/g)+' (mod '+m2+') = '+inv+'",'+' -> '*',ok,boundary;differential;exhaustive;invariant;metamorphic;property;unit,False
+B083,ROR,core.js,66, if(U===0n||V===0n)return true;for(let k=1;k<s,'===' -> '<=',ok,,True
+B084,UOI,core.js,58,;if((a&3n)===3n&&(n&3n)===3n)r=-r;a%=n}return n===1n?r:0},'=-' -> '=',ok,lucas_p2,False
+B085,LCR,core.js,60,(n<3n||(n&1n)===0n)return n===2n;const r=isqrt(n);if(r*r===n)r,'2n' -> '3n',ok,lucas_p2,False
+B086,AOR,adv.js,11,a0;do{m2=d2*a2-m2;d2=(D-m2*m2)/d2;a2=(a0+m2)/d2;pl++}while(a2,'/' -> '*',ok,differential;exhaustive;metamorphic;property;unit,False
+B087,SOR,core.js,45,"1n;b=mod(b,m);while(e>0n){if(e&1n)r=r*b%m;b=b*b%m;e>>=1n}return",'&1n' -> '&3n',ok,boundary;differential;exhaustive;invariant;lucas_p2;metamorphic;property;unit,False
+B088,SDL,core.js,44,"function modinv(a,m){if(m===1n)return 0n;const r=xgcd(mod(a,m),m);retur",'if(m===1n)return 0n;' -> '',ok,,True
+B089,SDL,core.js,60,function strongLucas(n){if(n<3n||(n&1n)===0n)return n===2n;const r=isqrt(n);if(r*r===n)re,'if(n<3n||(n&1n)===0n)return n===2n;' -> '',ok,lucas_p2,False
+B090,ROR,core.js,46,(n.toString(2).length/2));if(x<1n)x=1n;,'<' -> '>',ok,boundary;differential;lucas_p2;metamorphic;property,False
+B091,LCR,m6.js,25,"r}[a,n]=[n,a];if(a%4n===3n&&n%4n===3n)r=-r;a%=n}return n===1n?",'4n' -> '2n',ok,boundary;differential;exhaustive;metamorphic;unit,False
+B092,ROR,core.js,47, for(let i=0;i<200;i++){const y=(x+n/x)>>1n;i,'<' -> '>',ok,boundary;differential;lucas_p2;metamorphic;property,False
+B093,ROR,m6.js,11,nue;if(isPrime(m)){add(m);if(m>=LIM)probable=true;continue}con,'>=' -> '<=',ok,,True
+B094,LCR,core.js,58,"n;const m=n&7n;if(m===3n||m===5n)r=-r}[a,n]=[n,a];if((a&3n)===",'5n' -> '7n',ok,boundary;lucas_p2,False
+B095,AOR,adv.js,9,"  m=d*a-m;d=(D-m*m)/d;a=(a0+m)/d;period.push(a);[h1,h0]=[h",'+' -> '*',ok,boundary;differential;exhaustive;invariant;metamorphic;property;unit,False
+B096,AOR,adv.js,54,"  L.push((i+1)+') '+T('об’єднуємо з x ≡ ','me",'+' -> '*',ok,,True
+B097,LCR,m6.js,5,"let c=1n;c<8n;c++){let x=2n,y=2n,d=1n,it=0;const f=v=>(v*v+c)%",'2n' -> '3n',ok,,True
+B098,ROR,core.js,66,"==0n)return true;for(let k=1;k<s;k++){V=mod(V*V-2n*Qk,n);Qk=Q",'<' -> '>',ok,boundary;lucas_p2,False
+B099,ROR,core.js,65,"  if(bits[i]==='1'){const U2=mod(U+V,n),V2=mo",'===' -> '<=',ok,lucas_p2,False
+B100,ROR,adv.js,49," for(let i=0;i<eqs.length;i++){const{r,m}=eqs",'<' -> '>',ok,boundary;differential;exhaustive;invariant;property;unit,False
