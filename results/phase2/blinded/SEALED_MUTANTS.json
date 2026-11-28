@@ -1,0 +1,1210 @@
+{
+"freeze_commit": "516d2e7f283f5817c5564a07789c951ecf05d5eb",
+"seed_hex": "0x68c2be6947bda27048826c4b2eb48338ea7006763895f2dab944da668451b243",
+"pool_size": 319,
+"excluded_phase1": 0,
+"pool_hash": "117b47840ba8e309c1971ec6ce7634860026fd79ee69a90c828f750ed5352dd4",
+"mutants": [
+{
+"id": "B001",
+"class": "AOR",
+"edit": [
+"line",
+"adv.js",
+10,
+41,
+42,
+"/"
+]
+},
+{
+"id": "B002",
+"class": "AOR",
+"edit": [
+"line",
+"adv.js",
+51,
+30,
+31,
+"*"
+]
+},
+{
+"id": "B003",
+"class": "ROR",
+"edit": [
+"line",
+"core.js",
+56,
+91,
+92,
+">"
+]
+},
+{
+"id": "B004",
+"class": "ROR",
+"edit": [
+"line",
+"core.js",
+63,
+14,
+15,
+">"
+]
+},
+{
+"id": "B005",
+"class": "AOR",
+"edit": [
+"line",
+"adv.js",
+51,
+156,
+157,
+"*"
+]
+},
+{
+"id": "B006",
+"class": "AOR",
+"edit": [
+"line",
+"m6.js",
+24,
+125,
+126,
+"/"
+]
+},
+{
+"id": "B007",
+"class": "LCR",
+"edit": [
+"line",
+"m6.js",
+24,
+161,
+163,
+"1n"
+]
+},
+{
+"id": "B008",
+"class": "ROR",
+"edit": [
+"line",
+"core.js",
+60,
+90,
+93,
+">"
+]
+},
+{
+"id": "B009",
+"class": "AOR",
+"edit": [
+"line",
+"adv.js",
+10,
+56,
+57,
+"/"
+]
+},
+{
+"id": "B010",
+"class": "AOR",
+"edit": [
+"line",
+"m6.js",
+4,
+101,
+102,
+"*"
+]
+},
+{
+"id": "B011",
+"class": "LCR",
+"edit": [
+"line",
+"core.js",
+45,
+54,
+56,
+"3n"
+]
+},
+{
+"id": "B012",
+"class": "ROR",
+"edit": [
+"line",
+"core.js",
+57,
+138,
+141,
+"<="
+]
+},
+{
+"id": "B013",
+"class": "SOR",
+"edit": [
+"line",
+"core.js",
+59,
+35,
+38,
+"&3n"
+]
+},
+{
+"id": "B014",
+"class": "LCR",
+"edit": [
+"line",
+"core.js",
+67,
+27,
+29,
+"3n"
+]
+},
+{
+"id": "B015",
+"class": "ROR",
+"edit": [
+"line",
+"core.js",
+61,
+84,
+87,
+"<="
+]
+},
+{
+"id": "B016",
+"class": "ROR",
+"edit": [
+"line",
+"m6.js",
+4,
+114,
+117,
+"<="
+]
+},
+{
+"id": "B017",
+"class": "ROR",
+"edit": [
+"line",
+"core.js",
+41,
+8,
+11,
+">"
+]
+},
+{
+"id": "B018",
+"class": "ROR",
+"edit": [
+"line",
+"m6.js",
+10,
+39,
+42,
+"<="
+]
+},
+{
+"id": "B019",
+"class": "AOR",
+"edit": [
+"line",
+"adv.js",
+8,
+30,
+31,
+"*"
+]
+},
+{
+"id": "B020",
+"class": "AOR",
+"edit": [
+"line",
+"m6.js",
+24,
+150,
+151,
+"/"
+]
+},
+{
+"id": "B021",
+"class": "AOR",
+"edit": [
+"line",
+"m6.js",
+24,
+32,
+33,
+"/"
+]
+},
+{
+"id": "B022",
+"class": "AOR",
+"edit": [
+"line",
+"core.js",
+45,
+257,
+258,
+"*"
+]
+},
+{
+"id": "B023",
+"class": "UOI",
+"edit": [
+"line",
+"core.js",
+60,
+63,
+65,
+"="
+]
+},
+{
+"id": "B024",
+"class": "AOR",
+"edit": [
+"line",
+"adv.js",
+53,
+143,
+144,
+"*"
+]
+},
+{
+"id": "B025",
+"class": "AOR",
+"edit": [
+"line",
+"core.js",
+61,
+64,
+65,
+"*"
+]
+},
+{
+"id": "B026",
+"class": "ROR",
+"edit": [
+"line",
+"core.js",
+45,
+53,
+54,
+">"
+]
+},
+{
+"id": "B027",
+"class": "RVR",
+"edit": [
+"line",
+"core.js",
+60,
+95,
+107,
+"return true"
+]
+},
+{
+"id": "B028",
+"class": "AOR",
+"edit": [
+"line",
+"m6.js",
+5,
+113,
+114,
+"*"
+]
+},
+{
+"id": "B029",
+"class": "AOR",
+"edit": [
+"line",
+"core.js",
+44,
+225,
+226,
+"/"
+]
+},
+{
+"id": "B030",
+"class": "ROR",
+"edit": [
+"line",
+"m6.js",
+11,
+45,
+46,
+">"
+]
+},
+{
+"id": "B031",
+"class": "ROR",
+"edit": [
+"line",
+"adv.js",
+47,
+57,
+58,
+">"
+]
+},
+{
+"id": "B032",
+"class": "SOR",
+"edit": [
+"line",
+"core.js",
+45,
+218,
+220,
+">>"
+]
+},
+{
+"id": "B033",
+"class": "SDL",
+"edit": [
+"line",
+"core.js",
+59,
+76,
+100,
+""
+]
+},
+{
+"id": "B034",
+"class": "AOR",
+"edit": [
+"line",
+"adv.js",
+53,
+226,
+227,
+"*"
+]
+},
+{
+"id": "B035",
+"class": "LCR",
+"edit": [
+"line",
+"m6.js",
+24,
+169,
+171,
+"7n"
+]
+},
+{
+"id": "B036",
+"class": "AOR",
+"edit": [
+"line",
+"core.js",
+65,
+76,
+77,
+"/"
+]
+},
+{
+"id": "B037",
+"class": "LCR",
+"edit": [
+"line",
+"m6.js",
+4,
+21,
+23,
+"3n"
+]
+},
+{
+"id": "B038",
+"class": "ROR",
+"edit": [
+"line",
+"adv.js",
+55,
+45,
+48,
+"<="
+]
+},
+{
+"id": "B039",
+"class": "ROR",
+"edit": [
+"line",
+"m6.js",
+24,
+128,
+131,
+"<="
+]
+},
+{
+"id": "B040",
+"class": "ROR",
+"edit": [
+"line",
+"core.js",
+65,
+5,
+8,
+"<="
+]
+},
+{
+"id": "B041",
+"class": "AOR",
+"edit": [
+"line",
+"m6.js",
+24,
+193,
+194,
+"/"
+]
+},
+{
+"id": "B042",
+"class": "ROR",
+"edit": [
+"line",
+"m6.js",
+4,
+179,
+182,
+">"
+]
+},
+{
+"id": "B043",
+"class": "ROR",
+"edit": [
+"line",
+"core.js",
+59,
+82,
+85,
+"<="
+]
+},
+{
+"id": "B044",
+"class": "ROR",
+"edit": [
+"line",
+"core.js",
+45,
+162,
+163,
+">"
+]
+},
+{
+"id": "B045",
+"class": "AOR",
+"edit": [
+"line",
+"adv.js",
+7,
+9,
+10,
+"/"
+]
+},
+{
+"id": "B046",
+"class": "AOR",
+"edit": [
+"line",
+"adv.js",
+8,
+132,
+133,
+"/"
+]
+},
+{
+"id": "B047",
+"class": "AOR",
+"edit": [
+"line",
+"core.js",
+63,
+37,
+38,
+"/"
+]
+},
+{
+"id": "B048",
+"class": "AOR",
+"edit": [
+"line",
+"core.js",
+38,
+20,
+21,
+"/"
+]
+},
+{
+"id": "B049",
+"class": "LCR",
+"edit": [
+"line",
+"m6.js",
+4,
+54,
+56,
+"4n"
+]
+},
+{
+"id": "B050",
+"class": "ROR",
+"edit": [
+"line",
+"adv.js",
+7,
+31,
+33,
+"<="
+]
+},
+{
+"id": "B051",
+"class": "ROR",
+"edit": [
+"line",
+"core.js",
+57,
+175,
+178,
+"<="
+]
+},
+{
+"id": "B052",
+"class": "AOR",
+"edit": [
+"line",
+"core.js",
+46,
+34,
+35,
+"*"
+]
+},
+{
+"id": "B053",
+"class": "ROR",
+"edit": [
+"line",
+"adv.js",
+7,
+49,
+52,
+"<="
+]
+},
+{
+"id": "B054",
+"class": "AOR",
+"edit": [
+"line",
+"core.js",
+64,
+72,
+73,
+"/"
+]
+},
+{
+"id": "B055",
+"class": "AOR",
+"edit": [
+"line",
+"adv.js",
+53,
+158,
+159,
+"*"
+]
+},
+{
+"id": "B056",
+"class": "AOR",
+"edit": [
+"line",
+"adv.js",
+53,
+191,
+192,
+"*"
+]
+},
+{
+"id": "B057",
+"class": "AOR",
+"edit": [
+"line",
+"adv.js",
+53,
+214,
+215,
+"*"
+]
+},
+{
+"id": "B058",
+"class": "ROR",
+"edit": [
+"line",
+"adv.js",
+4,
+111,
+114,
+"<="
+]
+},
+{
+"id": "B059",
+"class": "ROR",
+"edit": [
+"line",
+"core.js",
+46,
+48,
+51,
+"<="
+]
+},
+{
+"id": "B060",
+"class": "AOR",
+"edit": [
+"line",
+"core.js",
+46,
+104,
+105,
+"*"
+]
+},
+{
+"id": "B061",
+"class": "SOR",
+"edit": [
+"line",
+"core.js",
+44,
+229,
+234,
+">>=2n"
+]
+},
+{
+"id": "B062",
+"class": "AOR",
+"edit": [
+"line",
+"core.js",
+46,
+65,
+66,
+"/"
+]
+},
+{
+"id": "B063",
+"class": "UOI",
+"edit": [
+"line",
+"core.js",
+60,
+116,
+118,
+"="
+]
+},
+{
+"id": "B064",
+"class": "AOR",
+"edit": [
+"line",
+"adv.js",
+10,
+96,
+97,
+"/"
+]
+},
+{
+"id": "B065",
+"class": "AOR",
+"edit": [
+"line",
+"adv.js",
+52,
+74,
+75,
+"/"
+]
+},
+{
+"id": "B066",
+"class": "AOR",
+"edit": [
+"line",
+"core.js",
+56,
+102,
+103,
+"/"
+]
+},
+{
+"id": "B067",
+"class": "AOR",
+"edit": [
+"line",
+"adv.js",
+53,
+62,
+63,
+"*"
+]
+},
+{
+"id": "B068",
+"class": "AOR",
+"edit": [
+"line",
+"m6.js",
+4,
+99,
+100,
+"/"
+]
+},
+{
+"id": "B069",
+"class": "SOR",
+"edit": [
+"line",
+"core.js",
+45,
+166,
+168,
+">>"
+]
+},
+{
+"id": "B070",
+"class": "SOR",
+"edit": [
+"line",
+"core.js",
+61,
+80,
+83,
+"&3n"
+]
+},
+{
+"id": "B071",
+"class": "ROR",
+"edit": [
+"line",
+"core.js",
+45,
+44,
+45,
+">"
+]
+},
+{
+"id": "B072",
+"class": "ROR",
+"edit": [
+"line",
+"core.js",
+60,
+77,
+80,
+"<="
+]
+},
+{
+"id": "B073",
+"class": "AOR",
+"edit": [
+"line",
+"core.js",
+63,
+35,
+36,
+"/"
+]
+},
+{
+"id": "B074",
+"class": "UOI",
+"edit": [
+"line",
+"m6.js",
+24,
+173,
+175,
+"="
+]
+},
+{
+"id": "B075",
+"class": "AOR",
+"edit": [
+"line",
+"adv.js",
+10,
+70,
+71,
+"*"
+]
+},
+{
+"id": "B076",
+"class": "AOR",
+"edit": [
+"line",
+"adv.js",
+53,
+146,
+147,
+"*"
+]
+},
+{
+"id": "B077",
+"class": "AOR",
+"edit": [
+"line",
+"core.js",
+38,
+26,
+27,
+"/"
+]
+},
+{
+"id": "B078",
+"class": "AOR",
+"edit": [
+"line",
+"adv.js",
+51,
+163,
+164,
+"*"
+]
+},
+{
+"id": "B079",
+"class": "LCR",
+"edit": [
+"line",
+"core.js",
+65,
+62,
+64,
+"3n"
+]
+},
+{
+"id": "B080",
+"class": "AOR",
+"edit": [
+"line",
+"adv.js",
+53,
+60,
+61,
+"*"
+]
+},
+{
+"id": "B081",
+"class": "ROR",
+"edit": [
+"line",
+"m6.js",
+24,
+111,
+114,
+">"
+]
+},
+{
+"id": "B082",
+"class": "AOR",
+"edit": [
+"line",
+"adv.js",
+53,
+140,
+141,
+"*"
+]
+},
+{
+"id": "B083",
+"class": "ROR",
+"edit": [
+"line",
+"core.js",
+65,
+13,
+16,
+"<="
+]
+},
+{
+"id": "B084",
+"class": "UOI",
+"edit": [
+"line",
+"core.js",
+57,
+158,
+160,
+"="
+]
+},
+{
+"id": "B085",
+"class": "LCR",
+"edit": [
+"line",
+"core.js",
+59,
+56,
+58,
+"3n"
+]
+},
+{
+"id": "B086",
+"class": "AOR",
+"edit": [
+"line",
+"adv.js",
+10,
+60,
+61,
+"*"
+]
+},
+{
+"id": "B087",
+"class": "SOR",
+"edit": [
+"line",
+"core.js",
+44,
+208,
+211,
+"&3n"
+]
+},
+{
+"id": "B088",
+"class": "SDL",
+"edit": [
+"line",
+"core.js",
+43,
+21,
+41,
+""
+]
+},
+{
+"id": "B089",
+"class": "SDL",
+"edit": [
+"line",
+"core.js",
+59,
+24,
+59,
+""
+]
+},
+{
+"id": "B090",
+"class": "ROR",
+"edit": [
+"line",
+"core.js",
+45,
+266,
+267,
+">"
+]
+},
+{
+"id": "B091",
+"class": "LCR",
+"edit": [
+"line",
+"m6.js",
+24,
+205,
+207,
+"2n"
+]
+},
+{
+"id": "B092",
+"class": "ROR",
+"edit": [
+"line",
+"core.js",
+46,
+14,
+15,
+">"
+]
+},
+{
+"id": "B093",
+"class": "ROR",
+"edit": [
+"line",
+"m6.js",
+10,
+80,
+82,
+"<="
+]
+},
+{
+"id": "B094",
+"class": "LCR",
+"edit": [
+"line",
+"core.js",
+57,
+109,
+111,
+"7n"
+]
+},
+{
+"id": "B095",
+"class": "AOR",
+"edit": [
+"line",
+"adv.js",
+8,
+27,
+28,
+"*"
+]
+},
+{
+"id": "B096",
+"class": "AOR",
+"edit": [
+"line",
+"adv.js",
+53,
+14,
+15,
+"*"
+]
+},
+{
+"id": "B097",
+"class": "LCR",
+"edit": [
+"line",
+"m6.js",
+4,
+73,
+75,
+"3n"
+]
+},
+{
+"id": "B098",
+"class": "ROR",
+"edit": [
+"line",
+"core.js",
+65,
+44,
+45,
+">"
+]
+},
+{
+"id": "B099",
+"class": "ROR",
+"edit": [
+"line",
+"core.js",
+64,
+12,
+15,
+"<="
+]
+},
+{
+"id": "B100",
+"class": "ROR",
+"edit": [
+"line",
+"adv.js",
+48,
+14,
+15,
+">"
+]
+}
+],
+"sealed_hash": "bab1acfb9f2e4a83e019acd5cbb0b15aef42d4577bf8c03a40e29e4341f367f2"
+}
