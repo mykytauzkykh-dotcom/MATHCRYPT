@@ -1,140 +1,211 @@
-# Mathematical Verification and Computational Analysis of AI-Assisted Cryptographic Software: A MATHCRYPT Case Study
+---
+title: "Mathematical Verification and Computational Analysis of AI-Assisted Cryptographic Software: A MATHCRYPT Case Study"
+author: "Mykyta Uzkykh"
+subtitle: "Kharkiv Collegium Private Lyceum, Kharkiv, Ukraine · ORCID 0009-0001-7704-8083"
+date: "Draft v0.2 (Phase 2 revision) — 28 November 2026 — not peer reviewed — not submitted"
+---
 
-**Draft v0.1 — 28 November 2026 — not peer reviewed — not submitted**
+<!-- Note for the author (remove before submission): only you are listed as author. An external expert gave written
+feedback; the expert is not a co-author and is not named anywhere without permission. The Phase 1 text of this
+draft (v0.1) is preserved in paper/history_PAPER_DRAFT_v0.1.md; every change is listed in
+docs/research/phase2/PHASE2_AUDIT_REPORT.md §9. -->
 
-Mykyta Uzkykh
-Kharkiv Private Lyceum "Kharkiv Collegium", Kharkiv, Ukraine · ORCID 0009-0001-7704-8083
-
-> Authorship note for the author: only you are listed. [external expert] gave written feedback; he is not a
-> co-author and his e-mail is not quoted. If you want to thank him by name in the Acknowledgements, ask him first.
-> The AI-assistance statement (§ "AI assistance") is required by honesty and by most venues.
-
-## Abstract
+# Abstract {.unnumbered}
 
 MATHCRYPT is a browser-based educational and research platform for Diophantine equations, number theory and
 cryptography, developed by a secondary-school student with the help of AI coding assistants. Version 6.0.0 shipped
-with 248 passing automated tests. A systematic audit found that its Miller–Rabin test used the first 12 prime bases
-while claiming the deterministic bound that is valid only for the first 13, so the strong pseudoprime
-ψ₁₂ = 318 665 857 834 031 151 167 461 was reported prime; four further defects concerned input validation, very large
-integers and a duplicated RSA routine. None was detected by the shipped test suite. We (i) correct the defects and
-verify the number-theoretic core against independent oracles on 2.1 million cases; (ii) compare seven verification
-strategies — the project's unit tests, literature-derived boundary tests, invariant checks, property-based,
-metamorphic, differential and bounded exhaustive testing — on the four real defects and on 101 seeded mutants (93 non-equivalent);
-(iii) separate theoretical complexity, operation counts, a bit-cost model and measured time for Euclid's algorithm,
-modular exponentiation and Miller–Rabin on 8- to 2048-bit inputs; and (iv) distinguish the average avalanche effect,
-the Strict Avalanche Criterion and the Bit Independence Criterion on MATHCRYPT's own pseudo-random generator.
-The project's own unit tests killed 57 % of the mutants but none of the four real defects; tests at
-inputs named by the mathematical literature (e.g. ψₘ) killed 81 % of the mutants (79 % of randomly sampled operator
-mutants) and all real defects — the latter partly by construction, which we discuss as a bias. Operation counts grow linearly with bit length with constants matching theory
-(0.588 Euclidean steps per bit vs. the known 0.584), while measured V8 times grow with exponents 1.33 and 2.13 — below
-the schoolbook 2 and 3 — illustrating why asymptotic claims cannot be read from timing curves. The generator passes
-SAC (no cell rejected after Holm correction at N = 10⁵) but fails BIC through exact correlations between output bits
-j and j + 14, caused by its final `t ^ (t >>> 14)` step. All code, raw data and scripts are public. The results are a
-single-project case study; we make no claim beyond it.
+with 248 passing automated tests. Its Miller–Rabin test used the first 12 prime bases but claimed the deterministic
+bound that holds only for the first 13. As a result, the strong pseudoprime ψ₁₂ = 318 665 857 834 031 151 167 461
+was reported prime. Four further defects concerned input validation, very large integers and a duplicated RSA
+routine. The shipped tests detected none of them.
 
-**Keywords:** AI-assisted software, mathematical software verification, mutation testing, metamorphic testing,
-differential testing, Miller–Rabin, strong pseudoprimes, computational complexity, strict avalanche criterion,
-bit independence criterion, reproducibility.
+We correct the defects and verify the number-theoretic core against independent oracles on 2 126 334 cases. This
+run was repeated in full in an independent second phase, with identical results. We then examine three further
+questions:
 
-## 1. Introduction
+* **Verification strategies.** We compare seven strategies on the real defects and on 101 seeded mutants. We
+  report scores as ranges over all defensible equivalent-mutant decisions: 0.74–0.90 for literature-derived
+  boundary tests and 0.53–0.64 for the project's own unit tests. To reduce investigator bias, a pre-registered
+  *blinded* experiment froze the test suite (hash-committed) before 100 fresh evaluation mutants were generated
+  from a seed derived from that commitment.
+* **Complexity.** We separate theoretical complexity, operation counts, a bit-cost model and measured time.
+* **Avalanche criteria.** We distinguish average avalanche, SAC and BIC for the platform's pseudo-random generator.
+
+@@ABSTRACT_BLINDED@@ Every strong-Lucas mutant that had survived the first phase is detected once the suite includes
+52 Pocklington-certified non-Mersenne primes. The first phase had used only Mersenne primes, for which the Lucas
+ladder is empty. Lean 4 formalisations of three models were written but could not be machine-checked in our
+environment. We report them as unverified.
+
+All results come from a single project. Code and data will be published with release 7.0.0 and are not yet public.
+
+**Keywords:** AI-assisted software, mathematical software verification, mutation testing, blinded evaluation,
+equivalent mutants, differential testing, Miller–Rabin, strong Lucas test, strong pseudoprimes, computational
+complexity, strict avalanche criterion, bit independence criterion, reproducibility.
+
+# Introduction {#sec:intro}
 
 AI coding assistants make it possible for a single student to build a large interactive mathematics application.
-They also make it easy to produce code whose *comments and documentation* state guarantees that the *code* does not
-meet. In mathematical and cryptographic software such mismatches are dangerous because they are invisible on
-ordinary inputs: a primality test that is wrong only on rare structured composites passes every textbook example.
+They also make it easy to produce code whose documentation states guarantees that the code does not meet. In
+mathematical and cryptographic software such mismatches are dangerous because they are invisible on ordinary inputs:
+a primality test that is wrong only on rare structured composites passes every textbook example.
 
-MATHCRYPT 6.0.0 [1] illustrates the problem. It was deposited on Zenodo with 248 passing tests. After expert feedback
-suggesting a closer look at the Miller–Rabin bound, an audit confirmed a false guarantee (§9). This paper turns that
-episode into two research questions:
+MATHCRYPT 6.0.0 [1] illustrates the problem. It was deposited on Zenodo with 248 passing tests. After expert
+feedback suggested a closer look at the Miller–Rabin bound, an audit confirmed a false guarantee
+(Section [7](#sec:defects)). This paper turns the episode into two research questions:
 
 * **RQ1.** How effective are different verification strategies at detecting mathematical and implementation errors
   in AI-assisted number-theoretic and cryptographic software?
 * **RQ2.** How do theoretical complexity, arithmetic operation counts, bit complexity and empirical time relate in
   selected number-theoretic algorithms?
 
-We also extend the platform's avalanche analysis from a single average to SAC and BIC (§11).
+We also extend the platform's avalanche analysis from a single average to SAC and BIC (Section [9](#sec:sacbic)).
+The work was carried out in two phases:
 
-**Contributions.** (1) A documented set of real defects in AI-assisted number-theoretic code, with fixes and
-independent verification. (2) A controlled comparison of seven verification strategies with real defects as ground
-truth and all raw data. (3) A clean four-way separation of complexity measures with data. (4) A SAC/BIC analysis
-showing a concrete case where SAC passes and BIC fails. We do **not** claim new mathematical results; the novelty, if
-any, is in the case-study evidence, and it is limited to one code base.
+* **Phase 1** produced the fixes, the verification study and the experiments.
+* **Phase 2** was an independent re-verification. It completed the runs that an external audit could not finish,
+  closed the coverage gap behind the surviving Lucas mutants, ran a blinded mutation experiment, re-examined every
+  equivalent-mutant decision, and attempted formal verification.
 
-## 2. Related work
+## Contributions {.unnumbered}
 
-*Primality testing.* Miller's test [2] and Rabin's probabilistic version [3] underlie most practical primality tests.
-For a fixed base set the test is deterministic below the smallest strong pseudoprime to all bases in the set;
-these values ψₘ were extended by Jaeschke [4] and, for m = 12 and 13, by Sorenson and Webster [5]. The
-Baillie–PSW test combines a strong base-2 test with a strong Lucas test [6]; no counterexample is known.
-*Verification techniques.* Mutation analysis [7] measures test-suite strength by seeded faults; Just et al. [8]
-showed that mutants are a useful but imperfect substitute for real faults. Metamorphic testing [9] addresses the
-oracle problem; property-based testing originates with QuickCheck [10]; differential testing [11] compares
-independent implementations. *Complexity.* Average-case analysis of Euclid's algorithm (Heilbronn, Dixon) and
-classical bit-complexity bounds are surveyed by Knuth [12] and Crandall & Pomerance [13]. *Avalanche criteria.* SAC
-and BIC were introduced by Webster and Tavares [14].
-To our knowledge (search of 28 Nov 2026, not systematic), no prior work compares these verification strategies on
-*AI-assisted number-theoretic* code using its own real defects as ground truth; we position this paper as a small
-case study, not as a general result.
+Every contribution is empirical or methodological, and its scope is one code base. No new mathematical theorem is
+claimed.
 
-## 3. Mathematical foundations
+1. **Documented real defects** in AI-assisted number-theoretic code, with fixes, independent re-verification, and a
+   precise mapping between the five documented defects and the four that are evaluated experimentally
+   (Section [7](#sec:defects)).
+2. **A controlled comparison of seven verification strategies** with real defects as ground truth. Results are
+   reported as ranges over equivalent-mutant decisions, not as single points (Section [10](#sec:rq1)).
+3. **A blinded mutation experiment** that separates test design from mutant generation through commitment and a
+   hash-derived seed. To our knowledge this is uncommon in single-project case studies (Section [11](#sec:blinded)).
+4. **A coverage-gap analysis:** "special" inputs, here Mersenne primes, can make a component's core loop trivially
+   empty. We close the gap with certified non-Mersenne primes (Section [11](#sec:blinded)).
+5. **A four-way separation of complexity measures** (Section [8](#sec:complexity)), and **a SAC/BIC analysis** in
+   which SAC passes and BIC fails for a structural reason (Section [9](#sec:sacbic)).
 
-Linear Diophantine equations ax + by = c are solvable iff g = gcd(a, b) divides c; all solutions are
-(x₀ + (b/g)t, y₀ − (a/g)t). The extended Euclidean algorithm yields Bézout coefficients; the RSA private exponent is
-the solution d of ed − φ(n)k = 1. CRT merges congruences x ≡ rᵢ (mod mᵢ) when rᵢ ≡ rⱼ (mod gcd(mᵢ, mⱼ)).
-Pell's equation x² − Dy² = 1 is solved by the continued fraction of √D. For odd n − 1 = 2ˢd, a base a is a
-Miller–Rabin witness unless aᵈ ≡ 1 or a^(2ʲd) ≡ −1 (mod n) for some j < s. Full statements, pre- and postconditions
-and invariants for every algorithm in MATHCRYPT are in `docs/research/MATHEMATICAL_VERIFICATION.md`.
+# Related work {#sec:related}
 
-## 4. Research questions and hypotheses
+* **Primality testing.** Miller's test [2] and Rabin's probabilistic version [3] underlie most practical primality
+  tests. For a fixed base set the test is deterministic below the smallest strong pseudoprime to all bases in the set.
+  These values ψₘ were extended by Jaeschke [4] and, for m = 12 and 13, by Sorenson and Webster [5]. The
+  Baillie–PSW test combines a strong base-2 test with a strong Lucas test [6]; no counterexample is known.
+  Pocklington-style certificates [13] and Maurer's construction of provable primes [15] give independently checkable
+  primality proofs.
+* **Verification techniques.** Mutation analysis [7] measures test-suite strength by seeded faults. Just et al. [8]
+  showed that mutants are a useful but imperfect substitute for real faults. Equivalent mutants are undecidable in
+  general and are usually classified by hand [16]. Metamorphic testing [9] addresses the oracle problem,
+  property-based testing originates with QuickCheck [10], and differential testing [11] compares independent
+  implementations. Interactive theorem provers such as Lean 4 [17] with Mathlib [18] allow machine-checked proofs.
+* **Complexity.** Average-case analysis of Euclid's algorithm (Heilbronn, Dixon) and classical bit-complexity bounds
+  are surveyed by Knuth [12] and by Crandall and Pomerance [13].
+* **Avalanche criteria.** SAC and BIC were introduced by Webster and Tavares [14].
 
-H1.1 Example-based unit tests detect fewer mathematical-guarantee defects than oracle-based strategies.
-H1.2 Oracle-free strategies (property, metamorphic) catch most arithmetic-logic defects but miss defects on rare
-structured inputs. H1.3 Literature-derived boundary tests detect the real defects at a fraction of the cost.
-H2.1 Operation counts are linear in bit length. H2.2 Over 128–2048 bits measured time grows with an exponent below
-the schoolbook bit-complexity exponent. H2.3 Primality testing becomes measurably slower above ψ₁₃.
+To our knowledge, based on a targeted but not systematic search of 28 November 2026, no prior work compares these
+verification strategies on *AI-assisted number-theoretic* code using its own real defects as ground truth. We
+position this paper as a small case study, not as a general result.
 
-## 5. Methodology
+# Mathematical foundations {#sec:foundations}
 
-*Code under test.* The shipped JavaScript modules are loaded into Node.js 22 (V8 12.4, the engine family of Chrome)
-with a minimal DOM stub; no re-implementation is measured. *Oracles.* Python 3.13 code sharing no code with
-MATHCRYPT: built-in arbitrary-precision arithmetic, sieves, brute force, Korselt's criterion, a deterministic 64-bit
-Miller–Rabin with a *different* base set, and a Lucas oracle using the linear recurrence instead of the binary
-ladder. *Variants (RQ1).* Four real v6.0.0 defects re-introduced one at a time into the corrected code; 41
-hand-written mutants in eight error classes; 60 operator mutants sampled with a fixed seed from the
-number-theory functions; the unmodified code as a negative control. *Strategies.* As listed in the abstract; each
-receives identical seeded inputs. *Metrics.* Detection rate with Wilson intervals, mutation score, false positives on
-the control, cost, exact McNemar tests. *Complexity (RQ2).* Batched timing with warm-up, 11–31 trials, medians with
-bootstrap CIs; operation counts from instrumented copies verified to return identical results; a schoolbook
-bit-cost model. *SAC/BIC.* Exact or sampled (N = 10³, 10⁴, 10⁵) estimation; binomial tests; φ coefficients; Holm and
-Benjamini–Hochberg corrections. Seed 20261128 throughout. Details: `docs/research/*METHODOLOGY.md`.
+* **Diophantine equations.** Linear equations ax + by = c are solvable iff g = gcd(a, b) divides c, and all solutions
+  are (x₀ + (b/g)t, y₀ − (a/g)t). The extended Euclidean algorithm yields Bézout coefficients. The RSA private
+  exponent is the solution d of ed − φ(n)k = 1.
+* **CRT.** Congruences x ≡ rᵢ (mod mᵢ) can be merged when rᵢ ≡ rⱼ (mod gcd(mᵢ, mⱼ)).
+* **Pell's equation.** x² − Dy² = 1 is solved by the continued fraction of √D.
+* **Miller–Rabin.** For odd n with n − 1 = 2ˢd, a base a is a witness unless aᵈ ≡ 1 or a^(2ʲd) ≡ −1 (mod n) for
+  some j < s.
+* **Strong Lucas test** (Selfridge parameters P = 1, Q = (1 − D)/4, Jacobi(D, n) = −1). With n + 1 = 2ˢd, d odd, n
+  passes if U_d ≡ 0 or V_{d·2ʳ} ≡ 0 (mod n) for some 0 ≤ r < s [6]. For a Mersenne number n = 2ᵖ − 1, n + 1 is a
+  power of two, so d = 1 and the binary ladder that computes U_d, V_d performs no steps. This fact matters in
+  Section [11](#sec:blinded).
+* **Pocklington's theorem** [13, 15]. If n − 1 = F·R with F > √n fully factored, a^(n−1) ≡ 1 (mod n) and
+  gcd(a^((n−1)/q) − 1, n) = 1 for every prime q | F, then n is prime.
 
-## 6. Software architecture
+Pre- and postconditions and invariants for every algorithm are in `docs/research/MATHEMATICAL_VERIFICATION.md`.
 
-A single static HTML file built from 26 JavaScript modules by a standard-library Python script; BigInt arithmetic;
-offline-capable PWA; bilingual UI. The v7.0 research layer adds `verification/`, `benchmarks/`, `experiments/` and
-`scripts/` (development only) and an in-app *Research Lab 2.0* that labels every result as live, recorded (with the
-SHA-256 of its source file) or theoretical.
+# Research questions and hypotheses {#sec:rq}
 
-## 7. Mathematical verification (defects found)
+| Hypothesis | Statement |
+|---|---|
+| H1.1 | Example-based unit tests detect fewer mathematical-guarantee defects than oracle-based strategies. |
+| H1.2 | Oracle-free strategies (property, metamorphic) catch most arithmetic-logic defects but miss defects on rare structured inputs. |
+| H1.3 | Literature-derived boundary tests detect the real defects at a fraction of the cost. |
+| H1.4 (Phase 2) | The ranking of strategies is robust to equivalent-mutant decisions and persists on blinded, independently generated mutants. |
+| H2.1 | Operation counts are linear in bit length. |
+| H2.2 | Over 128–2048 bits, measured time grows with an exponent below the schoolbook bit-complexity exponent. |
+| H2.3 | Primality testing becomes measurably slower above ψ₁₃. |
 
-| ID | Defect | Consequence |
-|---|---|---|
-| M-1 | 12 MR bases, bound of 13 bases claimed | ψ₁₂ (= 399 165 290 221 · 798 330 580 441) reported prime |
-| M-2 | factorisation trusted M-1 | wrong "complete" factorisation of ψ₁₂ |
-| M-3 | modpow with e < 0 returned 1 | silent wrong value |
-| M-4 | isqrt seeded with Number(n) | crash for n > 2¹⁰²⁴ |
-| M-5 | second RSA routine skipped primality check | silent wrong decryption for composite p |
+# Methodology {#sec:method}
 
-The fix uses 13 bases (deterministic below ψ₁₃ = 3 317 044 064 679 887 385 961 981 [5]) and, above ψ₁₃, adds a strong
-Lucas test and labels the answer *probable*. Simply adding base 41 would not suffice: ψ₁₃ passes all 13 bases.
-After the fixes the code agrees with the oracles on all 2 126 334 cases (20 properties); the v6.0.0 code fails 96
-cases attributable to M-1…M-5.
+* **Code under test.** The shipped JavaScript modules are loaded into Node.js 22 (V8 12.4, the engine family of
+  Chrome) with a minimal DOM stub; no re-implementation is measured. The built-in test suite also runs in Chrome for
+  Testing 153.
+* **Oracles.** Python 3.13 code that shares no code with MATHCRYPT:
+  * built-in arbitrary-precision arithmetic, sieves, brute force and Korselt's criterion;
+  * a deterministic 64-bit Miller–Rabin with a *different* base set;
+  * two Lucas oracles: a linear recurrence (Phase 1) and 2×2 matrix powers (Phase 2), neither using the binary
+    ladder of the code under test;
+  * Pocklington certificates checked by a separate verifier.
+* **Variants (RQ1).**
+  * four real v6.0.0 defects, re-introduced one at a time into the corrected code;
+  * 41 hand-written mutants in eight error classes;
+  * 60 operator mutants sampled with a fixed seed;
+  * in Phase 2, 100 blinded mutants from a separate operator catalogue (Section [11](#sec:blinded));
+  * the unmodified code as a negative control.
+* **Metrics.** Detection rate with Wilson intervals, mutation score, false positives on the control, cost, exact
+  McNemar tests, and sensitivity of every score to equivalent-mutant decisions.
+* **Complexity (RQ2).**
+  * batched timing with warm-up, 11–31 trials, medians with bootstrap CIs;
+  * operation counts from instrumented copies that are verified to return identical results;
+  * a schoolbook bit-cost model.
+* **SAC/BIC.** Exact or sampled estimation (N = 10³, 10⁴, 10⁵), binomial tests, φ coefficients, Holm and
+  Benjamini–Hochberg corrections.
 
-## 8. Computational complexity analysis
+Seed 20261128 is used throughout. Details are in `docs/research/*METHODOLOGY.md` and
+`docs/research/phase2/BLINDED_MUTATION_PROTOCOL.md`.
 
-Table 1 (from `results/benchmarks/scaling_fits.csv`): fitted log–log slopes over 128–2048 bits.
+# Software architecture {#sec:arch}
 
-![Measured time relative to 128 bits versus schoolbook bit-complexity scaling (dashed), Node/V8, medians.](../figures/complexity_theory_vs_empirical.png){width=75%}
+MATHCRYPT is a single static HTML file, built from 26 JavaScript modules by a standard-library Python script. It
+uses BigInt arithmetic, works offline as a PWA and has a bilingual UI. The v7.0 research layer adds `verification/`,
+`benchmarks/`, `experiments/`, `scripts/`, `external/` and `formal/`, all of which are for development only. It
+also adds an in-app *Research Lab 2.0* that labels every result as live, recorded (with the SHA-256 of its source
+file) or theoretical.
+
+# Mathematical verification: defects found {#sec:defects}
+
+Table: Documented defects of v6.0.0 and their experimental counterparts.
+
+| ID | Defect | Consequence | Evaluated as |
+|---|---|---|---|
+| M-1 | 12 MR bases, bound of 13 bases claimed | ψ₁₂ (= 399 165 290 221 · 798 330 580 441) reported prime | R1 |
+| M-2 | factorisation trusted M-1 | wrong "complete" factorisation of ψ₁₂ | covered by R1 |
+| M-3 | `modpow` with e < 0 returned 1 | silent wrong value | R2 |
+| M-4 | `isqrt` seeded with `Number(n)` | crash for n > 2¹⁰²⁴ | R3 |
+| M-5 | second RSA routine skipped the primality check | silent wrong decryption for composite p | R4 |
+
+**Five documented defects, four evaluated variants.** M-2 is not an independent fault. The factorisation routine is
+correct given a correct primality test, and it fails only because it calls the faulty test of M-1. Re-introducing
+M-1 (variant R1) therefore reproduces M-2. A separate "M-2 only" variant would be identical to the corrected code, so
+the RQ1 study evaluates four real variants (R1–R4) that cover all five documented defects.
+
+The fix uses 13 bases, which are deterministic below ψ₁₃ = 3 317 044 064 679 887 385 961 981 [5]. Above ψ₁₃ it adds a
+strong Lucas test and labels the answer *probable*. Adding base 41 alone would not suffice, because ψ₁₃ passes all
+13 bases.
+
+**Differential verification.** The corrected code agrees with the oracles on all 2 126 334 cases (20 properties).
+An external audit had re-executed 2 080 666 of these cases before its time limit. Phase 2 completed the full run in
+67.5 s and reproduced the Phase 1 summary byte-for-byte. On the v6.0.0 code:
+
+* the properties whose functions exist in v6.0.0 fail on 96 cases, all attributable to M-1…M-5;
+* the two properties for functions introduced in 7.0 (`primality`, `strongLucas`) fail by absence on 8 and 14 998
+  cases respectively;
+* the total is 15 102 failing cases (Phase 1 and Phase 2 agree).
+
+# Computational complexity analysis {#sec:complexity}
+
+![Measured time relative to 128 bits versus schoolbook bit-complexity scaling (dashed); Node/V8, medians.](figures/complexity_theory_vs_empirical.png){#fig:complexity width=70%}
+
+Table: Fitted log–log slopes over 128–2048 bits (from `results/benchmarks/scaling_fits.csv`).
 
 | Algorithm | ops/bit at 2048 bits | slope of ops | slope of time [95 % CI] | schoolbook bit exponent |
 |---|---|---|---|---|
@@ -143,19 +214,24 @@ Table 1 (from `results/benchmarks/scaling_fits.csv`): fitted log–log slopes ov
 | modpow | 1.503 | 1.002 | 2.13 [1.69, 2.56] | 3 |
 | Miller–Rabin (primes) | 19.48 | 1.001 | 2.11 [1.64, 2.58] | 3 |
 
-H2.1 is supported, with constants matching theory (Euclid's mean 12 ln 2 · ln 2 / π² ≈ 0.584 steps per bit [12];
-1.5 multiplications per exponent bit; 13 × 1.5 for Miller–Rabin). H2.2 is supported in this range: V8 operates on
-2–32 limbs here, and per-call overheads dominate; this does not contradict the asymptotic bounds. H2.3: time for
-prime inputs grows ×9.0 from 64 to 128 bits while MR multiplications grow ×2.03 — consistent with the added Lucas test
-above ψ₁₃ ≈ 2⁸¹·⁵; timing the Lucas step separately on the same primes shows it accounts for 19–26 % of the
-total above ψ₁₃, so most of the jump is due to Miller–Rabin on two-limb operands — H2.3 holds, but weakly. Pollard ρ completed all semiprimes up to 72 bits
-and gave up (correctly flagged) on 2 of 5 at 80 bits within a 10 s limit.
+* **H2.1 is supported**, with constants that match theory: Euclid's mean is 12 ln 2 · ln 2 / π² ≈ 0.584 steps per
+  bit [12]; modpow uses 1.5 multiplications per exponent bit; Miller–Rabin uses 13 × 1.5.
+* **H2.2 is supported in this range.** V8 operates on 2–32 limbs here and per-call overheads dominate. This does not
+  contradict the asymptotic bounds; a timing curve over one size range can neither confirm nor refute an asymptotic
+  statement.
+* **H2.3 holds, but weakly.** For prime inputs, time grows ×9.0 from 64 to 128 bits while Miller–Rabin
+  multiplications grow ×2.03. This is consistent with the added Lucas test above ψ₁₃ ≈ 2⁸¹·⁵. However, the Lucas step
+  alone accounts for only 19–26 % of the total above ψ₁₃, so most of the jump comes from Miller–Rabin on two-limb
+  operands.
 
-## 9. Cryptographic statistical analysis
+Pollard ρ completed all semiprimes up to 72 bits. At 80 bits it gave up on 2 of 5 within a 10 s limit and correctly
+flagged them as incomplete.
 
-Table 2 (from `results/sac_bic/`): N = 100 000 unless noted.
+# Cryptographic statistical analysis {#sec:sacbic}
 
-![SAC estimates p(i, j); grey = 0.5 (ideal). Left to right: MATHCRYPT mulberry32, negative control, SHA-256 (64 input bits), AES S-box (exact).](../figures/sac_heatmaps.png){width=100%}
+![SAC estimates p(i, j); grey = 0.5 (ideal). Left to right: MATHCRYPT mulberry32, negative control, SHA-256 (64 input bits), AES S-box (exact).](figures/sac_heatmaps.png){#fig:sac width=100%}
+
+Table: Average avalanche, SAC and BIC; N = 100 000 unless noted (from `results/sac_bic/`).
 
 | Function | average avalanche | max \|p − ½\| | SAC cells rejected (Holm) | BIC pairs rejected (Holm) |
 |---|---|---|---|---|
@@ -164,122 +240,308 @@ Table 2 (from `results/sac_bic/`): N = 100 000 unless noted.
 | x·2654435761 mod 2³² (control) | 0.2705 | 0.5000 | 994 / 1 024 | 2 142 / 15 872 |
 | AES S-box (exhaustive, exact) | 0.5049 | 0.0625 | — | — (max \|φ\| = 0.134) |
 
-The generator's average avalanche and SAC are indistinguishable from ideal, yet BIC finds pairs with |φ| = 1:
-output bits j and j + 14 change together when a high input bit is flipped, because the last step XORs t with
-t >>> 14. This is a property of a non-cryptographic generator used only for reproducible experiments, not a security
-vulnerability in MATHCRYPT; it shows concretely why an average avalanche value cannot substitute for SAC and BIC.
-RSA and classical ciphers are excluded: the criteria are not meaningful for them.
+The generator's average avalanche and SAC are indistinguishable from ideal, yet BIC finds pairs with |φ| = 1.
+Output bits j and j + 14 change together when a high input bit is flipped, because the last step XORs t with
+t >>> 14.
 
-## 10. AI-assisted code verification (RQ1)
+This is a property of a non-cryptographic generator used only for reproducible experiments, not a security
+vulnerability in MATHCRYPT. It shows concretely why an average avalanche value cannot substitute for SAC and BIC.
+RSA and classical ciphers are excluded because the criteria are not meaningful for them.
 
-Table 3 (from `results/verification/verification_results.csv`; 93 non-equivalent mutants, 4 real defects, control).
+# AI-assisted code verification (RQ1) {#sec:rq1}
 
-![Share of non-equivalent variants detected, by strategy and error class.](../figures/verification_heatmap.png){width=80%}
+![Share of non-equivalent variants detected, by strategy and error class (Phase 1).](figures/verification_heatmap.png){#fig:verif width=75%}
 
-| Strategy | Real (of 4) | Mutation score [95 % CI] | Auto mutants (of 57) | Checks |
+Table: Phase 1 detection results. The score is shown under the Phase 1 equivalence decisions (93 non-equivalent mutants) and as a range over all scenarios S4–S3 of Section [10.1](#sec:sensitivity).
+
+| Strategy | Real (of 4) | Score, Phase 1 decisions [95 % CI] | Range S4–S3 | Checks |
 |---|---|---|---|---|
-| unit (project's 192 tests) | 0 | 0.570 [0.468, 0.666] | 31 | 192 |
-| boundary (literature-derived) | 4* | 0.806 [0.715, 0.874] | 45 | 111 |
-| invariant (textbook inputs) | 0 | 0.333 [0.246, 0.434] | 19 | 16 |
-| property-based | 1 | 0.570 [0.468, 0.666] | 31 | 2 048 |
-| metamorphic | 1 | 0.462 [0.365, 0.563] | 27 | 856 |
-| differential | 1 | 0.677 [0.577, 0.764] | 36 | 1 865 |
-| bounded exhaustive | 1 | 0.699 [0.599, 0.783] | 36 | 39 423 |
-| any strategy | 4 | 0.839 [0.751, 0.900] | — | — |
+| unit (project's 192 tests) | 0 | 0.570 [0.468, 0.666] | 0.525–0.639 | 192 |
+| boundary (literature-derived) | 4\* | 0.806 [0.715, 0.874] | 0.743–0.904 | 111 |
+| invariant (textbook inputs) | 0 | 0.333 [0.246, 0.434] | 0.307–0.373 | 16 |
+| property-based | 1 | 0.570 [0.468, 0.666] | 0.525–0.639 | 2 048 |
+| metamorphic | 1 | 0.462 [0.365, 0.563] | 0.426–0.518 | 856 |
+| differential | 1 | 0.677 [0.577, 0.764] | 0.624–0.759 | 1 865 |
+| bounded exhaustive | 1 | 0.699 [0.599, 0.783] | 0.644–0.783 | 39 423 |
+| any strategy | 4 | 0.839 [0.751, 0.900] | 0.772–0.940 | — |
 
-\* The boundary set was written after the real defects were known; its result on real defects is partly circular.
+\* The boundary set was written after the real defects were known, so its result on real defects is partly circular.
+The blinded experiment (Section [11](#sec:blinded)) addresses this bias.
 
-No strategy raised a false alarm on the unmodified code — after the control run exposed one defect in our own
-boundary oracle, which we fixed and report. The unit suite tied with property-based testing overall (exact
-McNemar p = 1) but missed every real defect and 5 of 6 primality mutants. Boundary testing beat every other strategy
-(exact McNemar p ≤ 0.021 in all six comparisons). Five strong-Lucas mutants survived all strategies because the only
-large primes used were Mersenne primes, for which the Lucas ladder is empty; a component-level oracle test detects
-all five. Eight of 101 mutants (7.9 %) are equivalent; three more could not be proven equivalent.
+**False alarms.** No strategy raised a false alarm on the unmodified code. This holds after the control run exposed
+one defect in our own boundary oracle, which we fixed and report.
 
-## 11. Comparison with existing platforms
+**Comparisons.**
 
-MATHCRYPT differs from SageMath, PARI/GP, CrypTool and SymPy in purpose (education, single offline file, bilingual
-step-by-step explanations) and is weaker in scope and rigour (no primality certificates, factorisation limited to
-about 80-bit semiprimes, a young single-author code base). Performance could be measured only against CPython
-integers on identical inputs (§ `PLATFORM_COMPARISON.md`); no numbers are reported for systems we did not run.
+* The unit suite tied with property-based testing overall (exact McNemar p = 1). However, it missed every real
+  defect and 5 of 6 primality mutants.
+* Boundary testing beat every other strategy (exact McNemar p ≤ 0.021 in all six comparisons).
 
-## 12. Discussion
+**Survivors in the Lucas component.** Six mutants survived all seven strategies: H20, A010, A022, A028, A050 and
+A060. v0.1 of this draft said "five"; the five it meant are those detected post hoc by the full differential suite,
+and A022 is a sixth that changes only `strongLucas(3)`.
 
-The central lesson is that tests written from examples confirm examples. The false guarantee in v6.0.0 was a
-statement about an infinite set of inputs; only checks derived from the *literature on that statement* (ψₘ values)
-or from an independent oracle on the right inputs could expose it. Two further lessons generalise beyond this
-project, with the caveat of a single case study. First, "special" inputs can be special in the wrong way: Mersenne
-primes made the Lucas ladder trivial and hid five defects. Second, oracles are code too: a negative control run is
-cheap and caught an oracle defect that would otherwise have been reported as a bug in MATHCRYPT. For AI-assisted
-code the main risk we observed is not arithmetic slips — random and property-based tests catch most of those — but
-confident documentation of guarantees that the implementation does not meet.
+## Sensitivity to equivalent-mutant decisions {#sec:sensitivity}
 
-## 13. Threats to validity
+Phase 2 re-examined all 23 Phase 1 survivors (`docs/research/phase2/EQUIVALENCE_REVIEW.md`).
 
-*Construct:* mutants are an imperfect proxy for real faults [8]; hand mutants were written by the AI assistant that
-also found the real defects, which can favour strategies designed by the same party. *Internal:* oracle defects
-cause false alarms (one occurred and was caught by the control run); timing on shared virtual CPUs is noisy.
-*External:* one project, one runtime. *Conclusion:* only four real defects; we report counts, not rates, for them.
+* **The eight Phase 1 equivalents are confirmed by proof.** For H14 the earlier argument assumed Newton convergence
+  within 200 iterations; a new integer AM–GM argument removes that assumption. @@EQUIV_BEHAVIOUR@@
+* **Equivalence changes only the denominator**, because equivalent mutants are undetected by definition. We
+  therefore recompute every score under five scenarios:
+  * S4: no equivalents (101 mutants);
+  * S0/S1: the Phase 1 decisions (93);
+  * S2: also mutants that differ only outside the evaluator interface or the documented preconditions (86);
+  * S3: also the three undecided mutants (83).
+* **The ranking of all seven strategies is identical in every scenario.** Absolute scores move by up to ±0.10, which
+  is why Table 4 reports ranges.
 
-## 14. Limitations
+# Phase 2: closing the Lucas gap and blinded evaluation {#sec:blinded}
 
-No formal proofs (no proof assistant was available); no certificates above ψ₁₃; SageMath/PARI/GP not run; the
-single machine; random (not worst-case) timing inputs.
+## Strong Lucas coverage {.unnumbered}
 
-## 15. Reproducibility
+All large primes used in Phase 1 were Mersenne primes. For these, d = 1, so the binary Lucas ladder computing U_d and
+V_d never executes (Section [3](#sec:foundations)). Phase 2 added three groups of inputs.
 
-All scripts, seeds, raw data and checksums are in the repository (`REPRODUCIBILITY.md`); deterministic outputs are
-byte-identical on re-run.
+* **52 non-Mersenne primes from 84 to 2048 bits, all above ψ₁₃.** Each was generated with a Pocklington
+  certificate [15] and re-checked by a separate verifier. The 2-adic valuation s of n + 1 ranges from 1 to 224, so
+  the ladder and the squaring loop both execute.
+* **10 primes from published specifications** [19, 20, 21]. Two of these were also re-proved here by Pocklington
+  certificates. The remaining eight are supported by the specifications and an independent BPSW-style test; they are
+  not proved here.
+* **125 structured composites:**
+  * ψ₁₂ and ψ₁₃;
+  * all 25 strong Lucas pseudoprimes below 2·10⁵, found by an independent matrix-power oracle; the list starts
+    5459, 5777, 10877 and agrees with OEIS A217255;
+  * balanced semiprimes of certified primes;
+  * twin-prime products;
+  * Chernick Carmichael numbers above ψ₁₃;
+  * prime squares and cubes;
+  * Proth-form composites;
+  * multiples of small Selfridge D values.
 
-## 16. Future work
+**Results.** The shipped 7.0 code agreed with the oracles on all 187 inputs and on a small-n API contract
+(1001 values). Every Lucas-located Phase 1 survivor is now detected:
 
-Run the differential suite with PARI/GP as oracle; formalise the Diophantine and CRT routines in a proof assistant;
-a blind manual-review arm with a second person; repeat the study on other AI-assisted mathematical code bases.
+* H20, A010, A028 and A050 are detected end-to-end through `primality()` on certified primes;
+* A022 and A060 are detected only through the exported `strongLucas` function, because inside `primality()` the
+  inputs that distinguish them never reach the Lucas step.
 
-## 17. Conclusion
+## Blinded mutation experiment {.unnumbered}
 
-A passing suite of 248 tests did not protect MATHCRYPT from a false primality guarantee. Checks derived from the
-literature on each stated guarantee, independent oracles for internal components and a negative control were
-the most effective additions in this case study. Operation counts confirmed known constants, while timing on V8
-grew more slowly than schoolbook bit complexity in the tested range — a reminder to keep the four complexity
-quantities apart. MATHCRYPT's generator passes SAC but fails BIC for a structural reason, showing why average
-avalanche is not enough. All results are from one project and are offered as a reproducible case study.
+**Protocol** (pre-registered and committed before any evaluation mutant existed):
 
-## AI assistance
+1. The full test suite was serialised and hashed: the seven Phase 1 strategies plus a new component strategy
+   `lucas_p2`. The manifest was committed to git.
+2. A separate operator catalogue (AOR, ROR, LCR, SOR, RVR, UOI, SDL) was applied to all lines of the number-theory
+   functions, with no hand-picked lines. This produced 319 candidates, from which the Phase 1 mutants were excluded.
+3. 100 mutants were sampled with a seed equal to SHA-256 of the committed manifest. Their specifications were sealed
+   and committed before evaluation.
+4. Results carry only opaque IDs until reveal.
 
-The MATHCRYPT code base was written with the help of AI coding assistants. The v7.0 audit, fixes, experiments and
-this draft were prepared with an AI assistant (Claude, Anthropic) under the author's direction; every number in this
-draft is produced by scripts in the repository, and the author is responsible for checking and defending it.
+@@BLINDED_RESULTS@@
 
-## References
+# Comparison with existing platforms {#sec:platforms}
+
+MATHCRYPT differs from SageMath, PARI/GP, CrypTool and SymPy in purpose: education, a single offline file, and
+bilingual step-by-step explanations. It is weaker in scope and rigour: no primality certificates in the application,
+factorisation limited to about 80-bit semiprimes, and a young single-author code base.
+
+* **Performance** was measured only against CPython integers on identical inputs (`PLATFORM_COMPARISON.md`).
+* **SymPy, PARI/GP and SageMath could not be installed** in either phase, because the environment had no network
+  access. Phase 2 provides a ready comparison harness (`external/compare_external.py`) and installation instructions
+  for Windows/WSL. Its plumbing was checked against Python built-ins (1 996 cases, 0 disagreements). **No result is
+  reported for systems that were not run.**
+
+# Formal verification {#sec:formal}
+
+Lean 4 [17] with Mathlib [18] sources were written for three targets:
+
+* a model of `modpow` (correctness modulo m);
+* a model of the extended Euclidean algorithm (Bézout identity, and the result is a greatest common divisor in the
+  divisibility sense, for any quotient choice);
+* the numerical facts behind defect M-1 (ψ₁₂ is composite, passes the 12 bases 2…37, fails base 41, ψ₁₂ < ψ₁₃), from
+  which the v6.0.0 claim is refuted formally.
+
+**These files have not been machine-checked:** Lean could not be installed. We therefore make no claim of formal
+verification. Two clarifications apply even after a successful check:
+
+* the theorems concern hand-written *models* of the algorithms, not the JavaScript implementation, which is linked to
+  the models only by review and testing;
+* theorems proved with `native_decide` additionally trust the Lean compiler.
+
+# Discussion {#sec:discussion}
+
+**Tests written from examples confirm examples.** The false guarantee in v6.0.0 was a statement about every integer
+below ψ₁₃. This is a *finite* set, but with about 3.3·10²⁴ elements it is far too large to test exhaustively, so the
+statement cannot be checked by testing alone. (v0.1 of this draft wrongly called it an infinite set.) Only checks
+derived from the *literature on that statement* (the ψₘ values) or from an independent oracle on the right inputs
+could expose the defect.
+
+Three further lessons generalise beyond this project, with the caveat of a single case study.
+
+* **"Special" inputs can be special in the wrong way.** Mersenne primes made the Lucas ladder empty and hid
+  ladder defects. Choosing inputs that exercise the *structure* of an algorithm, here n + 1 with a large odd part,
+  matters more than choosing large inputs.
+* **Oracles are code too.** A negative control run is cheap. It caught an oracle defect that would otherwise have
+  been reported as a bug in MATHCRYPT.
+* **Equivalent-mutant decisions move scores** by up to ±0.10 here. Single-point mutation scores overstate precision.
+
+For AI-assisted code, the main risk we observed is not arithmetic slips, which random and property-based tests
+catch, but confident documentation of guarantees that the implementation does not meet.
+
+# Threats to validity {#sec:threats}
+
+**Construct validity.**
+
+* Mutants are an imperfect proxy for real faults [8].
+* Operator catalogues determine which faults are represented. The blinded catalogue was fixed before sampling but was
+  designed with general knowledge of the code.
+* The four real defects are few, so for them we report counts, not rates.
+
+**Internal validity.**
+
+* *Investigator bias.* One investigator, assisted by one AI system, wrote the code fixes, the tests, the hand
+  mutants and the analysis. Phase 2 mitigates this only procedurally (pre-registration, hash commitment,
+  hash-derived seed, opaque IDs). This is not human double-blinding.
+* *Post hoc test design.* The boundary strategy and the Phase 2 Lucas strategy were written after defects or
+  survivors were known. Their scores on those defects are partly circular. The blinded sample excludes all Phase 1
+  mutants for this reason.
+* *Oracle defects.* One occurred and was caught by the control run.
+* *Oracle independence.* The JavaScript cross-check of the extended Euclid uses the same algorithm, so it tests the
+  arithmetic library, not the algorithm design. The Python oracles use different algorithms.
+* *Equivalence judgements.* These were made by the same investigator. The sensitivity analysis bounds their effect.
+* *Timing.* Shared virtual CPUs are noisy, and timeouts count as detection.
+
+**External validity.**
+
+* One project, one language runtime (V8) and one platform (Linux).
+* The browser suite ran only in Chromium-based Chrome, not in Firefox or Safari.
+* AI-generated defects in other code bases may differ.
+
+**Conclusion validity.**
+
+* Many comparisons were made. McNemar p-values are not adjusted across all tables and should be read as descriptive.
+* Confidence intervals assume independent mutants, which is approximate for mutants in the same function.
+
+# Limitations {#sec:limits}
+
+* **No machine-checked formal proofs.** The Lean sources are unverified.
+* **No primality certificates inside the application above ψ₁₃.** The answer is labelled probable.
+* **SageMath, PARI/GP and SymPy were not run.**
+* **One machine.**
+* **Random rather than worst-case timing inputs.**
+* **Eight of the ten standard primes are not certified here.**
+
+# Reproducibility {#sec:repro}
+
+All scripts, seeds, raw data and checksums are in the repository (`REPRODUCIBILITY.md` and
+`docs/research/phase2/PHASE2_REPRODUCIBILITY.md`). Deterministic outputs are byte-identical on re-run; this was
+confirmed independently in Phase 2 for the differential summaries and the built-in test outcomes.
+
+# Future work {#sec:future}
+
+* Check the Lean files with `lake build` and extend them to Jacobi, CRT and the strong Lucas recurrence.
+* Run the external comparison with PARI/GP as a proving oracle.
+* Repeat the blinded experiment with mutants generated by an established tool and by a second person.
+* Study other AI-assisted mathematical code bases.
+
+# Conclusion {#sec:conclusion}
+
+A passing suite of 248 tests did not protect MATHCRYPT from a false primality guarantee. In this case study the most
+effective additions were:
+
+* checks derived from the literature on each stated guarantee;
+* independent oracles for internal components;
+* inputs chosen to exercise the structure of an algorithm;
+* a negative control.
+
+The ranking of verification strategies is stable under every defensible equivalent-mutant decision. Operation counts
+confirmed known constants, while timing on V8 grew more slowly than schoolbook bit complexity in the tested range.
+MATHCRYPT's generator passes SAC but fails BIC for a structural reason. All results come from one project and are
+offered as a reproducible case study.
+
+# AI assistance {.unnumbered}
+
+The MATHCRYPT code base was written with the help of AI coding assistants. The v7.0 audit, fixes, experiments, the
+Phase 2 re-verification and this draft were prepared with an AI assistant (Claude, Anthropic) under the author's
+direction. This includes test design, mutant generation, the Lean sources and the text. Every number in this draft
+is produced by scripts in the repository, and the author is responsible for checking and defending it.
+
+# References {.unnumbered}
 
 [1] M. Uzkykh, *MATHCRYPT 6.0: An Interactive Computational Research Platform for Diophantine Equations, Number
 Theory, and Modern Cryptography*, version 6.0.0, Zenodo, 2026. doi:10.5281/zenodo.24540765.
-[2] G. L. Miller, Riemann's hypothesis and tests for primality, *J. Comput. System Sci.* 13 (1976) 300–317.
-[3] M. O. Rabin, Probabilistic algorithm for testing primality, *J. Number Theory* 12 (1980) 128–138.
-[4] G. Jaeschke, On strong pseudoprimes to several bases, *Math. Comp.* 61 (1993) 915–926.
+
+[2] G. L. Miller, Riemann's hypothesis and tests for primality, *J. Comput. System Sci.* 13(3) (1976) 300–317.
+doi:10.1016/S0022-0000(76)80043-8.
+
+[3] M. O. Rabin, Probabilistic algorithm for testing primality, *J. Number Theory* 12(1) (1980) 128–138.
+doi:10.1016/0022-314X(80)90084-0.
+
+[4] G. Jaeschke, On strong pseudoprimes to several bases, *Math. Comp.* 61(204) (1993) 915–926.
 doi:10.1090/S0025-5718-1993-1192971-8.
-[5] J. Sorenson, J. Webster, Strong pseudoprimes to twelve prime bases, *Math. Comp.* 86 (2017) 985–1003.
+
+[5] J. Sorenson, J. Webster, Strong pseudoprimes to twelve prime bases, *Math. Comp.* 86(304) (2017) 985–1003.
 doi:10.1090/mcom/3134.
-[6] R. Baillie, S. S. Wagstaff Jr., Lucas pseudoprimes, *Math. Comp.* 35 (1980) 1391–1417.
+
+[6] R. Baillie, S. S. Wagstaff Jr., Lucas pseudoprimes, *Math. Comp.* 35(152) (1980) 1391–1417.
+doi:10.1090/S0025-5718-1980-0583518-6.
+
 [7] Y. Jia, M. Harman, An analysis and survey of the development of mutation testing, *IEEE Trans. Softw. Eng.* 37(5)
 (2011) 649–678. doi:10.1109/TSE.2010.62.
+
 [8] R. Just, D. Jalali, L. Inozemtseva, M. D. Ernst, R. Holmes, G. Fraser, Are mutants a valid substitute for real
 faults in software testing?, *Proc. FSE 2014*, 654–665. doi:10.1145/2635868.2635929.
+
 [9] T. Y. Chen, F.-C. Kuo, H. Liu, P.-L. Poon, D. Towey, T. H. Tse, Z. Q. Zhou, Metamorphic testing: a review of
 challenges and opportunities, *ACM Comput. Surv.* 51(1) (2018) Art. 4. doi:10.1145/3143561.
+
 [10] K. Claessen, J. Hughes, QuickCheck: a lightweight tool for random testing of Haskell programs, *Proc. ICFP 2000*,
-268–279.
+268–279. doi:10.1145/351240.351266.
+
 [11] W. M. McKeeman, Differential testing for software, *Digital Technical Journal* 10(1) (1998) 100–107.
+
 [12] D. E. Knuth, *The Art of Computer Programming, Vol. 2: Seminumerical Algorithms*, 3rd ed., Addison-Wesley, 1997.
+
 [13] R. Crandall, C. Pomerance, *Prime Numbers: A Computational Perspective*, 2nd ed., Springer, 2005.
+doi:10.1007/0-387-28979-8.
+
 [14] A. F. Webster, S. E. Tavares, On the design of S-boxes, *Advances in Cryptology — CRYPTO '85*, LNCS 218,
 Springer, 1986, 523–534. doi:10.1007/3-540-39799-X_41.
 
-> Reference check status: [4]–[9], [14] were checked against publisher or author pages on 28 Nov 2026 (DOIs above).
-> [2], [3], [10]–[13] are standard references given from memory; **verify page numbers before submission**.
+[15] U. M. Maurer, Fast generation of prime numbers and secure public-key cryptographic parameters, *J. Cryptology*
+8(3) (1995) 123–155. doi:10.1007/BF00202269.
 
-## Data and code availability
+[16] L. Madeyski, W. Orzeszyna, R. Torkar, M. Józala, Overcoming the equivalent mutant problem: a systematic
+literature review and a comparative experiment of second order mutation, *IEEE Trans. Softw. Eng.* 40(1) (2014)
+23–42. doi:10.1109/TSE.2013.44.
 
-Code (MIT) and data (CC BY 4.0): https://github.com/mykytauzkykh-dotcom/MATHCRYPT, branch `research/v7.0`
-(to be released as v7.0.0; the Zenodo version DOI will be assigned on publication — none is cited here).
+[17] L. de Moura, S. Ullrich, The Lean 4 theorem prover and programming language, *Automated Deduction — CADE 28*,
+LNCS 12699, Springer, 2021, 625–635. doi:10.1007/978-3-030-79876-5_37.
+
+[18] The mathlib Community, The Lean mathematical library, *Proc. CPP 2020*, ACM, 367–381.
+doi:10.1145/3372885.3373824.
+
+[19] L. Chen, D. Moody, K. Randall, A. Regenscheid, A. Robinson, *Recommendations for Discrete Logarithm-based
+Cryptography: Elliptic Curve Domain Parameters*, NIST SP 800-186, 2023. doi:10.6028/NIST.SP.800-186.
+
+[20] A. Langley, M. Hamburg, S. Turner, *Elliptic Curves for Security*, RFC 7748, 2016. doi:10.17487/RFC7748.
+
+[21] Standards for Efficient Cryptography Group, *SEC 2: Recommended Elliptic Curve Domain Parameters*, version 2.0,
+2010.
+
+[22] OEIS Foundation, The On-Line Encyclopedia of Integer Sequences, sequences A014233 (ψₘ) and A217255 (strong Lucas
+pseudoprimes), https://oeis.org.
+
+<!-- Reference check (Phase 2, 28 Nov 2026): [2], [3], [5], [6], [10], [13], [15]–[20] were checked against publisher,
+DOI or author pages; [4], [7]–[9], [14] were checked in Phase 1. [11] was confirmed only as "Digital Technical
+Journal, 1998" (volume/pages not independently confirmed); [12], [21], [22] are standard references without DOI.
+Details: docs/research/phase2/REFERENCE_VERIFICATION.md. -->
+
+# Data and code availability {.unnumbered}
+
+**Not yet public.** The code (MIT) and data (CC BY 4.0) are in the author's local branch `research/v7.0-phase2`,
+which has not been pushed, and in an archived source snapshot available from the author on request. They will be
+published with MATHCRYPT 7.0.0 (GitHub release and a new version of Zenodo record 10.5281/zenodo.24540765) only
+after the author's approval. No 7.0.0 DOI exists yet, and none is cited here.

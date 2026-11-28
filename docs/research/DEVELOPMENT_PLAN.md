@@ -18,7 +18,7 @@ without the author's explicit permission.
 | 11 Paper draft | Markdown + LaTeX | **Completed (draft)** | `paper/` |
 | 12 Final QA | re-run all suites, check numbers against CSVs | **Completed** | `TEST_REPORT.md` |
 | 13 Release preparation | archive, checksums, release notes, CITATION draft | **Prepared, not published** | `release/v7.0.0/` |
-| 14 Expert feedback response | 7 recommendations + letter draft | **Completed (draft)** | `EXPERT_FEEDBACK_RESPONSE.md`, `LETTER_TO_PROF_[external expert]_DRAFT.md` |
+| 14 Expert feedback response | 7 recommendations + letter draft | **Completed (draft)** | `EXPERT_FEEDBACK_RESPONSE.md`, `private/LETTER_TO_EXPERT_DRAFT.md` (private, not released) |
 
 ## Next steps (priority order)
 

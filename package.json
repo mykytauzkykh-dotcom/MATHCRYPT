@@ -1,8 +1,8 @@
 {
   "name": "mathcrypt",
-  "version": "6.0.0",
+  "version": "7.0.0-dev",
   "private": true,
-  "description": "Development tooling for MATHCRYPT 6.0 (browser test runner). The application itself has no npm dependencies.",
+  "description": "Development tooling for MATHCRYPT 7.0 research build (browser test runner). The application itself has no npm dependencies. Published citation version remains 6.0.0 until 7.0.0 is deposited.",
   "license": "MIT",
   "author": "Mykyta Uzkykh (https://orcid.org/0009-0001-7704-8083)",
   "repository": {

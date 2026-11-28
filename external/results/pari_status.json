@@ -1,0 +1,7 @@
+{
+ "tool": "pari",
+ "python": "3.13.18",
+ "platform": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
+ "available": false,
+ "reason": "ModuleNotFoundError: No module named 'cypari2'"
+}

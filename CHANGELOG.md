@@ -3,7 +3,7 @@
 All notable changes to this project are documented here. Versions follow the Zenodo releases.
 
 ## 7.0.0 — unreleased (research branch `research/v7.0`, 2026-11-28)
-Scientific modernisation following expert feedback (Prof. S. [external expert]). **Not yet published**; no DOI yet.
+Scientific modernisation following feedback from an external expert. **Not yet published**; no DOI yet.
 
 **Mathematical corrections** (details: `docs/research/MATHEMATICAL_ISSUES.md`)
 * **Critical:** Miller–Rabin used 12 prime bases (2…37) but claimed the 13-base deterministic bound (< 3.3·10²⁴); ψ₁₂ was
@@ -26,6 +26,21 @@ Scientific modernisation following expert feedback (Prof. S. [external expert]).
 * `docs/research/`: audit, issues, gaps, plan, baseline, research questions and methodology, verification,
   complexity, SAC/BIC, AI-verification study, platform comparison, expert-feedback response, plain-language notes.
 * `paper/`: draft paper (Markdown + LaTeX).
+
+**Phase 2 — independent re-verification (branch `research/v7.0-phase2`, 2026-11-28; no change to the app's maths)**
+* Full differential run (2 126 334 cases, 0 failures) and Chrome built-in suites (257/257; 6.0.0: 248/248) repeated;
+  outputs byte-identical to Phase 1.
+* `verification/phase2/lucas_expansion.py`: 52 Pocklington-certified non-Mersenne primes (84–2048 bits), 10 standard
+  primes, 125 structured composites (incl. all 25 strong Lucas pseudoprimes < 2·10⁵); new `lucas_p2` strategy and
+  pytest fixture. All six Lucas-located Phase 1 survivors are now detected (Phase 1 said "five": corrected).
+* Blinded mutation experiment (pre-registered; frozen suite committed before 100 hash-seeded mutants were sealed).
+* Equivalent-mutant review (H14 now proved) and sensitivity analysis: scores reported as ranges; ranking stable.
+* `external/`: comparison harness and Windows/WSL instructions for SymPy, PARI/GP, SageMath (not run: no network).
+* `formal/lean/`: Lean 4 sources for models of modpow, extended Euclid and the ψ₁₂ facts (**not machine-checked**).
+* Paper v0.2 (corrections: finite set below ψ₁₃, data not yet public, five vs four defects, six survivors, layout,
+  references); release metadata drafts for 7.0.0 (`zenodo.json.draft`, `codemeta.json.draft`, checker script).
+* The external expert is no longer named in public files; the letter draft moved to `private/` (export-ignored).
+* `package.json` version set to `7.0.0-dev` (was out of step).
 
 **Application**
 * New tab **Research Lab 2.0** (Research group): live primality-certainty checks, operation counts, SAC and BIC on

@@ -6,3 +6,6 @@ MATHCRYPT9.html        linguist-generated=true
 *.zip                  binary
 *.pdf                  binary
 *.png                  binary
+
+# Private material: never part of a release archive (git archive honours export-ignore)
+private/ export-ignore

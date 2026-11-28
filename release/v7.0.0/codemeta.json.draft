@@ -1,0 +1,17 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "@type": "SoftwareSourceCode",
+  "name": "MATHCRYPT",
+  "version": "7.0.0",
+  "softwareVersion": "7.0.0",
+  "description": "Browser-based educational and research platform for Diophantine equations, number theory and cryptography, with an independent verification and research layer.",
+  "author": [{"@type": "Person", "givenName": "Mykyta", "familyName": "Uzkykh", "@id": "https://orcid.org/0009-0001-7704-8083",
+              "affiliation": {"@type": "Organization", "name": "Kharkiv Private Lyceum \"Kharkiv Collegium\", Kharkiv, Ukraine"}}],
+  "license": ["https://spdx.org/licenses/MIT", "https://spdx.org/licenses/CC-BY-4.0"],
+  "codeRepository": "https://github.com/mykytauzkykh-dotcom/MATHCRYPT",
+  "url": "https://quiet-haupia-3167e1.netlify.app",
+  "programmingLanguage": ["JavaScript", "HTML", "Python"],
+  "identifier": "TO-BE-ASSIGNED (Zenodo version DOI of 7.0.0)",
+  "relatedLink": ["https://doi.org/10.5281/zenodo.24540765"],
+  "dateModified": "TO-BE-ASSIGNED"
+}

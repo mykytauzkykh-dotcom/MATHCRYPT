@@ -1,0 +1,47 @@
+{
+ "S4_none": [
+  "boundary",
+  "exhaustive",
+  "differential",
+  "property",
+  "unit",
+  "metamorphic",
+  "invariant"
+ ],
+ "S0_phase1": [
+  "boundary",
+  "exhaustive",
+  "differential",
+  "property",
+  "unit",
+  "metamorphic",
+  "invariant"
+ ],
+ "S1_reviewed": [
+  "boundary",
+  "exhaustive",
+  "differential",
+  "property",
+  "unit",
+  "metamorphic",
+  "invariant"
+ ],
+ "S2_interface": [
+  "boundary",
+  "exhaustive",
+  "differential",
+  "property",
+  "unit",
+  "metamorphic",
+  "invariant"
+ ],
+ "S3_maximal": [
+  "boundary",
+  "exhaustive",
+  "differential",
+  "property",
+  "unit",
+  "metamorphic",
+  "invariant"
+ ]
+}

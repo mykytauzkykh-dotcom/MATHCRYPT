@@ -1,6 +1,6 @@
 # Research questions (Recommendation 1)
 
-[external expert]'s first recommendation was to narrow the research area and to separate three kinds of work that the
+The external expert's first recommendation was to narrow the research area and to separate three kinds of work that the
 6.0 documentation mixed together: (a) *implementing* known algorithms, (b) *experimentally confirming* known results,
 (c) obtaining *new* results. MATHCRYPT 7.0 therefore states two research questions. They are **working hypotheses for
 a research direction**; nothing below claims that new scientific knowledge has already been obtained.

@@ -1,11 +1,12 @@
-# Response to the expert feedback of [external expert]
+# Response to the feedback of an external expert
 
 The seven recommendations are paraphrased from the author's summary (the original e-mail is private and is not
-quoted). [external expert]'s feedback is expert advice; it is **not** an endorsement of MATHCRYPT, and he is not a
+quoted). The expert's feedback is advice; it is **not** an endorsement of MATHCRYPT, and the expert is not a
 co-author.
 
-> **Before this branch is pushed publicly:** ask [external expert] whether he agrees to be named here, in
-> `RESEARCH_QUESTIONS.md` and in `CHANGELOG.md`. If not, replace his name with "an external expert".
+> **Naming policy (Phase 2):** the expert is not named in any file intended for publication. Only if the expert gives
+> explicit permission may the name be added here, in
+> `RESEARCH_QUESTIONS.md` and in `CHANGELOG.md`.
 
 Status values: Completed · Partially completed · Pending · Not applicable (with justification).
 "Completed" is used only where the result was checked by running code.
@@ -109,7 +110,9 @@ Status values: Completed · Partially completed · Pending · Not applicable (wi
   Literature-derived boundary tests: 81 % of mutants (79 % of randomly sampled operator mutants) and 4/4 real defects
   — partly by construction (written after the defects were known; stated as a bias). Differential 68 %, bounded
   exhaustive 70 %, property 57 %, metamorphic 46 %, invariant checks 33 %; all strategies together 84 %.
-  8 of 101 mutants were equivalent. Five strong-Lucas mutants survived all strategies because the only large primes
+  8 of 101 mutants were equivalent. *(Phase 2 correction: six mutants located in the strong-Lucas code survived — the
+  five detected post hoc by the full differential suite plus A022; all six are detected by the Phase 2 Lucas suite.)*
+  Strong-Lucas mutants survived all strategies because the only large primes
   were Mersenne primes; a component-level oracle detects them.
 * **Files.** `AI_VERIFICATION_STUDY.md`, `MUTATION_CATALOG.md`, `VERIFICATION_METHODOLOGY.md`,
   `results/verification/verification_results.csv`, `verification_raw_data.csv`.

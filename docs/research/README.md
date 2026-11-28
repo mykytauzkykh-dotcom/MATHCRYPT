@@ -13,6 +13,6 @@ recommendation). Every number in these files is produced by a script; see `../..
 | Avalanche criteria | `SAC_EXPERIMENTS.md` · `BIC_EXPERIMENTS.md` |
 | Comparison | `PLATFORM_COMPARISON.md` · `comparison_methodology.md` |
 | QA | `TEST_REPORT.md` |
-| Communication | `EXPERT_FEEDBACK_RESPONSE.md` · `LETTER_TO_PROF_[external expert]_DRAFT.md` · `PLAIN_LANGUAGE_EXPLANATION_UK.md` |
+| Communication | `EXPERT_FEEDBACK_RESPONSE.md` · `private/LETTER_TO_EXPERT_DRAFT.md` (private, not released) · `PLAIN_LANGUAGE_EXPLANATION_UK.md` |
 | Paper | `../../paper/PAPER_DRAFT.md` (+ `paper/latex/`, `paper/PAPER_DRAFT.pdf`) |
 | Release (not published) | `../../release/v7.0.0/` |
