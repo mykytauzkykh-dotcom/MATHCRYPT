@@ -1,0 +1,405 @@
+{
+ "date": "2026-11-29",
+ "release_candidate": "7.0.0-rc.1",
+ "builtin_suite": {
+  "builtin_index_multi.json": [
+   {
+    "engine": "chromium-chrome",
+    "page": "site/index.html",
+    "available": true,
+    "browser_version": "153.0.8010.12",
+    "date": "2026-11-29T15:33:21.632Z",
+    "runs": [
+     {
+      "mode": "online",
+      "total": 257,
+      "passed": 257,
+      "errors": [],
+      "blocked_requests": 0
+     },
+     {
+      "mode": "offline (all network blocked)",
+      "total": 257,
+      "passed": 257,
+      "errors": [],
+      "blocked_requests": 2
+     }
+    ]
+   },
+   {
+    "engine": "chromium-pw",
+    "page": "site/index.html",
+    "available": true,
+    "browser_version": "158.0.8127.36",
+    "date": "2026-11-29T15:33:42.164Z",
+    "runs": [
+     {
+      "mode": "online",
+      "total": 257,
+      "passed": 257,
+      "errors": [],
+      "blocked_requests": 0
+     },
+     {
+      "mode": "offline (all network blocked)",
+      "total": 257,
+      "passed": 257,
+      "errors": [],
+      "blocked_requests": 2
+     }
+    ]
+   },
+   {
+    "engine": "firefox",
+    "page": "site/index.html",
+    "available": false,
+    "reason": "browserType.launch: Executable doesn't exist at /opt/pw-browsers/firefox-1543/firefox/firefox"
+   },
+   {
+    "engine": "webkit",
+    "page": "site/index.html",
+    "available": false,
+    "reason": "browserType.launch: Executable doesn't exist at /opt/pw-browsers/webkit-2359/pw_run.sh"
+   }
+  ],
+  "builtin_mathcrypt_multi.json": [
+   {
+    "engine": "chromium-chrome",
+    "page": "offline/mathcrypt.html",
+    "available": true,
+    "browser_version": "153.0.8010.12",
+    "date": "2026-11-29T15:33:56.178Z",
+    "runs": [
+     {
+      "mode": "online",
+      "total": 257,
+      "passed": 257,
+      "errors": [],
+      "blocked_requests": 0
+     },
+     {
+      "mode": "offline (all network blocked)",
+      "total": 257,
+      "passed": 257,
+      "errors": [],
+      "blocked_requests": 2
+     }
+    ]
+   },
+   {
+    "engine": "chromium-pw",
+    "page": "offline/mathcrypt.html",
+    "available": true,
+    "browser_version": "158.0.8127.36",
+    "date": "2026-11-29T15:34:13.074Z",
+    "runs": [
+     {
+      "mode": "online",
+      "total": 257,
+      "passed": 257,
+      "errors": [],
+      "blocked_requests": 0
+     },
+     {
+      "mode": "offline (all network blocked)",
+      "total": 257,
+      "passed": 257,
+      "errors": [],
+      "blocked_requests": 2
+     }
+    ]
+   },
+   {
+    "engine": "firefox",
+    "page": "offline/mathcrypt.html",
+    "available": false,
+    "reason": "browserType.launch: Executable doesn't exist at /opt/pw-browsers/firefox-1543/firefox/firefox"
+   },
+   {
+    "engine": "webkit",
+    "page": "offline/mathcrypt.html",
+    "available": false,
+    "reason": "browserType.launch: Executable doesn't exist at /opt/pw-browsers/webkit-2359/pw_run.sh"
+   }
+  ]
+ },
+ "ui_smoke": {
+  "ui_smoke_index.json": [
+   {
+    "engine": "chromium-chrome",
+    "available": true,
+    "version": "153.0.8010.12",
+    "runs": [
+     {
+      "mode": "online(no internet in this environment)",
+      "viewport": "desktop 1400x900",
+      "tabs_total": 44,
+      "tabs_visible": 44,
+      "tabs_with_errors": [],
+      "tabs_overflowing": [],
+      "export_ok": true,
+      "three_loaded": false,
+      "cdn_failures": 1,
+      "blocked_requests": 0,
+      "errors": 0
+     },
+     {
+      "mode": "online(no internet in this environment)",
+      "viewport": "mobile 390x844",
+      "tabs_total": 44,
+      "tabs_visible": 44,
+      "tabs_with_errors": [],
+      "tabs_overflowing": [],
+      "export_ok": true,
+      "three_loaded": false,
+      "cdn_failures": 1,
+      "blocked_requests": 0,
+      "errors": 0
+     },
+     {
+      "mode": "offline",
+      "viewport": "desktop 1400x900",
+      "tabs_total": 44,
+      "tabs_visible": 44,
+      "tabs_with_errors": [],
+      "tabs_overflowing": [],
+      "export_ok": true,
+      "three_loaded": false,
+      "cdn_failures": 2,
+      "blocked_requests": 2,
+      "errors": 0
+     },
+     {
+      "mode": "offline",
+      "viewport": "mobile 390x844",
+      "tabs_total": 44,
+      "tabs_visible": 44,
+      "tabs_with_errors": [],
+      "tabs_overflowing": [],
+      "export_ok": true,
+      "three_loaded": false,
+      "cdn_failures": 2,
+      "blocked_requests": 2,
+      "errors": 0
+     }
+    ]
+   },
+   {
+    "engine": "chromium-pw",
+    "available": true,
+    "version": "158.0.8127.36",
+    "runs": [
+     {
+      "mode": "online(no internet in this environment)",
+      "viewport": "desktop 1400x900",
+      "tabs_total": 44,
+      "tabs_visible": 44,
+      "tabs_with_errors": [],
+      "tabs_overflowing": [],
+      "export_ok": true,
+      "three_loaded": false,
+      "cdn_failures": 1,
+      "blocked_requests": 0,
+      "errors": 0
+     },
+     {
+      "mode": "online(no internet in this environment)",
+      "viewport": "mobile 390x844",
+      "tabs_total": 44,
+      "tabs_visible": 44,
+      "tabs_with_errors": [],
+      "tabs_overflowing": [],
+      "export_ok": true,
+      "three_loaded": false,
+      "cdn_failures": 1,
+      "blocked_requests": 0,
+      "errors": 0
+     },
+     {
+      "mode": "offline",
+      "viewport": "desktop 1400x900",
+      "tabs_total": 44,
+      "tabs_visible": 44,
+      "tabs_with_errors": [],
+      "tabs_overflowing": [],
+      "export_ok": true,
+      "three_loaded": false,
+      "cdn_failures": 2,
+      "blocked_requests": 2,
+      "errors": 0
+     },
+     {
+      "mode": "offline",
+      "viewport": "mobile 390x844",
+      "tabs_total": 44,
+      "tabs_visible": 44,
+      "tabs_with_errors": [],
+      "tabs_overflowing": [],
+      "export_ok": true,
+      "three_loaded": false,
+      "cdn_failures": 2,
+      "blocked_requests": 2,
+      "errors": 0
+     }
+    ]
+   },
+   {
+    "engine": "firefox",
+    "available": false,
+    "reason": "browserType.launch: Executable doesn't exist at /opt/pw-browsers/firefox-1543/firefox/firefox"
+   },
+   {
+    "engine": "webkit",
+    "available": false,
+    "reason": "browserType.launch: Executable doesn't exist at /opt/pw-browsers/webkit-2359/pw_run.sh"
+   },
+   {
+    "engine": "msedge",
+    "available": false,
+    "reason": "browserType.launch: Chromium distribution 'msedge' is not found at /opt/microsoft/msedge/msedge"
+   }
+  ],
+  "ui_smoke_mathcrypt.json": [
+   {
+    "engine": "chromium-chrome",
+    "available": true,
+    "version": "153.0.8010.12",
+    "runs": [
+     {
+      "mode": "online(no internet in this environment)",
+      "viewport": "desktop 1400x900",
+      "tabs_total": 44,
+      "tabs_visible": 44,
+      "tabs_with_errors": [],
+      "tabs_overflowing": [],
+      "export_ok": true,
+      "three_loaded": false,
+      "cdn_failures": 2,
+      "blocked_requests": 0,
+      "errors": 0
+     },
+     {
+      "mode": "online(no internet in this environment)",
+      "viewport": "mobile 390x844",
+      "tabs_total": 44,
+      "tabs_visible": 44,
+      "tabs_with_errors": [],
+      "tabs_overflowing": [],
+      "export_ok": true,
+      "three_loaded": false,
+      "cdn_failures": 2,
+      "blocked_requests": 0,
+      "errors": 0
+     },
+     {
+      "mode": "offline",
+      "viewport": "desktop 1400x900",
+      "tabs_total": 44,
+      "tabs_visible": 44,
+      "tabs_with_errors": [],
+      "tabs_overflowing": [],
+      "export_ok": true,
+      "three_loaded": false,
+      "cdn_failures": 3,
+      "blocked_requests": 2,
+      "errors": 0
+     },
+     {
+      "mode": "offline",
+      "viewport": "mobile 390x844",
+      "tabs_total": 44,
+      "tabs_visible": 44,
+      "tabs_with_errors": [],
+      "tabs_overflowing": [],
+      "export_ok": true,
+      "three_loaded": false,
+      "cdn_failures": 3,
+      "blocked_requests": 2,
+      "errors": 0
+     }
+    ]
+   },
+   {
+    "engine": "chromium-pw",
+    "available": true,
+    "version": "158.0.8127.36",
+    "runs": [
+     {
+      "mode": "online(no internet in this environment)",
+      "viewport": "desktop 1400x900",
+      "tabs_total": 44,
+      "tabs_visible": 44,
+      "tabs_with_errors": [],
+      "tabs_overflowing": [],
+      "export_ok": true,
+      "three_loaded": false,
+      "cdn_failures": 1,
+      "blocked_requests": 0,
+      "errors": 0
+     },
+     {
+      "mode": "online(no internet in this environment)",
+      "viewport": "mobile 390x844",
+      "tabs_total": 44,
+      "tabs_visible": 44,
+      "tabs_with_errors": [],
+      "tabs_overflowing": [],
+      "export_ok": true,
+      "three_loaded": false,
+      "cdn_failures": 1,
+      "blocked_requests": 0,
+      "errors": 0
+     },
+     {
+      "mode": "offline",
+      "viewport": "desktop 1400x900",
+      "tabs_total": 44,
+      "tabs_visible": 44,
+      "tabs_with_errors": [],
+      "tabs_overflowing": [],
+      "export_ok": true,
+      "three_loaded": false,
+      "cdn_failures": 2,
+      "blocked_requests": 2,
+      "errors": 0
+     },
+     {
+      "mode": "offline",
+      "viewport": "mobile 390x844",
+      "tabs_total": 44,
+      "tabs_visible": 44,
+      "tabs_with_errors": [],
+      "tabs_overflowing": [],
+      "export_ok": true,
+      "three_loaded": false,
+      "cdn_failures": 2,
+      "blocked_requests": 2,
+      "errors": 0
+     }
+    ]
+   },
+   {
+    "engine": "firefox",
+    "available": false,
+    "reason": "browserType.launch: Executable doesn't exist at /opt/pw-browsers/firefox-1543/firefox/firefox"
+   },
+   {
+    "engine": "webkit",
+    "available": false,
+    "reason": "browserType.launch: Executable doesn't exist at /opt/pw-browsers/webkit-2359/pw_run.sh"
+   },
+   {
+    "engine": "msedge",
+    "available": false,
+    "reason": "browserType.launch: Chromium distribution 'msedge' is not found at /opt/microsoft/msedge/msedge"
+   }
+  ]
+ },
+ "not_tested": {
+  "firefox": "not installable (Playwright CDN blocked)",
+  "webkit": "not installable (Playwright CDN blocked)",
+  "msedge": "not installed",
+  "safari_real_device": "no Apple device accessible",
+  "real_online_with_internet": "environment has no internet; CDN resources (three.js r150 decorative background, Anton web font) never loaded"
+ }
+}

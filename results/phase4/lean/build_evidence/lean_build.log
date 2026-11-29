@@ -1,0 +1,3 @@
+# attempt: bash check_lean.sh  (2026-11-29T15:46:27Z)
+curl: (22) The requested URL returned error: 403
+exit status: 22

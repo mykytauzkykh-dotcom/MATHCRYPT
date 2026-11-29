@@ -52,3 +52,22 @@ cat docs/research/phase4/PHASE4_PROGRESS.md      # last entry = last completed s
   therefore reproducible from its historical commits (516d2e7/c4397d9), not from the rc.1 tree.
 * **Files:** results/phase4/{field_checks_rc1.txt, differential/, browser/}.
 * **Remaining:** B1 harness review/extension, B2 documentation, B4, B5, manuscript, release packages, audit.
+
+## Step 2 — B1 external verification (UNRESOLVED; prepared) — commit c5d2099
+* Commands:
+  * `python3 external/compare_external.py export`
+  * `run --tool selftest|sympy|pari|sage|gp`
+  * mock gp: `GP_EXE=<mock> run --tool gp`
+* Results:
+  * no external tool available (attempt files in results/phase4/external/);
+  * SymPy xgcd adapter defect fixed;
+  * factor, primroots, primroots_n1 and pell added (344 inputs; the old 1 996 unchanged; old MATHCRYPT outputs
+    unchanged);
+  * self-test 2 340 cases / 0 disagreements; mock gp 2 340 / 0 (plumbing only);
+  * new input checksum c6b77352…71bb written into both scripts.
+* Files:
+  * docs/research/phase4/EXTERNAL_VERIFICATION_FINAL.md
+  * results/phase4/external/external_verification_results.json
+  * external/results/selftest_raw.jsonl
+  * results/phase4/external/MOCK_gp_*
+* Blocker: B1 needs the author's run.
