@@ -1,0 +1,12 @@
+{
+ "label": "v7.0.0-rc.1",
+ "seed": 20261128,
+ "quick": false,
+ "properties": 20,
+ "cases": 2126334,
+ "failing_cases": 0,
+ "seconds": 65.3,
+ "node": "v22.23.5",
+ "python": "3.13.18",
+ "failures": []
+}

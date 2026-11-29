@@ -1,6 +1,6 @@
 {
   "name": "mathcrypt",
-  "version": "7.0.0-dev",
+  "version": "7.0.0-rc.1",
   "private": true,
   "description": "Development tooling for MATHCRYPT 7.0 research build (browser test runner). The application itself has no npm dependencies. Published citation version remains 6.0.0 until 7.0.0 is deposited.",
   "license": "MIT",

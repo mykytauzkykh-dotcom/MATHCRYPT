@@ -198,7 +198,7 @@ def check_all(src=None, quick=False, seed=20261128):
     tasks = [["mu", [str(n)]] for n in ns] + [["tau", [str(n)]] for n in ns] + [["sigma", [str(n)]] for n in ns]
     ps = [p for p in range(3, 400 if quick else 1200) if trial_prime(p)]
     tasks += [["legendre", [str(a), str(p)]] for p in ps[:40] for a in range(-5, p + 3)]
-    prn = list(range(2, 150 if quick else 400))  # n = 1: known finding, see tests/python/test_output_fields_phase3.py
+    prn = list(range(1, 150 if quick else 400))  # n = 1 included since the Phase 4 fix (S1); convention: root 0
     tasks += [["primRoots", [str(n)]] for n in prn]
     fr = [(rng.randint(-10 ** 6, 10 ** 6), rng.randint(1, 10 ** 6)) for _ in range(300 if quick else 2000)]
     tasks += [["cfRational", [str(a), str(b)]] for a, b in fr]
