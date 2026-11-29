@@ -63,6 +63,21 @@ for line in src.split('\n'):
     f,a=re.match(r'(\w+)\((.*)\)',e).groups() if not e.startswith('lift') else ('lift',e)
     if f=='lift':
         b,mm,ex=re.match(r'lift\(Mod\((-?\d+),(\d+)\)\^(\d+)\)',e).groups();out.append(pow(int(b),int(ex),int(mm)));continue
+    if f=='mcFac':
+        fx=fac(int(a));ks=sorted(fx);out.append('['+', '.join(map(str,ks))+'] ['+', '.join(str(fx[k]) for k in ks)+']');continue
+    if f=='mcRoots':
+        n=int(a);ph=phi(n)
+        def order(g):
+            k,x=1,g%n
+            while x!=1%n: x=x*g%n;k+=1
+            return k
+        rs=[g for g in (range(0,1) if n==1 else range(1,n)) if math.gcd(g,n)==1 and order(g)==ph]
+        out.append(f"{1 if rs else 0} {ph} [{', '.join(map(str,rs))}]");continue
+    if f=='mcPell':
+        D=int(a);a0=math.isqrt(D);m,d,q=0,1,a0;h1,h0,k1,k0=1,a0,0,1
+        while h0*h0-D*k0*k0!=1:
+            m=d*q-m;d=(D-m*m)//d;q=(a0+m)//d;h1,h0=h0,q*h0+h1;k1,k0=k0,q*k0+k1
+        out.append(f"{h0} {k0}");continue
     if f=='mcCrt':
         L=[(int(r),int(mm)) for r,mm in re.findall(r'Mod\((-?\d+),(\d+)\)',a)];out.append(crt(L));continue
     if f=='gcdext':

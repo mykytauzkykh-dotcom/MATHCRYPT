@@ -1,0 +1,185 @@
+{
+ "blocker": "B1",
+ "status": "UNRESOLVED",
+ "reason": "SymPy, cypari2, PARI/GP (gp) and SageMath cannot be installed or executed in the assistant's environment (PyPI, conda-forge and the PARI site are blocked; apt has no pari-gp). No external result exists.",
+ "date": "2026-11-29",
+ "inputs": {
+  "file": "external/inputs.json",
+  "sha256": "c6b77352d722fe5e7d81a0581b4c12388e79a32328188fb41c4debbc401171bb",
+  "cases": 2340,
+  "note": "the 1996 Phase 2/3 inputs are unchanged; 344 Phase 4 inputs (factor, primroots, primroots_n1, pell) appended"
+ },
+ "mathcrypt_outputs": {
+  "file": "external/mathcrypt_outputs.json",
+  "source": "release candidate 7.0.0-rc.1 (commit of this report)",
+  "note": "outputs for the 1996 old inputs are byte-identical to the Phase 3 file"
+ },
+ "attempts_in_this_environment": {
+  "sympy": {
+   "tool": "sympy",
+   "python": "3.13.18",
+   "platform": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
+   "prove_bits": 512,
+   "inputs_sha256": "c6b77352d722fe5e7d81a0581b4c12388e79a32328188fb41c4debbc401171bb",
+   "mathcrypt_outputs_sha256": "2a0d58c7cf66fd92dac08e3d9018ac8e5aaad90617eebeda567bc0d6cbfda67d",
+   "date_utc": "2026-11-29T15:45:32Z",
+   "available": false,
+   "reason": "ModuleNotFoundError: No module named 'sympy'"
+  },
+  "pari": {
+   "tool": "pari",
+   "python": "3.13.18",
+   "platform": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
+   "prove_bits": 512,
+   "inputs_sha256": "c6b77352d722fe5e7d81a0581b4c12388e79a32328188fb41c4debbc401171bb",
+   "mathcrypt_outputs_sha256": "2a0d58c7cf66fd92dac08e3d9018ac8e5aaad90617eebeda567bc0d6cbfda67d",
+   "date_utc": "2026-11-29T15:45:32Z",
+   "available": false,
+   "reason": "ModuleNotFoundError: No module named 'cypari2'"
+  },
+  "sage": {
+   "tool": "sage",
+   "python": "3.13.18",
+   "platform": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
+   "prove_bits": 512,
+   "inputs_sha256": "c6b77352d722fe5e7d81a0581b4c12388e79a32328188fb41c4debbc401171bb",
+   "mathcrypt_outputs_sha256": "2a0d58c7cf66fd92dac08e3d9018ac8e5aaad90617eebeda567bc0d6cbfda67d",
+   "date_utc": "2026-11-29T15:45:32Z",
+   "available": false,
+   "reason": "ModuleNotFoundError: No module named 'sage'"
+  },
+  "gp": {
+   "tool": "gp",
+   "python": "3.13.18",
+   "platform": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
+   "prove_bits": 512,
+   "inputs_sha256": "c6b77352d722fe5e7d81a0581b4c12388e79a32328188fb41c4debbc401171bb",
+   "mathcrypt_outputs_sha256": "2a0d58c7cf66fd92dac08e3d9018ac8e5aaad90617eebeda567bc0d6cbfda67d",
+   "date_utc": "2026-11-29T15:45:32Z",
+   "available": false,
+   "reason": "FileNotFoundError: gp executable not found (set GP_EXE or put gp on PATH)"
+  }
+ },
+ "plumbing_tests_not_external_evidence": {
+  "selftest_python_reference": {
+   "cases": 2340,
+   "disagreements": 0,
+   "per_function": {
+    "gcd": [
+     200,
+     0
+    ],
+    "xgcd": [
+     200,
+     0
+    ],
+    "modinv": [
+     200,
+     0
+    ],
+    "modpow": [
+     100,
+     0
+    ],
+    "isPrime": [
+     296,
+     0
+    ],
+    "jacobi": [
+     300,
+     0
+    ],
+    "phi": [
+     200,
+     0
+    ],
+    "carm": [
+     200,
+     0
+    ],
+    "isqrt": [
+     100,
+     0
+    ],
+    "crt": [
+     200,
+     0
+    ],
+    "factor": [
+     120,
+     0
+    ],
+    "primroots": [
+     93,
+     0
+    ],
+    "primroots_n1": [
+     1,
+     0
+    ],
+    "pell": [
+     130,
+     0
+    ]
+   },
+   "caveat": "Python references written by the same AI assistant; tests the harness, not MATHCRYPT against an independent system"
+  },
+  "mock_gp": {
+   "cases": 2340,
+   "disagreements": 0,
+   "files": "results/phase4/external/MOCK_gp_*",
+   "caveat": "a mock executable that evaluates the generated GP lines in Python; tests script generation and parsing only, NOT PARI"
+  }
+ },
+ "reference_adapter_defects_found_by_review": [
+  {
+   "phase": 3,
+   "adapter": "PARI (cypari2)",
+   "function": "carm",
+   "defect": "znstar(n)[1] is phi(n), not lambda(n)",
+   "fixed": true
+  },
+  {
+   "phase": 3,
+   "adapter": "gp executable",
+   "function": "all",
+   "defect": "backend documented but missing; then eager expression table crashed",
+   "fixed": true
+  },
+  {
+   "phase": 4,
+   "adapter": "SymPy",
+   "function": "xgcd",
+   "defect": "sympy.gcdex is the polynomial extended gcd (over QQ, gcd of nonzero integers is 1); replaced by sympy.igcdex",
+   "fixed": true
+  }
+ ],
+ "implementation_defects_found": [],
+ "operations": {
+  "covered": [
+   "gcd",
+   "extended gcd (gcd value + Bezout identity)",
+   "modular inverse (null vs exception)",
+   "modular power",
+   "primality (boolean; PARI/Sage prove up to 512 bits, BPSW above)",
+   "Jacobi/Kronecker",
+   "Euler phi",
+   "Carmichael lambda",
+   "integer square root",
+   "CRT (x mod lcm, or inconsistent)",
+   "factorisation (Phase 4)",
+   "primitive roots incl. existence, phi and the full root set via the tool's own multiplicative-order function (Phase 4)",
+   "primitive roots for n = 1 as a separate row (convention-dependent)",
+   "Pell fundamental solution x^2 - D y^2 = 1 (Phase 4)"
+  ],
+  "not_covered": [
+   "multiplicative order as a separate MATHCRYPT function (none is exported; orders are checked through the primitive-root sets)",
+   "continued fractions, Mobius, divisor functions (covered only by Phase 3 internal brute-force oracles)"
+  ],
+  "independence_notes": [
+   "Sage's Pell row uses PARI's quadunit through Sage and is NOT independent of PARI",
+   "Sage's other functions largely call PARI/FLINT internally; agreement of Sage and PARI is weak extra evidence"
+  ]
+ },
+ "how_to_resolve": "Author runs external/run_external_wsl.sh --sage (WSL) or external/run_external_windows.ps1 and returns the zip; every disagreement must be examined and classified as MATHCRYPT defect, adapter defect or convention difference before any claim is made."
+}

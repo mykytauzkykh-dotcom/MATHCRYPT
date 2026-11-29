@@ -40,7 +40,7 @@ the publication-safe history built in step 7 below.
 ## 3. Returning results from your computer
 * **External systems:** attach the zip printed at the end of the script, `MATHCRYPT_external_results_<date>.zip`.
 * **Lean:** zip `formal/lean/build_evidence/` and attach it.
-* **Check before sending:** the inputs checksum must be `a9ba0a6a…19cb` (the scripts check it). Lean's
+* **Check before sending:** the inputs checksum must be `c6b77352…71bb` (the scripts check it). Lean's
   `build_evidence/environment.txt` must report the exit status of `lake build`.
 
 Nothing returned will be reported until it has been read and checked against these hashes.

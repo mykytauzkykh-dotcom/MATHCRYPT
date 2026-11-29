@@ -8,7 +8,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 WITH_SAGE=0; [ "${1:-}" = "--sage" ] && WITH_SAGE=1
-EXPECT_INPUTS=a9ba0a6a87aa081f160c9cf00d08e3629e92c1cdc528ca50133b302e34c119cb
+EXPECT_INPUTS=c6b77352d722fe5e7d81a0581b4c12388e79a32328188fb41c4debbc401171bb
 got=$(sha256sum external/inputs.json | cut -d' ' -f1)
 [ "$got" = "$EXPECT_INPUTS" ] || { echo "inputs.json checksum mismatch ($got) - do not modify the inputs"; exit 1; }
 

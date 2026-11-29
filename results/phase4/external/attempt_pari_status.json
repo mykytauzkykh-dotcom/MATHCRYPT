@@ -1,0 +1,11 @@
+{
+ "tool": "pari",
+ "python": "3.13.18",
+ "platform": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
+ "prove_bits": 512,
+ "inputs_sha256": "c6b77352d722fe5e7d81a0581b4c12388e79a32328188fb41c4debbc401171bb",
+ "mathcrypt_outputs_sha256": "2a0d58c7cf66fd92dac08e3d9018ac8e5aaad90617eebeda567bc0d6cbfda67d",
+ "date_utc": "2026-11-29T15:45:32Z",
+ "available": false,
+ "reason": "ModuleNotFoundError: No module named 'cypari2'"
+}

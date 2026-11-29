@@ -14,7 +14,7 @@ param([string]$GpExe = "")
 $ErrorActionPreference = "Stop"
 Set-Location (Join-Path $PSScriptRoot "..")
 
-$expect = "a9ba0a6a87aa081f160c9cf00d08e3629e92c1cdc528ca50133b302e34c119cb"
+$expect = "c6b77352d722fe5e7d81a0581b4c12388e79a32328188fb41c4debbc401171bb"
 $got = (Get-FileHash external\inputs.json -Algorithm SHA256).Hash.ToLower()
 if ($got -ne $expect) { throw "inputs.json checksum mismatch ($got) - do not modify the inputs" }
 

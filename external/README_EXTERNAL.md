@@ -12,7 +12,7 @@
 | WSL 2 / Ubuntu, with SageMath | `bash external/run_external_wsl.sh --sage` (downloads 2–4 GB) | + SageMath (conda-forge) |
 | Windows PowerShell | `Set-ExecutionPolicy -Scope Process Bypass; .\external\run_external_windows.ps1` | SymPy, PARI/GP (Windows installer) |
 
-* **Inputs and outputs.** Both scripts check the SHA-256 of `external/inputs.json` (`a9ba0a6a…19cb`) and compare the
+* **Inputs and outputs.** Both scripts check the SHA-256 of `external/inputs.json` (`c6b77352…71bb`) and compare the
   external system with `external/mathcrypt_outputs.json`, which holds MATHCRYPT's outputs on exactly those inputs.
   Node.js is not needed.
 * **Result.** Each script ends with a zip file: `~/MATHCRYPT_external_results_<date>.zip` from WSL, or the same name
@@ -40,6 +40,12 @@
   * Above 512 bits, `ispseudoprime` / `is_pseudoprime` (BPSW) is used, and `prove_bits` is recorded.
   * SymPy `isprime` is BPSW-based for large n (no proof).
   * MATHCRYPT is deterministic below ψ₁₃ and "probable" above it.
+* **Phase 4 additions** (existing inputs unchanged):
+  * factorisation: the sorted (p, e) list; an incomplete MATHCRYPT result counts as a disagreement.
+  * primitive roots: existence, φ(n), and the complete root set recomputed with the tool's own multiplicative-order
+    function. n = 1 is a separate row because of conventions.
+  * Pell: the fundamental solution. The Sage row uses PARI and is not independent of it.
+* **Raw outputs:** every case is written to `<tool>_raw.jsonl`.
 * Correctness is compared before performance. The `ext_seconds` column times only the external system, so it is not
   a speed comparison with MATHCRYPT.
 
@@ -47,6 +53,8 @@
 * **Carmichael λ in PARI:** the Phase 2 adapter used `znstar(n)[1]`, which is φ(n). It now uses the largest cyclic
   factor `znstar(n).cyc[1]`.
 * **gp executable:** the backend, which Phase 2 documented but had not implemented, is added.
+* **SymPy xgcd (found in Phase 4):** `sympy.gcdex` is the polynomial extended gcd, which gives gcd 1 for
+  nonzero integers over ℚ. It was replaced by `sympy.igcdex`.
 * **Eager expression table:** the mock found that the gp backend built its expression table eagerly, which crashed
   on one-argument functions. Fixed.
 

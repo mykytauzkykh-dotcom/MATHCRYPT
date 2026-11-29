@@ -33,3 +33,22 @@ cat docs/research/phase4/PHASE4_PROGRESS.md      # last entry = last completed s
   * repository results checksums OK;
   * frozen Phase 1/2 data unchanged.
 * Remaining: steps 2–13.
+
+## Step 7 (S1) + step 8 regression + step 4 browsers in this environment (done) — commit 1d3ca08
+* **Fix.** `source/modules/m6.js` primRoots: for n = 1, roots = [0] (the trivial group (Z/1Z)^x = {[0]} is generated
+  by [0]); count stays 1. Version label set to 7.0.0-rc.1 (core.js, package.json). Rebuilt with
+  `python3 source/build.py`; site/index.html is byte-identical to offline/mathcrypt.html.
+* **Tests.** The strict-xfail test became a normal test. It fails on the Phase 3 m6.js and passes after the fix.
+  primRoots(1) was added to the field-check domain.
+* **Results:**
+  * pytest: 32 passed, 0 xfail;
+  * field checks: 33 867 cases OK;
+  * full differential: 2 126 334 cases, 0 failures, summary byte-identical to Phase 3;
+  * built-in suite: 257/257 in Chrome 153 and Chromium 158, online and offline, on both builds;
+  * UI smoke (tests/ui_smoke_phase4.js): 44/44 tabs, 0 page/console errors, 0 mobile overflow, CSV export exact,
+    in both engines × online/offline × desktop/mobile.
+  * Firefox, WebKit and Edge: NOT AVAILABLE. three.js (decorative) and the web font are not loaded (no internet).
+* **Note.** m6.js is listed in the Phase 2 freeze manifest (source_modules_under_test). The blinded experiment is
+  therefore reproducible from its historical commits (516d2e7/c4397d9), not from the rc.1 tree.
+* **Files:** results/phase4/{field_checks_rc1.txt, differential/, browser/}.
+* **Remaining:** B1 harness review/extension, B2 documentation, B4, B5, manuscript, release packages, audit.
