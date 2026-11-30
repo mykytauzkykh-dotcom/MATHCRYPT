@@ -27,6 +27,19 @@ Scientific modernisation following feedback from an external expert. **Not yet p
   complexity, SAC/BIC, AI-verification study, platform comparison, expert-feedback response, plain-language notes.
 * `paper/`: draft paper (Markdown + LaTeX).
 
+**Phase 4 — release verification (branch `research/v7.0-phase4`, 2026-11-29/30; release candidate 7.0.0-rc.1)**
+* **Fix:** `primRoots(1)` now reports the single primitive root 0 of the trivial group (ℤ/1ℤ)^×, consistent with
+  `count = 1` (`m6.js`; was `roots: []`). Version label set to 7.0.0-rc.1. See
+  `docs/research/phase4/BUGFIX_PRIMROOTS_REPORT.md`.
+* **External harness:** fixed the SymPy xgcd adapter (`sympy.gcdex` → `sympy.igcdex`); added factorisation,
+  primitive roots (including n = 1) and Pell; raw per-case outputs. External tools were still not run (no network).
+* **Browser tests:** UI smoke test (`tests/ui_smoke_phase4.js`) of all 44 tabs online and offline, at desktop and
+  phone widths, in Chromium-based engines; Firefox, WebKit, Edge and Safari not available.
+* **Zenodo:** the 6.0.0 record was verified; final 7.0.0 metadata prepared (`release/v7.0.0/ZENODO_METADATA_FINAL.*`).
+* **Public history:** publication-safe history rebuilt including Phase 4; secret/e-mail/path scanner added
+  (`scripts/scan_public_secrets.py`).
+* Manuscript v0.4; release, Zenodo and journal-submission preparation documents. Nothing published.
+
 **Phase 3 — validation and publication preparation (branch `research/v7.0-phase3`, 2026-11-28; no change to the app's code)**
 * Output-field regression checks (`verification/phase3/field_checks.py`, pytest): `factorBig.probable`, CRT `coprime`/`cp`
   and step texts, Pell `periodLen` and step values, μ, τ, σ, Legendre, primitive roots, continued fractions,

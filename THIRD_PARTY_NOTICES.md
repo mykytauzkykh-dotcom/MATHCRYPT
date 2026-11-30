@@ -1,6 +1,6 @@
 # Third-party notices
 
-MATHCRYPT 6.0.0 — original code © 2026 Mykyta Uzkykh (MIT, see `LICENSE`); original documentation © 2026 Mykyta Uzkykh (CC BY 4.0, see `LICENSE-DOCS.md`).
+MATHCRYPT 7.0.0 (release candidate 7.0.0-rc.1; first written for 6.0.0) — original code © 2026 Mykyta Uzkykh (MIT, see `LICENSE`); original documentation © 2026 Mykyta Uzkykh (CC BY 4.0, see `LICENSE-DOCS.md`).
 
 The components below are **not** authored by Mykyta Uzkykh. They keep their own licenses and copyright holders; nothing in `LICENSE` or `LICENSE-DOCS.md` relicenses them.
 
@@ -32,6 +32,17 @@ Used only to build and test the program; none of their code is contained in `sit
 | SciPy, NumPy | `tests/refs/*.py` computed reference values; only the resulting numbers are embedded in the tests; v7 research scripts (`experiments/`, `scripts/`, `verification/`) | BSD-3-Clause |
 | Matplotlib | figures in `figures/` (v7 research scripts) | Matplotlib License (PSF-based, BSD-compatible) |
 | pytest | `tests/python/` | MIT |
+
+## 3a. Optional verification tools used only by scripts in `external/` and `formal/` (not distributed, not required to run MATHCRYPT)
+
+These are installed by the user's own run of `external/run_external_*.{sh,ps1}` or `formal/lean/check_lean.{sh,ps1}`. No code of theirs is contained in this archive.
+
+| Tool | Purpose | License |
+|---|---|---|
+| SymPy | external reference results (`external/compare_external.py`) | BSD-3-Clause (see https://github.com/sympy/sympy) |
+| PARI/GP, cypari2 | external reference results | GPL family — see https://pari.math.u-bordeaux.fr and https://github.com/sagemath/cypari2 |
+| SageMath | external reference results | GPL family — see https://www.sagemath.org |
+| Lean 4, Mathlib | machine-checking of the models in `formal/lean/` | Apache-2.0 (see https://github.com/leanprover/lean4 and https://github.com/leanprover-community/mathlib4) |
 
 ## 4. External services and links
 

@@ -27,12 +27,16 @@ automated self-tests and reproducible experiments. The interface is available in
 > independently audited or certified.
 
 > [!IMPORTANT]
-> **Research branch `research/v7.0` (not yet released).** An audit of 6.0.0 found that its Miller–Rabin test used
+> **Release candidate 7.0.0-rc.1 (not yet released).** An audit of 6.0.0 found that its Miller–Rabin test used
 > 12 prime bases (2…37) while claiming the deterministic bound of 13 bases (n < 3.3·10²⁴); the composite
-> ψ₁₂ = 318 665 857 834 031 151 167 461 was reported prime. This and four smaller defects are fixed on this branch
-> and documented in [`docs/research/MATHEMATICAL_ISSUES.md`](docs/research/MATHEMATICAL_ISSUES.md). The 248 built-in
-> tests passed on the defective code; see [`docs/research/`](docs/research/) for the independent verification,
-> the verification-strategy study, complexity and SAC/BIC experiments, and [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md).
+> ψ₁₂ = 318 665 857 834 031 151 167 461 was reported prime. This and five smaller defects (including `primRoots(1)`)
+> are fixed and documented in [`docs/research/MATHEMATICAL_ISSUES.md`](docs/research/MATHEMATICAL_ISSUES.md) and
+> [`docs/research/phase4/BUGFIX_PRIMROOTS_REPORT.md`](docs/research/phase4/BUGFIX_PRIMROOTS_REPORT.md). The 248
+> built-in tests of 6.0.0 passed on the defective code. See [`docs/research/`](docs/research/) for verification
+> against implementation-independent oracles (written by the same AI assistant), the verification-strategy study,
+> complexity and SAC/BIC experiments, and [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md). Comparison with SymPy,
+> PARI/GP and SageMath and machine-checking of the Lean 4 proofs are **not yet done**; see
+> [`docs/research/phase4/REMAINING_BLOCKERS.md`](docs/research/phase4/REMAINING_BLOCKERS.md).
 > The DOI below describes the published 6.0.0; v7.0.0 will receive its own version DOI only when it is published.
 
 ## Contents

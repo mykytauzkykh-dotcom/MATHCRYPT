@@ -1,7 +1,7 @@
 # Phase 4 progress log (final verification and release preparation)
 
 Branch `research/v7.0-phase4`, created from `research/v7.0-phase3` (e0e2a4a). Earlier research branches are not
-modified. Deliverables are collected outside the repository in `<workspace>/p4out` and listed in `SHA256SUMS_FINAL.txt`.
+modified. Deliverables are collected outside the repository (in the session's deliverables folder) and listed in `SHA256SUMS_FINAL.txt`.
 
 ## Resume instructions (always valid)
 ```sh
@@ -71,3 +71,13 @@ cat docs/research/phase4/PHASE4_PROGRESS.md      # last entry = last completed s
   * external/results/selftest_raw.jsonl
   * results/phase4/external/MOCK_gp_*
 * Blocker: B1 needs the author's run.
+
+## Steps 3, 4, 6 — B2 / B3 / B5 — commit b6ec3e6
+* **B2 (UNRESOLVED).** `check_lean.sh` was attempted and failed with curl 403 before `lake build`. The real log is
+  in results/phase4/lean/. No sorry, admit or axiom. Theorem statements are listed verbatim. Docs:
+  LEAN_VERIFICATION_FINAL.md, AXIOM_REPORT.md (expected axioms, not observed).
+* **B3 (PARTIAL).** Chromium-based engines only; Firefox, WebKit, Edge, Safari and real online use untested.
+  CROSS_BROWSER_VERIFICATION.md; results/phase4/browser/browser_results.json.
+* **B5 (RESOLVED).** The Zenodo page and the DataCite API were fetched and reference [1] matches. Discrepancy: the
+  6.0.0 record has no ORCID. A supervisor contributor exists in 6.0.0 → author decision.
+  release/v7.0.0/ZENODO_METADATA_FINAL.{md,json}.

@@ -2,7 +2,7 @@
 """Phase 3, task 7 — redaction step used by make_public_history.sh inside `git filter-branch --tree-filter`.
 Usage: python3 redact_tree.py <patterns-file>   (run in the root of a checked-out tree)
 Deletes private/ and docs/research/LETTER_TO_PROF_*.md; replaces every name pattern (with an adjacent title, first
-name and inflection) in text files by a neutral placeholder. The patterns file is NOT part of the public tree."""
+name and inflection) in text files by a neutral placeholder, and replaces the assistant's workspace paths. The patterns file is NOT part of the public tree."""
 import glob
 import os
 import re
@@ -34,5 +34,7 @@ for dp, dn, fn in os.walk("."):
             continue
         t = RL.sub("[external expert]", s) if RL else s
         t = RC.sub("[зовнішній експерт]", t) if RC else t
+        # Phase 4: never publish the assistant's workspace paths
+        t = t.replace("<repository root>", "<repository root>").replace("<workspace>/", "<workspace>/")
         if t != s:
             open(p, "w", encoding="utf-8").write(t)
