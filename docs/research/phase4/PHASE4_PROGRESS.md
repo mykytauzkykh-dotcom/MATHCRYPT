@@ -81,3 +81,28 @@ cat docs/research/phase4/PHASE4_PROGRESS.md      # last entry = last completed s
 * **B5 (RESOLVED).** The Zenodo page and the DataCite API were fetched and reference [1] matches. Discrepancy: the
   6.0.0 record has no ORCID. A supervisor contributor exists in 6.0.0 → author decision.
   release/v7.0.0/ZENODO_METADATA_FINAL.{md,json}.
+
+## Steps 5 (B4 preparation), 8–13 — documents (done)
+* **Secret scan.** `scripts/scan_public_secrets.py` reviewed all hits:
+  * three false positives (Diffie–Hellman UI text) and one code fragment;
+  * one workspace path → redactor extended and the progress log changed to relative paths;
+  * commit e-mail identities → author decision.
+* **Manuscript v0.4:** targeted edits to the phases table, the abstract, §12–§15, limitations, reproducibility
+  (Phase 4 regression table), availability, the reference note and the AI disclosure. PDF (17 pp.) and DOCX built.
+* **Release documents:**
+  * README / README_UK / THIRD_PARTY_NOTICES / CHANGELOG;
+  * GITHUB_RELEASE_NOTES_v7.0.0.md, GITHUB_RELEASE_INSTRUCTIONS.md;
+  * ZENODO_DESCRIPTION.md, ZENODO_UPLOAD_INSTRUCTIONS.md, ZENODO_METADATA_FINAL.*.
+* **SoftwareX:** checklist, cover letter, highlights and file inventory. The Guide for Authors was not retrievable,
+  so its items are marked [verify].
+* **Regression:**
+  * pytest 32/32 re-run on the final documentation commit;
+  * 16/16 metadata checks;
+  * frozen data unchanged;
+  * FINAL_REGRESSION_REPORT.md, FINAL_TEST_RESULTS.json, REGRESSION_COMPARISON.csv.
+* **Audit:** PHASE4_FINAL_AUDIT_REPORT.md, PUBLICATION_READINESS_FINAL.md, REMAINING_BLOCKERS.md.
+* **Remaining:**
+  * build the release-candidate archives (`git archive`);
+  * rebuild and verify the public history from the final commit;
+  * write PUBLIC_HISTORY_FINAL_VERIFICATION.md and SHA256SUMS_FINAL.txt (deliverables folder only, because they
+    describe the final commit).

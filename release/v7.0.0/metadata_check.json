@@ -22,12 +22,12 @@
  {
   "rule": "R2 app label == package.json",
   "pass": true,
-  "detail": "7.0.0-dev / 7.0.0-dev"
+  "detail": "7.0.0-rc.1 / 7.0.0-rc.1"
  },
  {
   "rule": "R2 not a bare 7.0.0 before deposit",
   "pass": true,
-  "detail": "7.0.0-dev"
+  "detail": "7.0.0-rc.1"
  },
  {
   "rule": "R3 titles agree",

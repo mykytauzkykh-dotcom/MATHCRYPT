@@ -1,0 +1,18 @@
+check,phase3_historical,phase4_rc1,same_or_changed,explanation
+pytest,"31 passed, 1 xfail","32 passed, 0 xfail",changed (expected),S1 fixed: the strict-xfail test became a normal passing test
+output_field_checks_cases,33866,33867,changed (expected),primRoots domain now includes n = 1
+output_field_checks_failures,0,0,same,
+differential_cases,2126334,2126334,same,
+differential_failures,0,0,same,summary CSV byte-identical (cmp) to Phase 3
+builtin_suite_chrome153_online,257/257,257/257,same,both builds
+builtin_suite_chrome153_offline,257/257,257/257,same,both builds
+builtin_suite_chromium158_online,257/257,257/257,same,both builds
+builtin_suite_chromium158_offline,257/257,257/257,same,both builds
+ui_smoke_tabs_without_errors,not run,44/44 in 16 configurations,new,2 engines x online/offline x desktop/mobile x 2 builds
+ui_smoke_csv_export,not run,exact,new,
+release_metadata_checks,16/16 PASS,16/16 PASS,same,version label 7.0.0-rc.1 (R2)
+frozen_phase1_phase2_data,unchanged,unchanged,same,git diff e0e2a4a..HEAD -- results/verification results/phase2 is empty
+phase3_results,unchanged,unchanged,same,Phase 4 results written only to results/phase4/
+external_selftest_cases,1996 (0 disagree),2340 (0 disagree),changed (expected),344 inputs added; plumbing test only
+firefox_webkit_edge_safari,not available,not available,same,no network / no device
+lean_build,not run,not run (curl 403),same,

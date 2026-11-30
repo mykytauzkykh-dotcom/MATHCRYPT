@@ -1,0 +1,14 @@
+# Remaining blockers — MATHCRYPT 7.0.0-rc.1 (30 Nov 2026)
+
+| ID | Blocker | Status | What resolves it | Who | Effort |
+|---|---|---|---|---|---|
+| B1 | External verification against SymPy, PARI/GP and SageMath | **UNRESOLVED** — the scripts are ready and reviewed (one more adapter defect fixed); nothing has been executed | `bash external/run_external_wsl.sh --sage` (WSL) or `external/run_external_windows.ps1`; return the zip; every disagreement is then classified | author, then analysis | 1–2 h |
+| B2 | Lean 4 machine-checking | **UNRESOLVED** — the Phase 4 attempt failed at the toolchain download (HTTP 403); no `sorry`, `admit` or axioms in the sources | `bash formal/lean/check_lean.sh` (or `.ps1`); return `build_evidence/`. A failing proof is repaired, never bypassed | author, then repair if needed | 1 h + |
+| B3 | Cross-browser and real online operation | **PARTIALLY RESOLVED** — Chrome 153 and Chromium 158: 257/257 and the UI smoke test, online without internet and offline; Firefox, WebKit, Edge, Safari and real online use untested | `npx playwright install firefox webkit` and both browser scripts; `M5.runTests()` in Safari; one session with internet access | author | 30–60 min |
+| B4 | Publication-safe history | **RESOLVED** — final public bundle verified (see `PUBLIC_HISTORY_FINAL_VERIFICATION.md`) | — (decision pending: whether to normalise the commit e-mail of the post-6.0.0 commits) | author decision | 5 min |
+| B5 | Zenodo reference verification | **RESOLVED** — the record page and DataCite agree with reference [1] | — (decisions pending: supervisor contributor, portfolio link, funding) | author decision | 5 min |
+| S1 | `primRoots(1)` defect | **RESOLVED** — fixed, tested, full regression passed | — | — | — |
+| S2 | Second rater for equivalent mutants | **UNRESOLVED** (recommendation) | a second person classifies the 29 blinded and 23 Phase 1 survivors, blind to the first classification | another person | 2–4 h |
+| S3 | Public, time-stamped registration of blinded protocols | **NOT APPLICABLE to the completed experiment** — it cannot be registered retroactively; it applies to future experiments only | register before any new blinded experiment | — | — |
+| S4 | Field checks and `lucas_p2` in default CI | **PARTIALLY RESOLVED** — both are part of `pytest tests/python`, which CI runs. The field test needs Node.js; GitHub's ubuntu runners normally provide it, but CI has **not been run** on this branch | push the reviewed branch and confirm that the CI log shows the field test passing (not skipped) | author | 5 min |
+| J1 | Journal manuscript format | **UNRESOLVED** — v0.4 has ≈ 5 600 words and is not in the SoftwareX OSP template (OSP limit 3000 words) | rewrite as an OSP in the official template, or choose a venue for the full case study | author | days |

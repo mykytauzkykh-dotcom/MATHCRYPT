@@ -1,0 +1,60 @@
+{
+ "release_candidate": "7.0.0-rc.1",
+ "commit_tested": "1d3ca08 (application), 8857e3a (repository)",
+ "date": "2026-11-29/30",
+ "pytest": {
+  "passed": 32,
+  "failed": 0,
+  "xfail": 0
+ },
+ "output_field_checks": {
+  "cases": 33867,
+  "failures": 0
+ },
+ "differential": {
+  "cases": 2126334,
+  "failures": 0,
+  "summary_identical_to_phase3": true
+ },
+ "builtin_suite": {
+  "chrome_153": {
+   "online": "257/257",
+   "offline": "257/257"
+  },
+  "chromium_158": {
+   "online": "257/257",
+   "offline": "257/257"
+  },
+  "builds": [
+   "site/index.html",
+   "offline/mathcrypt.html"
+  ]
+ },
+ "ui_smoke": {
+  "tabs": 44,
+  "configurations": 16,
+  "page_or_console_errors": 0,
+  "mobile_overflow_tabs": 0,
+  "csv_export_exact": true
+ },
+ "release_metadata_checks": "16/16 PASS",
+ "external_harness_selftest": {
+  "cases": 2340,
+  "disagreements": 0,
+  "note": "plumbing only, not external evidence"
+ },
+ "not_executed": [
+  "SymPy/PARI/SageMath comparison",
+  "Lean lake build",
+  "Firefox",
+  "WebKit",
+  "Edge",
+  "Safari",
+  "online operation with internet"
+ ],
+ "frozen_data_unchanged": [
+  "results/verification",
+  "results/phase2",
+  "results/phase3"
+ ]
+}
