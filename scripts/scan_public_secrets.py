@@ -15,6 +15,10 @@ ALLOW = {  # reviewed 29 Nov 2026: not secrets
     ("email", b"m@m.conj"),                                   # tests/refs/ref_q.py: Python attribute access, not an address
     ("credential_assignment", b"secret: ')+(DHS.ok?T("),     # crypto.js / built HTML: Diffie-Hellman UI text "same secret: yes/no"
 }
+# Reviewed hits allowed ONLY in one specific path (kind, path, token prefix)
+ALLOW_IN_PATH = {
+    ("home_path", "scripts/scan_public_secrets.py", b"/r" b"oot/"),   # regex text in an earlier version of this scanner (commit 61c59aa), not a path
+}
 
 
 def main():
@@ -33,7 +37,8 @@ def main():
     bad = 0
     for k, s in sorted(hits.items()):
         for path, tok in sorted(s):
-            ok = any(k == ak and tok.startswith(at) for ak, at in ALLOW)
+            ok = any(k == ak and tok.startswith(at) for ak, at in ALLOW) or \
+                any(k == ak and path == ap and tok.startswith(at) for ak, ap, at in ALLOW_IN_PATH)
             bad += not ok
             print(("allowed " if ok else "FINDING ") + k, path, tok.decode(errors="replace"))
     # identities in commit metadata
