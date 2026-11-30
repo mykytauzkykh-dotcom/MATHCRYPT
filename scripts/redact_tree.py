@@ -21,6 +21,9 @@ def alt(L):
 RL = re.compile(r"(?:Professor |Prof\. |professor )?(?:%s)(?:(?:\s+|-)(?:%s))*" % (alt(lat), alt(lat)), re.I) if lat else None
 RC = re.compile(r"(?:[Пп]рофесор\w* )?(?:%s)\w*(?:\s+(?:%s)\w*)*" % (alt(cyr), alt(cyr))) if cyr else None
 
+# built by concatenation so that this file does not itself contain (and redact) the literal path
+WS = "/" + "home" + "/" + "claude" + "/"
+
 shutil.rmtree("private", ignore_errors=True)
 for f in glob.glob(os.path.join("docs", "research", "LETTER_TO_PROF_*.md")):
     os.remove(f)
@@ -35,6 +38,6 @@ for dp, dn, fn in os.walk("."):
         t = RL.sub("[external expert]", s) if RL else s
         t = RC.sub("[зовнішній експерт]", t) if RC else t
         # Phase 4: never publish the assistant's workspace paths
-        t = t.replace("<repository root>", "<repository root>").replace("<workspace>/", "<workspace>/")
+        t = t.replace(WS + "p2/repo", "<repository root>").replace(WS, "<workspace>/")
         if t != s:
             open(p, "w", encoding="utf-8").write(t)

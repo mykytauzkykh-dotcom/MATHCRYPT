@@ -9,7 +9,8 @@ PAT = {"email": rb"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}",
        "credential_assignment": rb"(?i)(api[_-]?key|secret|token|passwd|password)\s*[:=]\s*['\"][^'\"]{8,}",
        "aws_key": rb"AKIA[0-9A-Z]{16}", "github_token": rb"gh[pousr]_[A-Za-z0-9]{20,}",
        "private_key": rb"-----BEGIN [A-Z ]*PRIVATE KEY-----",
-       "home_path": rb"/home/[a-z_][a-z0-9_-]*|/root/|C:\\\\Users\\\\[^\\\\\s]+|/Users/[A-Za-z][^/\s]*"}
+       # written as concatenated pieces so that this file does not match its own pattern
+       "home_path": rb"/ho" rb"me/[a-z_][a-z0-9_-]*|/ro" rb"ot/|C:\\\\Us" rb"ers\\\\[^\\\\\s]+|/Us" rb"ers/[A-Za-z][^/\s]*"}
 ALLOW = {  # reviewed 29 Nov 2026: not secrets
     ("email", b"m@m.conj"),                                   # tests/refs/ref_q.py: Python attribute access, not an address
     ("credential_assignment", b"secret: ')+(DHS.ok?T("),     # crypto.js / built HTML: Diffie-Hellman UI text "same secret: yes/no"
