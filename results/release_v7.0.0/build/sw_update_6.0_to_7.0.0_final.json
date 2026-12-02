@@ -1,0 +1,40 @@
+{
+ "oldDir": "<workspace>/p5/sw/v6",
+ "newDir": "<workspace>/p5/sw/v7",
+ "before": {
+  "header": " MATHCRYPT 6.0 Advanced Mathematical & Cryptographic Research PlatformExplore Mathematics. Discover Patterns. Advance Science. DOI10.5281/zenodo.24540765Cite this software",
+  "controlled": true,
+  "caches": [
+   "mathcrypt-6.0-zenodo"
+  ]
+ },
+ "servedBeforeUpdateCheck": " MATHCRYPT 6.0 Advanced Mathematical & Cryptographic Research PlatformExplore Mathematics. Discover Patterns. Advance Science. DOI10.5281/zenodo.24540765Cite this software",
+ "after": [
+  {
+   "reload": 1,
+   "header": " MATHCRYPT 7.0 Advanced Mathematical & Cryptographic Research Platform · version 7.0.0Explore Mathematics. Discover Patterns. Advance Science. DOI10.5281/zenodo.24540764Cite this software",
+   "caches": [
+    "mathcrypt-7.0.0"
+   ]
+  },
+  {
+   "reload": 2,
+   "header": " MATHCRYPT 7.0 Advanced Mathematical & Cryptographic Research Platform · version 7.0.0Explore Mathematics. Discover Patterns. Advance Science. DOI10.5281/zenodo.24540764Cite this software",
+   "caches": [
+    "mathcrypt-7.0.0"
+   ]
+  },
+  {
+   "reload": 3,
+   "header": " MATHCRYPT 7.0 Advanced Mathematical & Cryptographic Research Platform · version 7.0.0Explore Mathematics. Discover Patterns. Advance Science. DOI10.5281/zenodo.24540764Cite this software",
+   "caches": [
+    "mathcrypt-7.0.0"
+   ]
+  }
+ ],
+ "newVersionShownAfterReloads": [
+  true,
+  true,
+  true
+ ]
+}

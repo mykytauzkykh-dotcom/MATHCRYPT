@@ -14,6 +14,7 @@ No mathematical function was changed. Differential testing (20 properties, 2 126
 | R-5 | Source archive built from an earlier commit | rebuilt from the final release commit | `SHA256SUMS_FINAL.txt` |
 | R-7 | Hosted (Netlify) version serves 6.0 | **not deployable from here**; Netlify package + instructions prepared | `RELEASE_PUBLICATION_INSTRUCTIONS.md` |
 | R-9 | Ukrainian text in the English interface | see B | `results/release_v7.0.0/i18n/` |
+| R-11 (new) | **Online/offline inconsistency:** `site/sw.js` (cache-first service worker) was unchanged since 6.0 (cache `mathcrypt-6.0-zenodo`). A browser that had installed it would keep serving the cached 6.0 page even after 7.0.0 is deployed, because a byte-identical worker is never replaced | cache name `mathcrypt-7.0.0` (worker is replaced and deletes the old cache); manifest name 7.0 | `tests/release/sw_update_check.js`: with the rc.1 `sw.js` the page stays 6.0 after the update check; with the 7.0.0 `sw.js` it shows 7.0.0 (`results/release_v7.0.0/build/sw_update_*.json`). Until the browser performs its update check (it may delay it, at the latest 24 h) a returning visitor can still see 6.0 once |
 | R-10 | Pell solution table clipped the y-column | CSS: numbers wrap inside the table (`#pltb`) | release check "Pell table fits the section" |
 
 ## B. English-interface defects found in this stage (new) and fixed

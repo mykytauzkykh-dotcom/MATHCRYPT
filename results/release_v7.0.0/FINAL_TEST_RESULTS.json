@@ -1,6 +1,6 @@
 {
  "version": "7.0.0",
- "commit_tested": "5ba0480968cb25b7d73e669b70e2ff9024abfb47",
+ "commit_tested": "8f48ca6044202a0c85caae10fb8b243af3d920da",
  "app_sha256": "8eff75c71c7b4252186900c386aa9350541eef33c473f406ebe85f6ce243be21",
  "checks": {
   "differential": {
@@ -390,6 +390,22 @@
   "build_reproducibility": {
    "status": "PASS",
    "source": "results/release_v7.0.0/build/build_reproducibility.txt"
+  },
+  "service_worker_update_6.0_to_7.0.0": {
+   "status": "PASS",
+   "new_version_shown": {
+    "7.0.0_final": [
+     true,
+     true,
+     true
+    ],
+    "7.0.0-app_with_rc1_sw": [
+     false,
+     false,
+     false
+    ]
+   },
+   "note": "localhost http server; update check triggered explicitly (registration.update())"
   },
   "i18n_english_scan_44_tabs": {
    "tabs_with_cyrillic": [

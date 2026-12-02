@@ -41,6 +41,9 @@ for f in sorted(glob.glob(f'{H}/regressions/release_checks_*.json')):
 C["release_checks_browser"] = {"covers": "displayed version, English-mode regressions, Pell table, i18n (uk+en), M-5, built-in suite in uk and en, CSV bytes, project JSON round trip", "runs": rc}
 b = open(f'{H}/build/build_reproducibility.txt').read()
 C["build_reproducibility"] = {"status": "PASS" if 'RESULT: byte-identical' in b and 'changes files: 0' in b else "FAIL", "source": rel(f'{H}/build/build_reproducibility.txt')}
+sw = {k: json.load(open(f'{H}/build/sw_update_6.0_to_{k}.json'))['newVersionShownAfterReloads'] for k in ('7.0.0_final', '7.0.0-app_with_rc1_sw')}
+C["service_worker_update_6.0_to_7.0.0"] = {"status": "PASS" if all(sw['7.0.0_final']) and not any(sw['7.0.0-app_with_rc1_sw']) else "FAIL",
+    "new_version_shown": sw, "note": "localhost http server; update check triggered explicitly (registration.update())"}
 i = json.load(open(f'{H}/i18n/i18n_scan_en_v7.0.0.json'))
 left = {k: (v['open'] + v['afterRun']) for k, v in i.items() if not v.get('timeout') and (v['open'] + v['afterRun'])}
 C["i18n_english_scan_44_tabs"] = {"tabs_with_cyrillic": sorted(left), "timeouts": [k for k, v in i.items() if v.get('timeout')],
