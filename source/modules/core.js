@@ -1,6 +1,6 @@
 /* ===== MATHCRYPT 5.0 — ядро: i18n, BigInt-математика, графіки, архів, вкладки ===== */
 (()=>{'use strict';
-const M5=window.M5={ver:'7.0.0-rc.1',mods:{},rerun:{}};
+const M5=window.M5={ver:'7.0.0',mods:{},rerun:{}};
 const q=s=>document.querySelector(s),qa=s=>[...document.querySelectorAll(s)];
 M5.q=q;M5.qa=qa;
 /* ---------- i18n ---------- */

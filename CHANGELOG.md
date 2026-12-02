@@ -2,8 +2,21 @@
 
 All notable changes to this project are documented here. Versions follow the Zenodo releases.
 
-## 7.0.0 — unreleased (research branch `research/v7.0`, 2026-11-28)
-Scientific modernisation following feedback from an external expert. **Not yet published**; no DOI yet.
+## 7.0.0 — release prepared 2026-12-02 (branch `release/v7.0.0-final`); release date and version DOI: PENDING
+Scientific modernisation following feedback from an external expert. **Not yet published** at the time of writing;
+the version DOI will be assigned by Zenodo on deposit (concept DOI for all versions: 10.5281/zenodo.24540764).
+
+**Release engineering (2026-12-02; no change to any mathematical function)**
+* Version set to `7.0.0` (`core.js`, `package.json`); the page header now shows "version 7.0.0" (was
+  "research build 7.0.0-dev", inconsistent with the internal `7.0.0-rc.1`).
+* Citation metadata (`CITATION.cff`, `source/build.py`, `m9j.js` ZEN, publication-centre defaults in `m8b.js`) now
+  describe 7.0.0 and cite the concept DOI until the version DOI exists; the 6.0.0 version DOI is kept as the previous
+  release. User-visible "MATHCRYPT 6.0" labels (About, footer, Zenodo panels) updated. The three built-in tests that
+  check these metadata were updated to the 7.0.0 values (the suite still has 257 tests).
+* Pell equation tab: very large solutions no longer push the y-column out of view (CSS only).
+* English interface: Ukrainian strings shown in English mode were translated (see
+  `docs/research/release/I18N_FIXES.md`).
+* README / README_UK updated for 7.0.0; source archive rebuilt from the final commit.
 
 **Mathematical corrections** (details: `docs/research/MATHEMATICAL_ISSUES.md`)
 * **Critical:** Miller–Rabin used 12 prime bases (2…37) but claimed the 13-base deterministic bound (< 3.3·10²⁴); ψ₁₂ was

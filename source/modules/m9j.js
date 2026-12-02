@@ -1,22 +1,23 @@
-/* ===== MATHCRYPT 6.0: DOI наукового програмного забезпечення (Zenodo), DOI-бейдж, вкладка «Про програму», «Cite this software» ===== */
+/* ===== MATHCRYPT 7.0 (since 6.0): DOI наукового програмного забезпечення (Zenodo), DOI-бейдж, вкладка «Про програму», «Cite this software» ===== */
 (()=>{'use strict';
 const M5=window.M5;const{q,qa,T,esc,I}=M5;
 
 /* Єдине джерело метаданних публікації. Щоб змінити автора/назву — правте лише цей об’єкт
    (і CITATION.cff / README у корені проєкту). */
 const ZEN=Object.freeze({
- title:'MATHCRYPT 6.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography',
+ title:'MATHCRYPT 7.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography',
  authors:Object.freeze([Object.freeze({family:'Uzkykh',given:'Mykyta',orcid:''})]), // ORCID — необов’язкове поле; показується лише якщо заповнене
- version:'6.0.0',
+ version:'7.0.0',
  year:'2026',
  publisher:'Zenodo',
  type:'Software',
- doi:'10.5281/zenodo.24540765',
- url:'https://doi.org/10.5281/zenodo.24540765',
- record:'24540765',
+ doi:'10.5281/zenodo.24540764',
+ url:'https://doi.org/10.5281/zenodo.24540764',
+ record:'24540764',
  platform:'https://quiet-haupia-3167e1.netlify.app',
  kind:'DOI наукового програмного забезпечення',
  kindEn:'DOI of the scientific software',
+ versionDoi:'PENDING', // v7.0.0: DOI of this exact version is assigned by Zenodo on deposit; until then the concept DOI (all versions) is cited
  date:''              // дата публікації — необов’язкове поле; показується лише якщо заповнене
 });
 M5.ZENODO=ZEN;
@@ -60,7 +61,7 @@ M5.doiBadge=badge;
 function openCite(){let d=q('#citedlg');
  if(!d){d=document.createElement('div');d.id='citedlg';
   d.innerHTML=I('<div class="dlg" role="dialog" aria-modal="true" aria-labelledby="cdt"><h2 id="cdt">Cite this software</h2>'+
-  '<p class="mut">⟦Бібліографічне посилання на MATHCRYPT 6.0 (Zenodo). Оберіть формат і натисніть «Копіювати».|Bibliographic reference to MATHCRYPT 6.0 (Zenodo). Choose a format and press “Copy”.⟧</p>'+
+  '<p class="mut">⟦Бібліографічне посилання на MATHCRYPT 7.0 (Zenodo). Оберіть формат і натисніть «Копіювати».|Bibliographic reference to MATHCRYPT 7.0 (Zenodo). Choose a format and press “Copy”.⟧</p>'+
   '<div class="cdbadge"></div>'+
   FMT.map(f=>'<div class="cfmt"><div class="cfh"><b>'+f[1]+'</b><button class="b sm m" type="button" data-cc="'+f[0]+'">⟦Копіювати|Copy⟧</button></div><pre class="cpre" id="cp_'+f[0]+'" tabindex="0"></pre></div>').join('')+
   '<div class="row"><button class="b" type="button" id="cdbib">⟦Завантажити .bib|Download .bib⟧</button><a class="b" id="cdopen" target="_blank" rel="noopener noreferrer">⟦Відкрити на Zenodo|Open on Zenodo⟧</a><button class="b" type="button" id="cdx">⟦Закрити|Close⟧</button></div>'+
@@ -77,7 +78,7 @@ M5.openCite=openCite;M5.closeCite=closeCite;
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-cite]');if(b){e.preventDefault();openCite()}});
 
 /* ---------- блок публікації (повторно використовується) ---------- */
-const pubBlock=(id,heading)=>'<div class="zpub" id="'+id+'">'+(heading?'<h3>⟦MATHCRYPT 6.0 на Zenodo|MATHCRYPT 6.0 on Zenodo⟧</h3>':'')+
+const pubBlock=(id,heading)=>'<div class="zpub" id="'+id+'">'+(heading?'<h3>⟦MATHCRYPT на Zenodo|MATHCRYPT on Zenodo⟧</h3>':'')+
  '<div class="zrow">'+badge()+citeBtn()+'</div>'+
  '<p class="ztitle">'+esc(ZEN.title)+'</p>'+'<p class="zmeta"><span>⟦DOI наукового програмного забезпечення|DOI of the scientific software⟧</span>: <a href="'+ZEN.url+'" target="_blank" rel="noopener noreferrer">'+ZEN.doi+'</a><br><span>⟦Адреса DOI|DOI URL⟧</span>: <a href="'+ZEN.url+'" target="_blank" rel="noopener noreferrer">'+ZEN.url+'</a><br><span>⟦Онлайн-платформа|Online platform⟧</span>: <a href="'+ZEN.platform+'" target="_blank" rel="noopener noreferrer">'+ZEN.platform+'</a></p>'+'</div>';
 
@@ -88,10 +89,10 @@ const pubBlock=(id,heading)=>'<div class="zpub" id="'+id+'">'+(heading?'<h3>⟦M
 {const s=q('#t-dash');if(s){const w=document.createElement('div');w.innerHTML=I(pubBlock('zdash',true));const h2=s.querySelector('h2');(h2&&h2.nextElementSibling?h2.nextElementSibling:h2).after(w.firstChild)}}
 
 /* 3) Центр публікацій */
-{const s=q('#t-pub');if(s){const w=document.createElement('div');w.innerHTML=I('<div class="zpub" id="zpubc"><h2>⟦MATHCRYPT 6.0 на Zenodo|MATHCRYPT 6.0 on Zenodo⟧</h2>'+
+{const s=q('#t-pub');if(s){const w=document.createElement('div');w.innerHTML=I('<div class="zpub" id="zpubc"><h2>⟦MATHCRYPT на Zenodo|MATHCRYPT on Zenodo⟧</h2>'+
  '<div class="zrow">'+badge()+citeBtn()+'<button class="b" type="button" id="zfill">⟦Заповнити поля програми даними Zenodo|Fill the program fields from Zenodo⟧</button></div>'+
  '<p class="ztitle">'+esc(ZEN.title)+'</p>'+'<p class="zmeta"><span>⟦DOI наукового програмного забезпечення|DOI of the scientific software⟧</span>: <a href="'+ZEN.url+'" target="_blank" rel="noopener noreferrer">'+ZEN.doi+'</a><br><span>⟦Адреса DOI|DOI URL⟧</span>: <a href="'+ZEN.url+'" target="_blank" rel="noopener noreferrer">'+ZEN.url+'</a><br><span>⟦Онлайн-платформа|Online platform⟧</span>: <a href="'+ZEN.platform+'" target="_blank" rel="noopener noreferrer">'+ZEN.platform+'</a></p>'+
- '<p class="mut">⟦Кнопка заповнює порожні поля розділу «Програма MATHCRYPT (для цитування)» і замінює колишні типові значення («MATHCRYPT», «6.0») на повну назву та версію 6.0.0; інші введені вами дані не змінюються.|The button fills empty fields of “The MATHCRYPT program (for citation)” and replaces the former defaults (“MATHCRYPT”, “6.0”) with the full title and version 6.0.0; other data you entered is not changed.⟧</p></div>');
+ '<p class="mut">⟦Кнопка заповнює порожні поля розділу «Програма MATHCRYPT (для цитування)» і замінює колишні типові значення («MATHCRYPT», «6.0») на повну назву та версію 7.0.0; інші введені вами дані не змінюються.|The button fills empty fields of “The MATHCRYPT program (for citation)” and replaces the former defaults (“MATHCRYPT”, “6.0”) with the full title and version 7.0.0; other data you entered is not changed.⟧</p></div>');
  const lead=s.querySelector('.lead');(lead||s.querySelector('h2')).after(w.firstChild);
  q('#zfill').onclick=()=>{const v={title:ZEN.title,version:ZEN.version,authors:ZEN.authors.map(p=>p.family+', '+p.given).join('; '),year:ZEN.year,url:ZEN.url,doi:ZEN.doi};let n=0;
   const OLD={title:'MATHCRYPT',version:'6.0'}; /* колишні значення за замовчуванням — замінюються; введене користувачем — ні */
@@ -100,7 +101,7 @@ const pubBlock=(id,heading)=>'<div class="zpub" id="'+id+'">'+(heading?'<h3>⟦M
 
 /* 4) вкладка «Про програму» */
 const AH=`<h2>⟦Про програму|About⟧</h2>
-<p class="lead">⟦MATHCRYPT 6.0 — браузерна навчально-дослідницька платформа з теорії чисел, діофантових рівнянь і криптографії: від алгоритму Евкліда та RSA до ґраток, статистики, квантових і постквантових алгоритмів, з відтворюваними експериментами та науковими звітами. Працює без сервера: усі обчислення й дані — лише у вашому браузері.|MATHCRYPT 6.0 is a browser-based educational and research platform for number theory, Diophantine equations and cryptography: from the Euclidean algorithm and RSA to lattices, statistics, quantum and post-quantum algorithms, with reproducible experiments and scientific reports. It runs without a server: all computations and data stay in your browser.⟧</p>
+<p class="lead">⟦MATHCRYPT 7.0 — браузерна навчально-дослідницька платформа з теорії чисел, діофантових рівнянь і криптографії: від алгоритму Евкліда та RSA до ґраток, статистики, квантових і постквантових алгоритмів, з відтворюваними експериментами та науковими звітами. Працює без сервера: усі обчислення й дані — лише у вашому браузері.|MATHCRYPT 7.0 is a browser-based educational and research platform for number theory, Diophantine equations and cryptography: from the Euclidean algorithm and RSA to lattices, statistics, quantum and post-quantum algorithms, with reproducible experiments and scientific reports. It runs without a server: all computations and data stay in your browser.⟧</p>
 <div id="zabout"></div>
 <h3>⟦Відомості|Details⟧</h3><div id="zinfo"></div>
 <h3>⟦Ліцензії|Licenses⟧</h3><div id="zlic"></div>
@@ -121,16 +122,16 @@ M5.addTab('about','Про програму','About',AH,s=>{
  document.addEventListener('mc5:lang',info);document.addEventListener('mc5:tab',e=>{if(e.detail==='about')info()})});
 
 /* 5) нижня частина сайту */
-{const f=q('footer');if(f){const w=document.createElement('div');w.className='zfoot';w.innerHTML=I('<span>MATHCRYPT 6.0 ·</span> <span>⟦DOI наукового програмного забезпечення|DOI of the scientific software⟧</span><span>:</span> '+badge()+' <button class="b sm citebtn" type="button" data-cite="1" aria-haspopup="dialog">Cite this software</button> <a href="#t-about" data-zabout="1">⟦Про програму|About⟧</a>');f.appendChild(w);
+{const f=q('footer');if(f){const w=document.createElement('div');w.className='zfoot';w.innerHTML=I('<span>MATHCRYPT 7.0 ·</span> <span>⟦DOI наукового програмного забезпечення|DOI of the scientific software⟧</span><span>:</span> '+badge()+' <button class="b sm citebtn" type="button" data-cite="1" aria-haspopup="dialog">Cite this software</button> <a href="#t-about" data-zabout="1">⟦Про програму|About⟧</a>');f.appendChild(w);
  const lw=document.createElement('div');lw.className='zfoot zlicf';lw.innerHTML=I('<span>© '+LIC.year+' '+LIC.holder+'</span> · <span>⟦Код|Code⟧</span><span>:</span> <a rel="license noopener noreferrer" target="_blank" href="'+LIC.codeUrl+'">MIT</a> · <span>⟦Документація|Documentation⟧</span><span>:</span> <a rel="license noopener noreferrer" target="_blank" href="'+LIC.docsUrl+'">CC BY 4.0</a> · <span>⟦Сторонні компоненти — власні ліцензії|Third-party components — their own licenses⟧</span>');f.appendChild(lw);
  w.querySelector('[data-zabout]').onclick=e=>{e.preventDefault();M5.openTab('about');scrollTo({top:0,behavior:'smooth'})}}}
 
 /* ---------- автотести ---------- */
 const tt=M5.tt;
-tt('Zenodo: точні метадані (повна назва, автор, версія 6.0.0, рік, видавець, тип, DOI, платформа), постійне формулювання «DOI наукового програмного забезпечення», ORCID і дата порожні, об’єкт заморожений',()=>{try{ZEN.doi='x'}catch(e){}const a=ZEN.authors[0];return[[ZEN.title,a.family,a.given,ZEN.version,ZEN.year,ZEN.publisher,ZEN.type,ZEN.doi,ZEN.url,ZEN.platform,ZEN.kind,ZEN.kindEn,a.orcid===''&&ZEN.date===''].join('|'),'MATHCRYPT 6.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography|Uzkykh|Mykyta|6.0.0|2026|Zenodo|Software|10.5281/zenodo.24540765|https://doi.org/10.5281/zenodo.24540765|https://quiet-haupia-3167e1.netlify.app|DOI наукового програмного забезпечення|DOI of the scientific software|true']});
+tt('Zenodo: точні метадані (повна назва, автор, версія 7.0.0, рік, видавець, тип, DOI, платформа), постійне формулювання «DOI наукового програмного забезпечення», ORCID і дата порожні, об’єкт заморожений',()=>{try{ZEN.doi='x'}catch(e){}const a=ZEN.authors[0];return[[ZEN.title,a.family,a.given,ZEN.version,ZEN.year,ZEN.publisher,ZEN.type,ZEN.doi,ZEN.url,ZEN.platform,ZEN.kind,ZEN.kindEn,a.orcid===''&&ZEN.date===''].join('|'),'MATHCRYPT 7.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography|Uzkykh|Mykyta|7.0.0|2026|Zenodo|Software|10.5281/zenodo.24540764|https://doi.org/10.5281/zenodo.24540764|https://quiet-haupia-3167e1.netlify.app|DOI наукового програмного забезпечення|DOI of the scientific software|true']});
 tt('DOI-бейдж: клікабельний, веде на doi.org, відкривається в новій вкладці (rel=noopener), є в шапці, на панелі, у Центрі публікацій, у «Про програму» та в нижній частині',()=>{const where=['header','#t-dash','#t-pub','#t-about','footer'].map(s=>{const a=q(s+' a.doibadge');return!!a&&a.getAttribute('href')===ZEN.url&&a.target==='_blank'&&/noopener/.test(a.rel)});return[where.join(),'true,true,true,true,true']});
 tt('Кнопка «Cite this software» є в шапці, на панелі, у Центрі публікацій, у «Про програму» та в нижній частині',()=>[['header','#t-dash','#t-pub','#t-about','footer'].map(s=>!!q(s+' [data-cite]')).join(),'true,true,true,true,true']);
-tt('Цитування APA / IEEE: точний текст із повною назвою, версією 6.0.0 і DOI',()=>[[apa(),ieee()].join('\n'),'Uzkykh, M. (2026). MATHCRYPT 6.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography (Version 6.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24540765\nM. Uzkykh, \u201CMATHCRYPT 6.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography,\u201D version 6.0.0, Zenodo, 2026. doi: 10.5281/zenodo.24540765.']);
-tt('BibTeX: @software, ключ, збалансовані дужки, повна назва в подвійних дужках, поля author/year/publisher/version/doi/url; екранування спецсимволів',()=>{const b=bibtex();const bal=(b.match(/\{/g)||[]).length===(b.match(/\}/g)||[]).length;return[[/^@software\{uzkykh_2026_24540765,\n/.test(b),bal,b.includes('title     = {{'+ZEN.title+'}}'),/author\s*=\s*\{Uzkykh, Mykyta\}/.test(b),/year\s*=\s*\{2026\}/.test(b),/publisher\s*=\s*\{Zenodo\}/.test(b),/version\s*=\s*\{6\.0\.0\}/.test(b),/doi\s*=\s*\{10\.5281\/zenodo\.24540765\}/.test(b),/url\s*=\s*\{https:\/\/doi\.org\/10\.5281\/zenodo\.24540765\}/.test(b),bibEsc('A & B_1')].join(),'true,true,true,true,true,true,true,true,true,A \\& B\\_1']});
+tt('Цитування APA / IEEE: точний текст із повною назвою, версією 7.0.0 і DOI',()=>[[apa(),ieee()].join('\n'),'Uzkykh, M. (2026). MATHCRYPT 7.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography (Version 7.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24540764\nM. Uzkykh, \u201CMATHCRYPT 7.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography,\u201D version 7.0.0, Zenodo, 2026. doi: 10.5281/zenodo.24540764.']);
+tt('BibTeX: @software, ключ, збалансовані дужки, повна назва в подвійних дужках, поля author/year/publisher/version/doi/url; екранування спецсимволів',()=>{const b=bibtex();const bal=(b.match(/\{/g)||[]).length===(b.match(/\}/g)||[]).length;return[[/^@software\{uzkykh_2026_24540764,\n/.test(b),bal,b.includes('title     = {{'+ZEN.title+'}}'),/author\s*=\s*\{Uzkykh, Mykyta\}/.test(b),/year\s*=\s*\{2026\}/.test(b),/publisher\s*=\s*\{Zenodo\}/.test(b),/version\s*=\s*\{7\.0\.0\}/.test(b),/doi\s*=\s*\{10\.5281\/zenodo\.24540764\}/.test(b),/url\s*=\s*\{https:\/\/doi\.org\/10\.5281\/zenodo\.24540764\}/.test(b),bibEsc('A & B_1')].join(),'true,true,true,true,true,true,true,true,true,A \\& B\\_1']});
 tt('Діалог цитування: відкривається, показує 3 формати з кнопками копіювання, текст збігається з генераторами, Escape закриває',()=>{openCite();const d=q('#citedlg');const on=d.classList.contains('on'),n=d.querySelectorAll('[data-cc]').length,same=q('#cp_apa').textContent===apa()&&q('#cp_ieee').textContent===ieee()&&q('#cp_bibtex').textContent===bibtex();d.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape',bubbles:true}));return[[on,n,same,d.classList.contains('on')].join(),'true,3,true,false']});
 })();

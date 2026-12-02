@@ -298,6 +298,9 @@ a.zlink{color:var(--acc2)}
 #t-lab2 .l2{min-width:0;max-width:100%;overflow-x:auto}
 #t-lab2 .tbw{max-width:100%;overflow-x:auto}
 #t-lab2 input.w{max-width:100%;box-sizing:border-box}
+/* v7.0.0 release fix R-10: very large Pell solutions no longer push the y-column outside the visible area */
+#pltb .tbw{max-width:100%}
+#pltb .tb td{overflow-wrap:anywhere;word-break:break-all}
 
 </style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&display=swap">
@@ -388,13 +391,13 @@ setTimeout(()=>{if(!done){done=true;finish()}},15000);
 Promise.race([document.fonts?document.fonts.ready:0,new Promise(r=>setTimeout(r,300))]).then(()=>{st.remove();last=performance.now();raf=requestAnimationFrame(frame)});
 }catch(e){document.documentElement.classList.add('eye-loaded','eye-static');console.warn(e)}})();
 </script>
-<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#450a1c"><link rel="icon" href="icon-192.png"><meta name="description" content="Browser-based educational and research platform for Diophantine equations, number theory and cryptography with reproducible experiments."><meta name="author" content="Mykyta Uzkykh"><meta name="citation_title" content="MATHCRYPT 6.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography"><meta name="citation_author" content="Uzkykh, Mykyta"><meta name="citation_publisher" content="Zenodo"><meta name="citation_doi" content="10.5281/zenodo.24540765"><meta name="citation_version" content="6.0.0"><meta name="DC.title" content="MATHCRYPT 6.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography"><meta name="DC.creator" content="Uzkykh, Mykyta"><meta name="DC.publisher" content="Zenodo"><meta name="DC.type" content="Software"><meta name="DC.identifier" content="doi:10.5281/zenodo.24540765"><meta property="og:type" content="website"><meta property="og:title" content="MATHCRYPT 6.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography"><meta property="og:description" content="Browser-based educational and research platform for Diophantine equations, number theory and cryptography with reproducible experiments."><meta property="og:url" content="https://quiet-haupia-3167e1.netlify.app/"><link rel="canonical" href="https://quiet-haupia-3167e1.netlify.app/"><link rel="license" href="https://opensource.org/license/mit"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "MATHCRYPT 6.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography", "softwareVersion": "6.0.0", "author": {"@type": "Person", "familyName": "Uzkykh", "givenName": "Mykyta"}, "publisher": {"@type": "Organization", "name": "Zenodo"}, "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.5281/zenodo.24540765", "url": "https://doi.org/10.5281/zenodo.24540765"}, "sameAs": "https://doi.org/10.5281/zenodo.24540765", "url": "https://quiet-haupia-3167e1.netlify.app/", "license": "https://spdx.org/licenses/MIT.html", "copyrightHolder": {"@type": "Person", "name": "Mykyta Uzkykh"}, "copyrightYear": 2026, "applicationCategory": "EducationalApplication", "operatingSystem": "Web browser", "description": "Browser-based educational and research platform for Diophantine equations, number theory and cryptography with reproducible experiments."}</script></head>
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#450a1c"><link rel="icon" href="icon-192.png"><meta name="description" content="Browser-based educational and research platform for Diophantine equations, number theory and cryptography with reproducible experiments."><meta name="author" content="Mykyta Uzkykh"><meta name="citation_title" content="MATHCRYPT 7.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography"><meta name="citation_author" content="Uzkykh, Mykyta"><meta name="citation_publisher" content="Zenodo"><meta name="citation_doi" content="10.5281/zenodo.24540764"><meta name="citation_version" content="7.0.0"><meta name="DC.title" content="MATHCRYPT 7.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography"><meta name="DC.creator" content="Uzkykh, Mykyta"><meta name="DC.publisher" content="Zenodo"><meta name="DC.type" content="Software"><meta name="DC.identifier" content="doi:10.5281/zenodo.24540764"><meta property="og:type" content="website"><meta property="og:title" content="MATHCRYPT 7.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography"><meta property="og:description" content="Browser-based educational and research platform for Diophantine equations, number theory and cryptography with reproducible experiments."><meta property="og:url" content="https://quiet-haupia-3167e1.netlify.app/"><link rel="canonical" href="https://quiet-haupia-3167e1.netlify.app/"><link rel="license" href="https://opensource.org/license/mit"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "MATHCRYPT 7.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography", "softwareVersion": "7.0.0", "author": {"@type": "Person", "familyName": "Uzkykh", "givenName": "Mykyta"}, "publisher": {"@type": "Organization", "name": "Zenodo"}, "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.5281/zenodo.24540764", "url": "https://doi.org/10.5281/zenodo.24540764"}, "sameAs": "https://doi.org/10.5281/zenodo.24540764", "url": "https://quiet-haupia-3167e1.netlify.app/", "license": "https://spdx.org/licenses/MIT.html", "copyrightHolder": {"@type": "Person", "name": "Mykyta Uzkykh"}, "copyrightYear": 2026, "applicationCategory": "EducationalApplication", "operatingSystem": "Web browser", "description": "Browser-based educational and research platform for Diophantine equations, number theory and cryptography with reproducible experiments."}</script></head>
 <body>
 <canvas id="bg"></canvas>
 <header>
 
 <div><h1>MATHCRYPT 7.0</h1>
-<p>Advanced Mathematical &amp; Cryptographic Research Platform · research build 7.0.0-dev (unreleased; published version: 6.0.0)</p><p class="slogan">Explore Mathematics. Discover Patterns. Advance Science.</p></div>
+<p>Advanced Mathematical &amp; Cryptographic Research Platform · version 7.0.0</p><p class="slogan">Explore Mathematics. Discover Patterns. Advance Science.</p></div>
 </header>
 <div class="counter">09</div>
 <div class="hero"><div class="wm" role="img" aria-label="MATHCRYPT"><span aria-hidden="true" style="--i:0">M</span><span aria-hidden="true" style="--i:1">A</span><span aria-hidden="true" style="--i:2">T</span><span aria-hidden="true" style="--i:3">H</span><span aria-hidden="true" style="--i:4">C</span><span aria-hidden="true" style="--i:5">R</span><span aria-hidden="true" style="--i:6">Y</span><span aria-hidden="true" style="--i:7">P</span><span aria-hidden="true" style="--i:8">T</span></div>
@@ -470,6 +473,8 @@ Promise.race([document.fonts?document.fonts.ready:0,new Promise(r=>setTimeout(r,
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const isInt=v=>/^[+-]?\d+$/.test(String(v).trim());
 const md=(a,m)=>((a%m)+m)%m;
+/* v7.0.0 (release fix): English texts for the original tabs; _T(uk,en) follows the interface language */
+const _T=(u,e)=>{let l='uk';try{l=window.M5&&M5.lang?M5.lang():(localStorage.getItem('mc5_lang')||'uk')}catch(x){}return l==='en'?e:u};
 const say=(id,t,ok)=>{const e=$(id);e.textContent=t||"";e.className="err"+(ok?" ok":"")};
 const put=(id,t)=>{$(id).textContent=t};
 
@@ -478,40 +483,40 @@ function egcd(a,b){let or=a<0n?-a:a,r=b<0n?-b:b,os=1n,s=0n,ot=0n,t=1n;const st=[
  while(r){const q=or/r;st.push([or,r,q,or-q*r]);[or,r]=[r,or-q*r];[os,s]=[s,os-q*s];[ot,t]=[t,ot-q*t]}
  let x=os,y=ot;if(a<0n)x=-x;if(b<0n)y=-y;return[or,x,y,st]}
 function solveDio(a,b,c){
- const o=[`РІВНЯННЯ: ${a}x + (${b})y = ${c}`,""];
- if(a===0n&&b===0n){o.push(c===0n?"Будь-які цілі x та y є розв’язками.":"Розв’язків немає: 0 не дорівнює ненульовому c.");return[o.join("\n"),null]}
- const[d,u,v,st]=egcd(a,b);o.push("КРОК 1. АЛГОРИТМ ЕВКЛІДА");
+ const o=[_T(`РІВНЯННЯ: ${a}x + (${b})y = ${c}`,`EQUATION: ${a}x + (${b})y = ${c}`),""];
+ if(a===0n&&b===0n){o.push(c===0n?_T("Будь-які цілі x та y є розв’язками.","Any integers x and y are solutions."):_T("Розв’язків немає: 0 не дорівнює ненульовому c.","No solutions: 0 is not equal to a non-zero c."));return[o.join("\n"),null]}
+ const[d,u,v,st]=egcd(a,b);o.push(_T("КРОК 1. АЛГОРИТМ ЕВКЛІДА","STEP 1. EUCLIDEAN ALGORITHM"));
  st.forEach(([aa,bb,q,r])=>o.push(`${aa} = ${bb} · ${q} + ${r}`));
- o.push(`НСД(a,b) = ${d}`,"","КРОК 2. УМОВА ІСНУВАННЯ",`Перевірка: ${c} mod ${d} = ${md(c,d)}.`);
- if(md(c,d)!==0n){o.push(`${d} не ділить ${c}; цілих розв’язків немає.`);return[o.join("\n"),null]}
+ o.push(_T(`НСД(a,b) = ${d}`,`gcd(a,b) = ${d}`),"",_T("КРОК 2. УМОВА ІСНУВАННЯ","STEP 2. EXISTENCE CONDITION"),_T(`Перевірка: ${c} mod ${d} = ${md(c,d)}.`,`Check: ${c} mod ${d} = ${md(c,d)}.`));
+ if(md(c,d)!==0n){o.push(_T(`${d} не ділить ${c}; цілих розв’язків немає.`,`${d} does not divide ${c}; there are no integer solutions.`));return[o.join("\n"),null]}
  const k=c/d,x0=u*k,y0=v*k,sx=b/d,sy=-(a/d);
- o.push("","КРОК 3. ЧАСТИННИЙ РОЗВ’ЯЗОК",`${a}·(${u}) + (${b})·(${v}) = ${d}`,`Множимо на ${k}: x₀ = ${x0}, y₀ = ${y0}.`,
-  "","КРОК 4. ЗАГАЛЬНИЙ РОЗВ’ЯЗОК",`x = ${x0} + (${sx})t`,`y = ${y0} + (${sy})t`,"де t — довільне ціле число.",
-  "","КРОК 5. ПЕРЕВІРКА",`${a}·(${x0}) + (${b})·(${y0}) = ${a*x0+b*y0}.`);
+ o.push("",_T("КРОК 3. ЧАСТИННИЙ РОЗВ’ЯЗОК","STEP 3. PARTICULAR SOLUTION"),`${a}·(${u}) + (${b})·(${v}) = ${d}`,_T(`Множимо на ${k}: x₀ = ${x0}, y₀ = ${y0}.`,`Multiply by ${k}: x₀ = ${x0}, y₀ = ${y0}.`),
+  "",_T("КРОК 4. ЗАГАЛЬНИЙ РОЗВ’ЯЗОК","STEP 4. GENERAL SOLUTION"),`x = ${x0} + (${sx})t`,`y = ${y0} + (${sy})t`,_T("де t — довільне ціле число.","where t is any integer."),
+  "",_T("КРОК 5. ПЕРЕВІРКА","STEP 5. CHECK"),`${a}·(${x0}) + (${b})·(${y0}) = ${a*x0+b*y0}.`);
  return[o.join("\n"),[a,b,c,x0,y0,sx,sy].map(Number)]}
 function mp(b,e,m){let r=1n;b%=m;while(e>0n){if(e&1n)r=r*b%m;b=b*b%m;e>>=1n}return r}
 function isPrime(n){if(n<2)return false;if(n%2===0)return n===2;for(let k=3;k*k<=n;k+=2)if(n%k===0)return false;return true}
 function makeKeys(p,q,e){
- if(p>10n**12n||q>10n**12n)throw Error("p і q мають бути не більшими за 10¹².");
- if(!isPrime(Number(p))||!isPrime(Number(q))||p===q)throw Error("p і q мають бути різними простими числами.");
+ if(p>10n**12n||q>10n**12n)throw Error(_T("p і q мають бути не більшими за 10¹².","p and q must not exceed 10¹²."));
+ if(!isPrime(Number(p))||!isPrime(Number(q))||p===q)throw Error(_T("p і q мають бути різними простими числами.","p and q must be distinct primes."));
  const n=p*q,phi=(p-1n)*(q-1n);
- if(!(1n<e&&e<phi))throw Error("Потрібно, щоб 1 < e < φ(n).");
- if(egcd(e,phi)[0]!==1n)throw Error("НСД(e, φ(n)) має дорівнювати 1.");
+ if(!(1n<e&&e<phi))throw Error(_T("Потрібно, щоб 1 < e < φ(n).","It is required that 1 < e < φ(n)."));
+ if(egcd(e,phi)[0]!==1n)throw Error(_T("НСД(e, φ(n)) має дорівнювати 1.","gcd(e, φ(n)) must equal 1."));
  return[n,phi,md(egcd(e,phi)[1],phi)]}
-function encText(msg,n,e){if(n<=255n)throw Error("Для текстового режиму потрібно n > 255. Виберіть більші прості p та q.");
+function encText(msg,n,e){if(n<=255n)throw Error(_T("Для текстового режиму потрібно n > 255. Виберіть більші прості p та q.","Text mode requires n > 255. Choose larger primes p and q."));
  const raw=[...new TextEncoder().encode(msg)];return[raw,raw.map(b=>mp(BigInt(b),e,n))]}
 function decText(nums,n,d){try{const by=nums.map(v=>{const r=mp(BigInt(v),d,n);if(r>255n)throw 0;return Number(r)});
- return new TextDecoder("utf-8",{fatal:true}).decode(new Uint8Array(by))}catch(x){throw Error("Не вдалося розшифрувати. Перевірте ключ і зашифровані числа.")}}
+ return new TextDecoder("utf-8",{fatal:true}).decode(new Uint8Array(by))}catch(x){throw Error(_T("Не вдалося розшифрувати. Перевірте ключ і зашифровані числа.","Decryption failed. Check the key and the encrypted numbers."))}}
 
 // ---- історія ----
 let H=[];try{H=JSON.parse(localStorage.getItem("mc_hist")||"[]");if(!Array.isArray(H))H=[]}catch(e){H=[]}
 const saveH=()=>{try{localStorage.setItem("mc_hist",JSON.stringify(H))}catch(e){}};
 function hadd(kind,summary,details){H.unshift({time:new Date().toLocaleString("uk-UA"),kind,summary,details});H.length=Math.min(H.length,300);saveH();renderH()}
 function renderH(){const l=$("#hl");l.textContent="";
- if(!H.length){l.textContent="Історія порожня.";l.style.padding="10px";return}l.style.padding="0";
+ if(!H.length){l.textContent=_T("Історія порожня.","History is empty.");l.style.padding="10px";return}l.style.padding="0";
  H.forEach((h,i)=>{const b=document.createElement("button");b.textContent=`${h.time} | ${h.kind}: ${h.summary}`;
   b.onclick=()=>{$$("#hl button").forEach(x=>x.classList.remove("sel"));b.classList.add("sel");put("#hd",h.details)};l.appendChild(b)})}
-$("#hclr").onclick=()=>{if(confirm("Очистити всю історію обчислень?")){H=[];saveH();renderH();put("#hd","Історію очищено.")}};
+$("#hclr").onclick=()=>{if(confirm(_T("Очистити всю історію обчислень?","Clear the whole computation history?"))){H=[];saveH();renderH();put("#hd",_T("Історію очищено.","History cleared."))}};
 
 // ---- вкладки ----
 const tabs=[["dio","Діофантові рівняння"],["rsa","RSA: текст і ключі"],["anim","RSA-анімація"],["prime","Прості числа"],["gen","Генератор завдань"],["theory","Теорія"],["prac","Практика"],["hist","Історія та проєкти"],["math","Історія математики"]];
@@ -521,7 +526,7 @@ tabs.forEach(([id,name],i)=>{const b=document.createElement("button");b.textCont
 
 // ---- діофантові + графік ----
 function graph(d){const el=$("#dg");
- if(!d){el.innerHTML='<svg viewBox="0 0 700 120"><text x="350" y="60" text-anchor="middle" style="font-size:15px">Цілих розв’язків немає.</text></svg>';return}
+ if(!d){el.innerHTML='<svg viewBox="0 0 700 120"><text x="350" y="60" text-anchor="middle" style="font-size:15px">'+_T("Цілих розв’язків немає.","No integer solutions.")+'</text></svg>';return}
  const[a,b,c,x0,y0,sx,sy]=d,W=700,Hh=320,m=44,ts=[...Array(11)].map((_,i)=>i-5);
  const xs=ts.map(t=>x0+sx*t),ys=ts.map(t=>y0+sy*t);
  let x1=Math.min(...xs,x0-4),x2=Math.max(...xs,x0+4),y1=Math.min(...ys,y0-4),y2=Math.max(...ys,y0+4);
@@ -531,100 +536,128 @@ function graph(d){const el=$("#dg");
  s+=b?`<line class="ln" x1="${X(x1)}" y1="${Y((c-a*x1)/b)}" x2="${X(x2)}" y2="${Y((c-a*x2)/b)}"/>`:`<line class="ln" x1="${X(c/a)}" y1="${m}" x2="${X(c/a)}" y2="${Hh-m}"/>`;
  ts.forEach(t=>{const x=x0+sx*t,y=y0+sy*t;if(x>=x1&&x<=x2&&y>=y1&&y<=y2)s+=`<circle class="pt" cx="${X(x)}" cy="${Y(y)}" r="${t?4:6}"/><text x="${X(x)+8}" y="${Y(y)-8}">(${x}; ${y})</text>`});
  s+=`<text x="${W/2}" y="18" text-anchor="middle" style="font-size:14px">${a}x + (${b})y = ${c}</text>`;
- el.innerHTML=`<svg viewBox="0 0 ${W} ${Hh}" role="img" aria-label="Графік розв’язків">${s}</svg>`}
-function runDio(){try{if(!["da","db","dc"].every(k=>isInt($("#"+k).value)))throw 0}catch(e){say("#de","Введіть цілі a, b та c.");return}
+ el.innerHTML=`<svg viewBox="0 0 ${W} ${Hh}" role="img" aria-label="${_T("Графік розв’язків","Graph of solutions")}">${s}</svg>`}
+function runDio(){try{if(!["da","db","dc"].every(k=>isInt($("#"+k).value)))throw 0}catch(e){say("#de",_T("Введіть цілі a, b та c.","Enter integers a, b and c."));return}
  say("#de","");const[a,b,c]=["da","db","dc"].map(k=>BigInt($("#"+k).value.trim()));
- const[t,d]=solveDio(a,b,c);put("#dout",t);graph(d);hadd("Діофантове рівняння",`${a}x + (${b})y = ${c}`,t)}
+ const[t,d]=solveDio(a,b,c);put("#dout",t);graph(d);hadd(_T("Діофантове рівняння","Diophantine equation"),`${a}x + (${b})y = ${c}`,t)}
 $("#dgo").onclick=runDio;
 $("#dex").onclick=()=>{$("#da").value=35;$("#db").value=22;$("#dc").value=1;runDio()};
 $("#da").value=35;$("#db").value=22;$("#dc").value=1;
 
 // ---- RSA ----
 const R={n:null,d:null,e:null,enc:null};
-const rsaIn=()=>{if(!["rp","rq","re"].every(k=>isInt($("#"+k).value)))throw Error("Введіть цілі p, q та e.");return["rp","rq","re"].map(k=>BigInt($("#"+k).value.trim()))};
-function genKeys(){try{const[p,q,e]=rsaIn(),[n,phi,d]=makeKeys(p,q,e);Object.assign(R,{n,d,e,enc:null});
- const t=["ВІЗУАЛЬНЕ ПОЯСНЕННЯ ГЕНЕРАЦІЇ КЛЮЧІВ RSA","━".repeat(40),
+const rsaIn=()=>{if(!["rp","rq","re"].every(k=>isInt($("#"+k).value)))throw Error(_T("Введіть цілі p, q та e.","Enter integers p, q and e."));return["rp","rq","re"].map(k=>BigInt($("#"+k).value.trim()))};
+function rsaKeyText(p,q,e,n,phi,d){return(_T("en","")?[
+ "ВІЗУАЛЬНЕ ПОЯСНЕННЯ ГЕНЕРАЦІЇ КЛЮЧІВ RSA","━".repeat(40),
  `① Обираємо два різні прості числа: p = ${p}, q = ${q}.`,`② Обчислюємо модуль: n = p · q = ${p} · ${q} = ${n}.`,
  `③ Обчислюємо функцію Ейлера: φ(n) = (p−1)(q−1) = ${phi}.`,`④ Обираємо e = ${e}, для якого 1 < e < φ(n) і НСД(e, φ(n)) = 1.`,
  `⑤ Знаходимо d: e · d ≡ 1 (mod φ(n)); d = ${d}.`,"",`ВІДКРИТИЙ КЛЮЧ: (e, n) = (${e}, ${n})`,`ЗАКРИТИЙ КЛЮЧ: (d, n) = (${d}, ${n})`,"",
- "Логіка: відкритий ключ використовують для шифрування,","а відповідний закритий ключ — для розшифрування.","Якщо n > 255, можна шифрувати окремі байти UTF-8."].join("\n");
- say("#rerr","");put("#rkey",t);put("#rout","Ключі створено. Тепер натисніть «Зашифрувати текст».");hadd("Генерація RSA-ключів",`p=${p}, q=${q}, e=${e}; n=${n}`,t);return true}
+ "Логіка: відкритий ключ використовують для шифрування,","а відповідний закритий ключ — для розшифрування.","Якщо n > 255, можна шифрувати окремі байти UTF-8."]:[
+ "VISUAL EXPLANATION OF RSA KEY GENERATION","━".repeat(40),
+ `① Choose two distinct primes: p = ${p}, q = ${q}.`,`② Compute the modulus: n = p · q = ${p} · ${q} = ${n}.`,
+ `③ Compute Euler's function: φ(n) = (p−1)(q−1) = ${phi}.`,`④ Choose e = ${e} with 1 < e < φ(n) and gcd(e, φ(n)) = 1.`,
+ `⑤ Find d: e · d ≡ 1 (mod φ(n)); d = ${d}.`,"",`PUBLIC KEY: (e, n) = (${e}, ${n})`,`PRIVATE KEY: (d, n) = (${d}, ${n})`,"",
+ "Logic: the public key is used for encryption,","and the matching private key for decryption.","If n > 255, individual UTF-8 bytes can be encrypted."]).join("\n")}
+function genKeys(silent){try{const[p,q,e]=rsaIn(),[n,phi,d]=makeKeys(p,q,e);Object.assign(R,{n,d,e,enc:null});
+ const t=rsaKeyText(p,q,e,n,phi,d);
+ say("#rerr","");put("#rkey",t);put("#rout",_T("Ключі створено. Тепер натисніть «Зашифрувати текст».","Keys created. Now press “Encrypt text”."));if(!silent)hadd(_T("Генерація RSA-ключів","RSA key generation"),`p=${p}, q=${q}, e=${e}; n=${n}`,t);return true}
  catch(x){say("#rerr",x.message);return false}}
-$("#rk").onclick=genKeys;
-$("#renc").onclick=()=>{if(R.n===null&&!genKeys())return;const m=$("#rm").value;if(!m){say("#rerr","Введіть текст.");return}
+$("#rk").onclick=()=>genKeys();
+$("#renc").onclick=()=>{if(R.n===null&&!genKeys())return;const m=$("#rm").value;if(!m){say("#rerr",_T("Введіть текст.","Enter a text."));return}
  try{const[raw,nums]=encText(m,R.n,R.e);R.enc=nums;say("#rerr","");
- const t=`ТЕКСТОВЕ RSA-ШИФРУВАННЯ\n${"━".repeat(40)}\nПочатковий текст: ${m}\nБайти UTF-8: [${raw.join(", ")}]\n\nЗашифровані числа:\n[${nums.join(", ")}]\n\nКожен байт b зашифровано окремо за формулою c = b^e mod n.\nЦе навчальна схема без криптографічного доповнення (padding).`;
- put("#rout",t);hadd("RSA — шифрування тексту",m,t)}catch(x){say("#rerr",x.message)}};
-$("#rdec").onclick=()=>{if(!R.enc){say("#rerr","Спочатку зашифруйте текст у цій сесії.");return}
- try{const t=decText(R.enc,R.n,R.d),o=`РОЗШИФРУВАННЯ\nЗашифровані числа:\n[${R.enc.join(", ")}]\n\nВідновлений текст:\n${t}`;say("#rerr","");put("#rout",o);hadd("RSA — розшифрування",t,o)}catch(x){say("#rerr",x.message)}};
+ const t=_T(`ТЕКСТОВЕ RSA-ШИФРУВАННЯ\n${"━".repeat(40)}\nПочатковий текст: ${m}\nБайти UTF-8: [${raw.join(", ")}]\n\nЗашифровані числа:\n[${nums.join(", ")}]\n\nКожен байт b зашифровано окремо за формулою c = b^e mod n.\nЦе навчальна схема без криптографічного доповнення (padding).`,`TEXT RSA ENCRYPTION\n${"━".repeat(40)}\nOriginal text: ${m}\nUTF-8 bytes: [${raw.join(", ")}]\n\nEncrypted numbers:\n[${nums.join(", ")}]\n\nEach byte b is encrypted separately as c = b^e mod n.\nThis is an educational scheme without cryptographic padding.`);
+ put("#rout",t);hadd(_T("RSA — шифрування тексту","RSA — text encryption"),m,t)}catch(x){say("#rerr",x.message)}};
+$("#rdec").onclick=()=>{if(!R.enc){say("#rerr",_T("Спочатку зашифруйте текст у цій сесії.","First encrypt a text in this session."));return}
+ try{const t=decText(R.enc,R.n,R.d),o=_T(`РОЗШИФРУВАННЯ\nЗашифровані числа:\n[${R.enc.join(", ")}]\n\nВідновлений текст:\n${t}`,`DECRYPTION\nEncrypted numbers:\n[${R.enc.join(", ")}]\n\nRecovered text:\n${t}`);say("#rerr","");put("#rout",o);hadd(_T("RSA — розшифрування","RSA — decryption"),t,o)}catch(x){say("#rerr",x.message)}};
 $("#rex").onclick=()=>{$("#rp").value=17;$("#rq").value=19;$("#re").value=5;$("#rm").value="Привіт, світе!";genKeys()};
 
 // ---- RSA-анімація ----
 const A={s:[],i:0};
 function drawA(){if(!A.s.length)return;const[t,b,v]=A.s[A.i];
- $("#acard").innerHTML=`<b></b><code></code>`;$("#acard b").textContent=`Крок ${A.i+1} / ${A.s.length}: ${t}`;$("#acard code").textContent=v.length>160?v.slice(0,157)+"…":v;put("#adet",b)}
-$("#as").onclick=()=>{try{const[p,q,e]=rsaIn(),[n,phi,d]=makeKeys(p,q,e),m=$("#rm").value;if(!m)throw Error("Введіть текст у вкладці RSA.");
+ $("#acard").innerHTML=`<b></b><code></code>`;$("#acard b").textContent=_T(`Крок ${A.i+1} / ${A.s.length}: ${t}`,`Step ${A.i+1} / ${A.s.length}: ${t}`);$("#acard code").textContent=v.length>160?v.slice(0,157)+"…":v;put("#adet",b)}
+$("#as").onclick=()=>{try{const[p,q,e]=rsaIn(),[n,phi,d]=makeKeys(p,q,e),m=$("#rm").value;if(!m)throw Error(_T("Введіть текст у вкладці RSA.","Enter a text in the RSA tab."));
  const[raw,enc]=encText(m,n,e),dec=decText(enc,n,d);
- A.s=[["Повідомлення","Беремо початкове повідомлення користувача.",m],["UTF-8","Кодуємо текст у послідовність байтів UTF-8.",`[${raw.join(", ")}]`],
+ A.s=_T("en","")?[["Повідомлення","Беремо початкове повідомлення користувача.",m],["UTF-8","Кодуємо текст у послідовність байтів UTF-8.",`[${raw.join(", ")}]`],
  ["Прості числа",`Обрано два різні прості числа p=${p} та q=${q}.`,`p=${p}   q=${q}`],["Модуль",`Обчислюємо n=p·q=${n}; φ(n)=(p−1)(q−1)=${phi}.`,`n=${n}   φ(n)=${phi}`],
  ["Ключі",`Відкритий ключ (e,n)=(${e},${n}); закритий (d,n)=(${d},${n}).`,`e=${e}   d=${d}`],["Шифрування","Кожен байт m перетворюємо за формулою c=m^e mod n. Це навчальна схема без padding.",`[${enc.join(", ")}]`],
- ["Розшифрування","Для кожного зашифрованого числа обчислюємо m=c^d mod n.",`[${raw.join(", ")}]`],["Відновлений текст","Отримані байти декодуємо як UTF-8. Повідомлення відновлено.",dec]];
- A.i=0;say("#aerr","");drawA();hadd("RSA — покрокова демонстрація",m,A.s.map(([t,b,v],i)=>`${i+1}. ${t}\n${b}\n${v}`).join("\n\n"))}catch(x){say("#aerr",x.message)}};
+ ["Розшифрування","Для кожного зашифрованого числа обчислюємо m=c^d mod n.",`[${raw.join(", ")}]`],["Відновлений текст","Отримані байти декодуємо як UTF-8. Повідомлення відновлено.",dec]]:
+ [["Message","Take the user's original message.",m],["UTF-8","Encode the text as a sequence of UTF-8 bytes.",`[${raw.join(", ")}]`],
+ ["Primes",`Two distinct primes were chosen: p=${p} and q=${q}.`,`p=${p}   q=${q}`],["Modulus",`Compute n=p·q=${n}; φ(n)=(p−1)(q−1)=${phi}.`,`n=${n}   φ(n)=${phi}`],
+ ["Keys",`Public key (e,n)=(${e},${n}); private key (d,n)=(${d},${n}).`,`e=${e}   d=${d}`],["Encryption","Each byte m is transformed as c=m^e mod n. This is an educational scheme without padding.",`[${enc.join(", ")}]`],
+ ["Decryption","For each encrypted number compute m=c^d mod n.",`[${raw.join(", ")}]`],["Recovered text","Decode the bytes as UTF-8. The message is recovered.",dec]];
+ A.i=0;say("#aerr","");drawA();hadd(_T("RSA — покрокова демонстрація","RSA — step-by-step demonstration"),m,A.s.map(([t,b,v],i)=>`${i+1}. ${t}\n${b}\n${v}`).join("\n\n"))}catch(x){say("#aerr",x.message)}};
 const mvA=dl=>{if(A.s.length){A.i=Math.max(0,Math.min(A.s.length-1,A.i+dl));drawA()}};
 $("#ap").onclick=()=>mvA(-1);$("#an").onclick=()=>mvA(1);
 
 // ---- прості числа ----
-$("#pgo").onclick=()=>{const s=$("#pn").value.trim();if(!isInt(s)){say("#perr","Введіть ціле число.");return}
- const num=Number(s);if(Math.abs(num)>1e12){say("#perr","Для швидкої перевірки введіть число за модулем не більше 10¹².");return}say("#perr","");
+$("#pgo").onclick=()=>{const s=$("#pn").value.trim();if(!isInt(s)){say("#perr",_T("Введіть ціле число.","Enter an integer."));return}
+ const num=Number(s);if(Math.abs(num)>1e12){say("#perr",_T("Для швидкої перевірки введіть число за модулем не більше 10¹².","For a quick check enter a number with absolute value at most 10¹²."));return}say("#perr","");
  const n=Math.abs(num),f=[];let rest=n,dv=2;while(dv*dv<=rest){while(rest%dv===0){f.push(dv);rest/=dv}dv=dv===2?3:dv+2}if(rest>1)f.push(rest);
- const L=[`ДОСЛІДЖЕННЯ ЧИСЛА ${num}`,"━".repeat(40)];
- if(num<2)L.push("Число не є простим: прості числа — натуральні числа, більші за 1.");
- else if(f.length===1)L.push(`${num} — ПРОСТЕ число: воно має рівно два додатні дільники, 1 та ${num}.`);
- else L.push(`${num} — СКЛАДЕНЕ число: воно має дільники, відмінні від 1 і себе.`);
- if(n>1){L.push(`Розклад |${num}| на прості множники: ${f.join(" · ")}`,"Метод: послідовно ділимо число на найменший можливий простий дільник.")}
- else L.push(num===0?"Для нуля скінченний розклад на прості множники не визначений.":"Одиниця не має простих множників.");
- const t=L.join("\n\n");put("#pout",t);hadd("Перевірка простоти",String(num),t)};
+ const L=[_T(`ДОСЛІДЖЕННЯ ЧИСЛА ${num}`,`INVESTIGATION OF THE NUMBER ${num}`),"━".repeat(40)];
+ if(num<2)L.push(_T("Число не є простим: прості числа — натуральні числа, більші за 1.","The number is not prime: primes are natural numbers greater than 1."));
+ else if(f.length===1)L.push(_T(`${num} — ПРОСТЕ число: воно має рівно два додатні дільники, 1 та ${num}.`,`${num} is a PRIME number: it has exactly two positive divisors, 1 and ${num}.`));
+ else L.push(_T(`${num} — СКЛАДЕНЕ число: воно має дільники, відмінні від 1 і себе.`,`${num} is a COMPOSITE number: it has divisors other than 1 and itself.`));
+ if(n>1){L.push(_T(`Розклад |${num}| на прості множники: ${f.join(" · ")}`,`Prime factorisation of |${num}|: ${f.join(" · ")}`),_T("Метод: послідовно ділимо число на найменший можливий простий дільник.","Method: repeatedly divide the number by its smallest possible prime divisor."))}
+ else L.push(num===0?_T("Для нуля скінченний розклад на прості множники не визначений.","A finite prime factorisation of zero is not defined."):_T("Одиниця не має простих множників.","One has no prime factors."));
+ const t=L.join("\n\n");put("#pout",t);hadd(_T("Перевірка простоти","Primality check"),String(num),t)};
 
 // ---- генератор ----
 let G=null;const ri=(a,b)=>Math.floor(Math.random()*(b-a+1))+a,nz=l=>{let v=0;while(!v)v=ri(-l,l);return v};
-$("#gnew").onclick=()=>{const lv=$("#gl").value,l={"Легкий":9,"Середній":30,"Складний":100}[lv],a=nz(l),b=nz(l);
- const c=lv==="Складний"&&Math.random()<.35?ri(-2*l,2*l):a*ri(-10,10)+b*ri(-10,10);G=[a,b,c];
+$("#gnew").onclick=()=>{const li=Math.max(0,$("#gl").selectedIndex),l=[9,30,100][li]||9,a=nz(l),b=nz(l); /* v7.0.0 fix: the level is read by index, not by the (translated) option text */
+ const c=li===2&&Math.random()<.35?ri(-2*l,2*l):a*ri(-10,10)+b*ri(-10,10);G=[a,b,c];
  put("#gp",`${a}x + (${b})y = ${c}`);$("#gx").value="";$("#gy").value="";say("#gerr","");
- put("#gout","Знайдіть будь-яку пару цілих (x, y), що задовольняє рівняння. Якщо розв’язків немає, натисніть «Підказка / розв’язок».")};
-$("#gck").onclick=()=>{if(!G)return;if(!isInt($("#gx").value)||!isInt($("#gy").value)){say("#gerr","Введіть цілі значення x та y.");return}say("#gerr","");
+ put("#gout",_T("Знайдіть будь-яку пару цілих (x, y), що задовольняє рівняння. Якщо розв’язків немає, натисніть «Підказка / розв’язок».","Find any pair of integers (x, y) that satisfies the equation. If there are no solutions, press “Hint / solution”."))};
+$("#gck").onclick=()=>{if(!G)return;if(!isInt($("#gx").value)||!isInt($("#gy").value)){say("#gerr",_T("Введіть цілі значення x та y.","Enter integer values of x and y."));return}say("#gerr","");
  const x=BigInt($("#gx").value.trim()),y=BigInt($("#gy").value.trim()),[a,b,c]=G.map(BigInt),ok=a*x+b*y===c;
- const t=`Перевірка: ${a}·(${x}) + (${b})·(${y}) = ${a*x+b*y}.\n`+(ok?"Правильно!":`Неправильно: має бути ${c}.`);put("#gout",t);hadd("Генератор — перевірка",`${a}x + (${b})y = ${c}`,t)};
-$("#ghint").onclick=()=>{if(!G)return;const t=solveDio(...G.map(BigInt))[0];put("#gout",t);hadd("Генератор — розв’язок",`(${G.join(", ")})`,t)};
+ const t=_T(`Перевірка: ${a}·(${x}) + (${b})·(${y}) = ${a*x+b*y}.\n`,`Check: ${a}·(${x}) + (${b})·(${y}) = ${a*x+b*y}.\n`)+(ok?_T("Правильно!","Correct!"):_T(`Неправильно: має бути ${c}.`,`Incorrect: it should be ${c}.`));put("#gout",t);hadd(_T("Генератор — перевірка","Generator — check"),`${a}x + (${b})y = ${c}`,t)};
+$("#ghint").onclick=()=>{if(!G)return;const t=solveDio(...G.map(BigInt))[0];put("#gout",t);hadd(_T("Генератор — розв’язок","Generator — solution"),`(${G.join(", ")})`,t)};
 
 // ---- теорія ----
 const TH={"Діофантові рівняння":"Діофантове рівняння — рівняння, для якого шукають цілочисельні розв’язки.\n\nЛінійне рівняння: ax + by = c, де a, b, c — цілі числа.\nЯкщо a та b не дорівнюють нулю одночасно, розв’язки існують тоді й лише тоді, коли НСД(a, b) ділить c.\n\nЯкщо (x₀, y₀) — один розв’язок і d = НСД(a, b), то всі розв’язки:\nx = x₀ + (b/d)t; y = y₀ − (a/d)t, де t — ціле число.",
 "Алгоритм Евкліда":"Алгоритм Евкліда знаходить найбільший спільний дільник двох чисел.\n\nПриклад: НСД(35, 22):\n35 = 22·1 + 13\n22 = 13·1 + 9\n13 = 9·1 + 4\n9 = 4·2 + 1\n4 = 1·4 + 0\nОтже, НСД(35, 22) = 1.\n\nРозширений алгоритм Евкліда також знаходить u, v, для яких au + bv = НСД(a, b).",
 "RSA-криптографія":"RSA — алгоритм криптографії з відкритим ключем.\n\n1. Вибираємо різні прості p та q.\n2. Обчислюємо n = pq та φ(n) = (p−1)(q−1).\n3. Вибираємо e, взаємно просте з φ(n).\n4. Обчислюємо d: ed ≡ 1 (mod φ(n)).\n5. Шифруємо число m: c = m^e mod n.\n6. Розшифровуємо: m = c^d mod n.\n\nПриклад: p=5, q=11, n=55, φ(n)=40, e=3, d=27.\nДля m=7: c=7³ mod 55=13.\n\nУвага: реалізація RSA в MATHCRYPT є навчальною і не призначена для захисту реальних конфіденційних даних."};
-Object.keys(TH).forEach(k=>{const o=document.createElement("option");o.textContent=k;$("#ts").appendChild(o)});
-$("#ts").onchange=()=>put("#tout",TH[$("#ts").value]);put("#tout",TH["Діофантові рівняння"]);
+const THN={"Діофантові рівняння":"Diophantine equations","Алгоритм Евкліда":"Euclidean algorithm","RSA-криптографія":"RSA cryptography"};
+const THE={"Діофантові рівняння":"A Diophantine equation is an equation for which integer solutions are sought.\n\nLinear equation: ax + by = c, where a, b, c are integers.\nIf a and b are not both zero, solutions exist if and only if gcd(a, b) divides c.\n\nIf (x₀, y₀) is one solution and d = gcd(a, b), then all solutions are:\nx = x₀ + (b/d)t; y = y₀ − (a/d)t, where t is an integer.",
+"Алгоритм Евкліда":"The Euclidean algorithm finds the greatest common divisor of two numbers.\n\nExample: gcd(35, 22):\n35 = 22·1 + 13\n22 = 13·1 + 9\n13 = 9·1 + 4\n9 = 4·2 + 1\n4 = 1·4 + 0\nHence gcd(35, 22) = 1.\n\nThe extended Euclidean algorithm also finds u, v with au + bv = gcd(a, b).",
+"RSA-криптографія":"RSA is a public-key cryptographic algorithm.\n\n1. Choose distinct primes p and q.\n2. Compute n = pq and φ(n) = (p−1)(q−1).\n3. Choose e coprime to φ(n).\n4. Compute d: ed ≡ 1 (mod φ(n)).\n5. Encrypt a number m: c = m^e mod n.\n6. Decrypt: m = c^d mod n.\n\nExample: p=5, q=11, n=55, φ(n)=40, e=3, d=27.\nFor m=7: c=7³ mod 55=13.\n\nNote: the RSA implementation in MATHCRYPT is educational and is not intended to protect real confidential data."};
+/* v7.0.0 fix: options carry the Ukrainian key as value, so selection works in both languages */
+Object.keys(TH).forEach(k=>{const o=document.createElement("option");o.value=k;o.textContent=_T(k,THN[k]);$("#ts").appendChild(o)});
+const thShow=()=>{const k=$("#ts").value in TH?$("#ts").value:"Діофантові рівняння";put("#tout",_T(TH[k],THE[k]))};
+$("#ts").onchange=thShow;thShow();
 
 // ---- практика ----
 const Q=[["Знайдіть НСД(35, 22).","1","Застосуйте алгоритм Евкліда: остання ненульова остача дорівнює 1."],
 ["Чи має рівняння 6x + 9y = 4 цілі розв’язки? (так/ні)","ні","НСД(6, 9) = 3, але 4 не ділиться на 3."],
 ["Знайдіть x для розв’язку 5x + 8y = 150, якщо y = 15.","6","5x = 150 − 8·15 = 30, отже x = 6."],
 ["Обчисліть 7³ mod 55.","13","7³ = 343 = 55·6 + 13."],["Якщо p=5, q=11, чому дорівнює модуль RSA n?","55","n = p·q = 5·11 = 55."]];
-let qi=0;const showQ=()=>{put("#qq",`Завдання ${qi+1} із ${Q.length}. ${Q[qi][0]}`);$("#qa").value="";put("#qout","")};
-$("#qck").onclick=()=>{const[q,ex,expl]=Q[qi],a=$("#qa").value.trim().toLowerCase(),ok=a===ex||(ex==="ні"&&(a==="нет"||a==="no"));
- const r=ok?"Правильно!":`Неправильно. Правильна відповідь: ${ex}.`;put("#qout",r+"\n"+expl);hadd("Практичне завдання",q,`Відповідь користувача: ${a}\n${r}\n${expl}`)};
+const QE=[["Find gcd(35, 22).","1","Apply the Euclidean algorithm: the last non-zero remainder is 1."],
+["Does the equation 6x + 9y = 4 have integer solutions? (yes/no)","no","gcd(6, 9) = 3, but 4 is not divisible by 3."],
+["Find x in a solution of 5x + 8y = 150 if y = 15.","6","5x = 150 − 8·15 = 30, hence x = 6."],
+["Compute 7³ mod 55.","13","7³ = 343 = 55·6 + 13."],["If p=5, q=11, what is the RSA modulus n?","55","n = p·q = 5·11 = 55."]];
+let qi=0;const showQ=keep=>{put("#qq",_T(`Завдання ${qi+1} із ${Q.length}. ${Q[qi][0]}`,`Task ${qi+1} of ${Q.length}. ${QE[qi][0]}`));if(!keep){$("#qa").value="";put("#qout","")}};
+$("#qck").onclick=()=>{const[q,ex,expl]=_T("en","")?Q[qi]:QE[qi],a=$("#qa").value.trim().toLowerCase(),ok=a===Q[qi][1]||(Q[qi][1]==="ні"&&(a==="нет"||a==="no"))||(Q[qi][1]==="так"&&a==="yes");
+ const r=ok?_T("Правильно!","Correct!"):_T(`Неправильно. Правильна відповідь: ${ex}.`,`Incorrect. The correct answer is: ${ex}.`);put("#qout",r+"\n"+expl);hadd(_T("Практичне завдання","Practice task"),q,_T(`Відповідь користувача: ${a}\n${r}\n${expl}`,`User's answer: ${a}\n${r}\n${expl}`))};
 $("#qnx").onclick=()=>{qi=(qi+1)%Q.length;showQ()};showQ();
 
 // ---- проєкти ----
 $("#pex").onclick=()=>{$("#pj").value=JSON.stringify({format:"MATHCRYPT_PROJECT_V1",saved_at:new Date().toISOString(),
- diophantine:{a:$("#da").value,b:$("#db").value,c:$("#dc").value},rsa:{p:$("#rp").value,q:$("#rq").value,e:$("#re").value},rsa_message:$("#rm").value,history:H},null,1);say("#pst","Проєкт експортовано в поле вище.",1)};
-$("#pcp").onclick=async()=>{try{await navigator.clipboard.writeText($("#pj").value);say("#pst","Скопійовано.",1)}catch(e){$("#pj").select();say("#pst","Виділено текст — скопіюйте вручну (Ctrl+C).")}};
+ diophantine:{a:$("#da").value,b:$("#db").value,c:$("#dc").value},rsa:{p:$("#rp").value,q:$("#rq").value,e:$("#re").value},rsa_message:$("#rm").value,history:H},null,1);say("#pst",_T("Проєкт експортовано в поле вище.","Project exported to the field above."),1)};
+$("#pcp").onclick=async()=>{try{await navigator.clipboard.writeText($("#pj").value);say("#pst",_T("Скопійовано.","Copied."),1)}catch(e){$("#pj").select();say("#pst",_T("Виділено текст — скопіюйте вручну (Ctrl+C).","Text selected — copy it manually (Ctrl+C)."))}};
 $("#pim").onclick=()=>{try{const d=JSON.parse($("#pj").value);
- if(!d||d.format!=="MATHCRYPT_PROJECT_V1")throw Error("Невідомий формат проєкту.");
- if(typeof d.diophantine!=="object"||typeof d.rsa!=="object"||!Array.isArray(d.history))throw Error("У файлі відсутні потрібні поля.");
+ if(!d||d.format!=="MATHCRYPT_PROJECT_V1")throw Error(_T("Невідомий формат проєкту.","Unknown project format."));
+ if(typeof d.diophantine!=="object"||typeof d.rsa!=="object"||!Array.isArray(d.history))throw Error(_T("У файлі відсутні потрібні поля.","Required fields are missing in the file."));
  ["a","b","c"].forEach(k=>$("#d"+k).value=d.diophantine[k]??"");["p","q","e"].forEach(k=>$("#r"+k).value=d.rsa[k]??"");$("#rm").value=d.rsa_message??"";
  H=d.history.filter(v=>v&&["time","kind","summary","details"].every(k=>k in v)).slice(0,300);saveH();renderH();
- Object.assign(R,{n:null,d:null,e:null,enc:null});say("#pst","Проєкт відкрито. Для RSA натисніть «Створити ключі».",1)}catch(x){say("#pst","Помилка відкриття: "+x.message)}};
+ Object.assign(R,{n:null,d:null,e:null,enc:null});say("#pst",_T("Проєкт відкрито. Для RSA натисніть «Створити ключі».","Project opened. For RSA press “Create keys”."),1)}catch(x){say("#pst",_T("Помилка відкриття: ","Error opening: ")+x.message)}};
 
 renderH();{const[t,d]=solveDio(35n,22n,1n);put("#dout",t);graph(d)}genKeys();
+/* v7.0.0: re-render the outputs of the original tabs when the interface language changes (no new history entries) */
+document.addEventListener("mc5:lang",()=>{try{renderH();
+ if(["da","db","dc"].every(k=>isInt($("#"+k).value))){const[t,d]=solveDio(...["da","db","dc"].map(k=>BigInt($("#"+k).value.trim())));put("#dout",t);graph(d)}
+ if(R.n!==null){try{const[p,q,e]=rsaIn(),[n,phi,d]=makeKeys(p,q,e);if(n===R.n&&e===R.e){put("#rkey",rsaKeyText(p,q,e,n,phi,d));put("#rout",_T("Ключі створено. Тепер натисніть «Зашифрувати текст».","Keys created. Now press “Encrypt text”."))}}catch(x){}}
+ $$("#ts option").forEach(o=>{o.textContent=_T(o.value,THN[o.value]||o.value)});thShow();showQ(true);
+ if(!G)put("#gp",_T("Натисніть «Нове завдання»","Press “New task”"));
+}catch(x){console.error(x)}});
 </script>
 <script>
 (()=>{try{const T=window.THREE;if(!T)return;
@@ -684,7 +717,7 @@ requestAnimationFrame(loop);
 <script>
 /* ===== MATHCRYPT 5.0 — ядро: i18n, BigInt-математика, графіки, архів, вкладки ===== */
 (()=>{'use strict';
-const M5=window.M5={ver:'7.0.0-rc.1',mods:{},rerun:{}};
+const M5=window.M5={ver:'7.0.0',mods:{},rerun:{}};
 const q=s=>document.querySelector(s),qa=s=>[...document.querySelectorAll(s)];
 M5.q=q;M5.qa=qa;
 /* ---------- i18n ---------- */
@@ -881,7 +914,7 @@ const HTML=`
 <div class="err" id="lerr"></div>
 <div class="grid2"><div><h2>⟦Хід розв’язання|Solution steps⟧</h2><pre id="lout"></pre></div><div><h2>⟦Вплив коефіцієнтів|Influence of coefficients⟧</h2><div id="linf"></div></div></div>
 <h2>⟦Інтерактивний графік цілих розв’язків|Interactive graph of integer solutions⟧</h2>
-<div class="row"><button class="b" id="lzi">⟦Збільшити|Zoom in⟧ +</button><button class="b" id="lzo">⟦Зменшити|Zoom out⟧ −</button><button class="b" id="lzr">⟦Скинути вид|Reset view⟧</button><button class="b" id="lfs">⟦На весь екран|Fullscreen⟧</button><button class="b" id="lpng">⟦Графік PNG|Graph PNG⟧</button><button class="b" id="lsvg">⟦Графік SVG|Graph SVG⟧</button></div>
+<div class="row"><button class="b" id="lzi"><span>⟦Збільшити|Zoom in⟧</span> +</button><button class="b" id="lzo"><span>⟦Зменшити|Zoom out⟧</span> −</button><button class="b" id="lzr">⟦Скинути вид|Reset view⟧</button><button class="b" id="lfs">⟦На весь екран|Fullscreen⟧</button><button class="b" id="lpng">⟦Графік PNG|Graph PNG⟧</button><button class="b" id="lsvg">⟦Графік SVG|Graph SVG⟧</button></div>
 <div class="gbox" id="lgbox"><div id="lg" tabindex="0" aria-label="graph" role="img"></div></div>
 <div class="note" id="lhov" aria-live="polite">⟦Наведіть курсор на точку. Колесо — масштаб, перетягування — зсув, стрілки та +/− на клавіатурі.|Hover over a point. Wheel zooms, drag pans, arrow keys and +/− work on the keyboard.⟧</div>
 <h2>⟦Підрахунок розв’язків у діапазоні|Count solutions in a range⟧</h2>
@@ -911,7 +944,7 @@ function analyse(){
  else{
   L.push('');L.push(T('1) НСД(a, b) за розширеним алгоритмом Евкліда:','1) gcd(a, b) via the extended Euclidean algorithm:'));
   D.steps.forEach((s,i)=>L.push('   '+(i+1)+') '+s.a+' = '+s.q+'·'+s.b+' + '+s.r));
-  L.push('   НСД(|a|,|b|) = '+D.g);
+  L.push('   '+T('НСД','gcd')+'(|a|,|b|) = '+D.g);
   L.push(T('2) Коефіцієнти Безу: ','2) Bézout coefficients: ')+a+'·('+D.x+') + ('+b+')·('+D.y+') = '+D.g+'  ✓ '+(a*D.x+b*D.y===D.g));
   L.push(T('3) Умова розв’язності: НСД | c → ','3) Solvability condition: gcd | c → ')+D.g+' | '+c+' : '+(D.ok?T('так','yes'):T('ні','no')));
   if(D.ok){L.push(T('4) Частковий розв’язок: ','4) Particular solution: ')+'x₀ = '+D.x0+', y₀ = '+D.y0+'   ('+T('перевірка: ','check: ')+(a*D.x0+b*D.y0)+' = '+c+' ✓)');
@@ -927,7 +960,7 @@ function analyse(){
 function influence(){const C=LAB.cur;if(!C||C.all||(C.a===0n&&C.b===0n)){html('linf','');return}
  const{a,b,c}=C,g=gcd(a,b),sx=b/g,sy=-a/g,dist=Math.hypot(Number(sx),Number(sy)),len=Math.hypot(Number(a),Number(b));
  let h='<p>'+T('Крок вздовж прямої між сусідніми цілими точками: ','Step between neighbouring lattice points: ')+'(Δx, Δy) = ('+sx+', '+sy+'), '+T('довжина ','length ')+dist.toPrecision(5)+'. '+T('Чим більший НСД, тим рідше точки; чим більші |a|,|b| при НСД=1, тим далі точки одна від одної.','The larger the gcd, the sparser the points; with gcd = 1, larger |a|, |b| push points further apart.')+'</p>';
- h+='<p>'+T('Щільність цілих точок на прямій: ','Density of lattice points on the line: ')+'НСД/√(a²+b²) = '+g+'/'+len.toPrecision(5)+' = '+(Number(g)/len).toPrecision(4)+' '+T('на одиницю довжини','per unit length')+'.</p>';
+ h+='<p>'+T('Щільність цілих точок на прямій: ','Density of lattice points on the line: ')+T('НСД','gcd')+'/√(a²+b²) = '+g+'/'+len.toPrecision(5)+' = '+(Number(g)/len).toPrecision(4)+' '+T('на одиницю довжини','per unit length')+'.</p>';
  const rows=[];for(let k=1n;k<=6n;k++){const gg=g*k;rows.push(['k = '+k,(k*a)+'x + ('+(k*b)+')y = '+c,gg,c%gg===0n?T('так','yes'):T('ні','no')])}
  h+='<b>'+T('Масштабування (k·a, k·b): розв’язність','Scaling (k·a, k·b): solvability')+'</b>'+M5.table(['k',T('рівняння','equation'),T('НСД','gcd'),T('розв’язне','solvable')],rows);
  const r2=[];for(let d=-5n;d<=5n;d++){const D2=dio(a,b,c+d);r2.push([c+d,D2.ok?T('так','yes'):T('ні','no'),D2.ok?(D2.all?'—':D2.x0+'; '+D2.y0):'—'])}
@@ -2311,7 +2344,7 @@ const PF=[
   P('Із d ≤ g і g ≤ d випливає d = g. Тому g = ax₀ + by₀ і g — найменший додатний елемент S. ∎','From d ≤ g and g ≤ d we get d = g. Thus g = ax₀ + by₀, and g is the least positive element of S. ∎'),
   P('Конструктивність: розширений алгоритм Евкліда обчислює x₀, y₀ за O(log min(a, b)) кроків, підтримуючи інваріант ax + by = rᵢ для кожної остачі rᵢ.','Constructiveness: the extended Euclidean algorithm computes x₀, y₀ in O(log min(a, b)) steps, maintaining the invariant ax + by = rᵢ for every remainder rᵢ.')],
  fields:[['a','a','240'],['b','b','46']],
- demo(){const a=bigv('pa'),b=bigv('pb');if(a===0n&&b===0n)throw Error('a, b ≠ 0');if(abs(a)>20000n||abs(b)>20000n)throw Error('|a|, |b| ≤ 20000');const r=xgcd(a,b),o=[];o.push('g = НСД('+a+', '+b+') = '+r.g);o.push(a+'·('+r.x+') + '+b+'·('+r.y+') = '+(a*r.x+b*r.y)+(a*r.x+b*r.y===r.g?' ✓':' ✗'));
+ demo(){const a=bigv('pa'),b=bigv('pb');if(a===0n&&b===0n)throw Error('a, b ≠ 0');if(abs(a)>20000n||abs(b)>20000n)throw Error('|a|, |b| ≤ 20000');const r=xgcd(a,b),o=[];o.push('g = '+T('НСД','gcd')+'('+a+', '+b+') = '+r.g);o.push(a+'·('+r.x+') + '+b+'·('+r.y+') = '+(a*r.x+b*r.y)+(a*r.x+b*r.y===r.g?' ✓':' ✗'));
   const B=Number(abs(a)>abs(b)?abs(a):abs(b));let best=null;const A=Number(a),Bn=Number(b);for(let x=-B;x<=B;x++)for(let y=-B;y<=B;y++){const v=A*x+Bn*y;if(v>0&&(best===null||v<best))best=v}
   o.push(T('Перебір |x|, |y| ≤ ','Brute force over |x|, |y| ≤ ')+B+T(': найменше додатне ax + by = ',': smallest positive ax + by = ')+best+(BigInt(best)===r.g?' ✓':' ✗'));return{lines:o,ok:a*r.x+b*r.y===r.g&&BigInt(best)===r.g}}},
 {id:'diophantine',title:P('Критерій розв’язності ax + by = c','Solvability criterion for ax + by = c'),
@@ -2403,7 +2436,7 @@ const AV=`<h2>⟦Інтерактивний візуалізатор алгор�
 <p class="lead">⟦Кожен кадр — реальний стан виконання алгоритму (не заздалегідь намальована анімація): підсвічується рядок псевдокоду, показуються змінні та виконана операція. Результат у кінці звіряється з незалежною бібліотечною реалізацією.|Every frame is the real execution state of the algorithm (not a pre-drawn animation): the pseudocode line is highlighted, variables and the performed operation are shown. The final result is cross-checked against an independent library implementation.⟧</p>
 <div class="row"><label>⟦Алгоритм|Algorithm⟧<select id="avsel"></select></label><span class="row" id="avf"></span><button class="b m" id="avgo">⟦Побудувати|Build⟧</button></div><div class="err" id="averr"></div>
 <div class="avgrid"><div><h2>⟦Псевдокод|Pseudocode⟧</h2><pre id="avcode" class="avcode"></pre></div><div><h2>⟦Змінні|Variables⟧</h2><div id="avvars"></div><div class="note" id="avop"></div><div id="avgridv"></div></div></div>
-<div class="row"><button class="b" id="avfirst">⏮</button><button class="b" id="avprev">◀</button><button class="b m" id="avplay">▶ ⟦Грати|Play⟧</button><button class="b" id="avnext">▶|</button><button class="b" id="avlast">⏭</button><input type="range" id="avsl" min="0" max="0" value="0" style="flex:1;min-width:140px"><label>⟦Швидкість|Speed⟧<select id="avspd"><option value="1200">0.5×</option><option value="600" selected>1×</option><option value="250">2×</option><option value="100">5×</option></select></label><span class="mut" id="avcnt"></span></div><div id="avres" class="note"></div>`;
+<div class="row"><button class="b" id="avfirst">⏮</button><button class="b" id="avprev">◀</button><button class="b m" id="avplay">▶ <span>⟦Грати|Play⟧</span></button><button class="b" id="avnext">▶|</button><button class="b" id="avlast">⏭</button><input type="range" id="avsl" min="0" max="0" value="0" style="flex:1;min-width:140px"><label>⟦Швидкість|Speed⟧<select id="avspd"><option value="1200">0.5×</option><option value="600" selected>1×</option><option value="250">2×</option><option value="100">5×</option></select></label><span class="mut" id="avcnt"></span></div><div id="avres" class="note"></div>`;
 const rtxt=(a,k)=>a.map(x=>String(x)).join(' ');
 const ALGS={
 euclid:{title:P('Алгоритм Евкліда (НСД)','Euclidean algorithm (gcd)'),fields:[['a','a','252'],['b','b','105']],code:['while b ≠ 0:','    r ← a mod b','    a ← b','    b ← r','return a'],
@@ -2439,7 +2472,7 @@ function avDraw(){const A=ALGS[AVS.id],fr=AVS.fr[AVS.i];if(!fr)return;q('#avcode
  if(fr.grid){const g=fr.grid;let h='<div class="sv">';for(let i=2;i<=g.n;i++)h+='<span class="sc'+(g.mk[i]?' pr':' co')+(i===g.cur?' cur':'')+(i===g.hl?' hl':'')+'">'+i+'</span>';q('#avgridv').innerHTML=h+'</div>'}else q('#avgridv').innerHTML='';
  q('#avsl').max=AVS.fr.length-1;q('#avsl').value=AVS.i;q('#avcnt').textContent=T('Кадр ','Frame ')+(AVS.i+1)+' / '+AVS.fr.length;
  if(AVS.i===AVS.fr.length-1&&AVS.res)q('#avres').innerHTML='<b>'+esc(T('Результат: ','Result: '))+'</b>'+esc(AVS.res.result)+'<br>'+(AVS.res.check?'✓ ':'✗ ')+esc(T('Перевірка: ','Check: ')+AVS.res.checkTxt);else q('#avres').textContent=''}
-function avStop(){if(AVS.timer){clearInterval(AVS.timer);AVS.timer=null}q('#avplay').innerHTML=I('▶ ⟦Грати|Play⟧');M5.setLang&&M5.setLang(M5.lang())}
+function avStop(){if(AVS.timer){clearInterval(AVS.timer);AVS.timer=null}q('#avplay').innerHTML=I('▶ <span>⟦Грати|Play⟧</span>');M5.setLang&&M5.setLang(M5.lang())}
 function avBuild(){try{say('averr','');avStop();const f={};qa('#avf input').forEach(i=>f[i.dataset.k]=i.value.trim());for(const k in f)if(!/^\d+$/.test(f[k]))throw Error(T('Лише невід’ємні цілі числа.','Non-negative integers only.'));const r=ALGS[AVS.id].build(f);AVS.fr=r.fr;AVS.res=r;AVS.i=0;avDraw()}catch(e){say('averr',e.message)}}
 M5.addTab('viz','Візуалізатор алгоритмів','Algorithm Visualizer',AV,()=>{const sel=q('#avsel'),fill=()=>{const c=sel.value||'euclid';sel.innerHTML=Object.keys(ALGS).map(k=>'<option value="'+k+'">'+esc(L(ALGS[k].title))+'</option>').join('');sel.value=c};fill();avFields();
  sel.onchange=()=>{avFields();avBuild()};q('#avgo').onclick=avBuild;q('#avfirst').onclick=()=>{avStop();AVS.i=0;avDraw()};q('#avlast').onclick=()=>{avStop();AVS.i=AVS.fr.length-1;avDraw()};q('#avprev').onclick=()=>{avStop();if(AVS.i>0)AVS.i--;avDraw()};q('#avnext').onclick=()=>{avStop();if(AVS.i<AVS.fr.length-1)AVS.i++;avDraw()};q('#avsl').oninput=()=>{avStop();AVS.i=+q('#avsl').value;avDraw()};
@@ -2814,7 +2847,7 @@ const vtxt=v=>'('+v.join(', ')+')';
 const HT=`<h2>⟦Розширена лабораторія діофантових рівнянь|Advanced Diophantine Laboratory⟧</h2>
 <p class="lead">⟦Лінійні діофантові рівняння та системи з будь-якою кількістю змінних, нормальні форми Сміта та Ерміта, лінійні порівняння, цілочисельна оптимізація в обмеженій області, геометрія розв’язків і 3D-візуалізація. Усі результати перевіряються підстановкою. Для нелінійних рівнянь чітко розрізняється обмежений пошук і доведення відсутності розв’язків.|Linear Diophantine equations and systems with any number of variables, Smith and Hermite normal forms, linear congruences, bounded integer optimisation, geometry of solutions and 3D visualisation. Every result is verified by substitution. For nonlinear equations a bounded search is clearly distinguished from a proof of non-existence.⟧</p>
 <h2>⟦1. Система A·x = b над ℤ|1. System A·x = b over ℤ⟧</h2>
-<p class="mut">⟦Один рядок — одне рівняння: коефіцієнти через пробіл, потім «|» і права частина. Приклад: 2 3 5 | 11 (рівняння 2x₁ + 3x₂ + 5x₃ = 11).|One line per equation: coefficients separated by spaces, then “|” and the right-hand side. Example: 2 3 5 | 11 (the equation 2x₁ + 3x₂ + 5x₃ = 11).⟧</p>
+<p class="mut">⟦Один рядок — одне рівняння: коефіцієнти через пробіл, потім|One line per equation: coefficients separated by spaces, then⟧ <code>|</code> ⟦і права частина. Приклад:|and the right-hand side. Example:⟧ <code>2 3 5 | 11</code> ⟦(рівняння 2x₁ + 3x₂ + 5x₃ = 11).|(the equation 2x₁ + 3x₂ + 5x₃ = 11).⟧</p>
 <textarea class="w" id="dasys" rows="3">2 3 5 | 11
 1 -1 2 | 3</textarea>
 <div class="row"><button class="b m" id="dasolve">⟦Розв’язати|Solve⟧</button><button class="b" id="daex1">⟦Приклад: 1 рівняння, 3 змінні|Example: 1 equation, 3 variables⟧</button><button class="b" id="daex2">⟦Приклад: несумісна система|Example: unsolvable system⟧</button></div>
@@ -2916,7 +2949,7 @@ const SWF=[['title','Назва програми|Program title'],['version','В�
 const VERSIONS=[{v:'5.0',ua:'Пошукова лабораторія, порівняльний аналіз алгоритмів (Web Worker), Пелль, КТО, ланцюгові дроби, криптолабораторія (RSA, Діффі — Гелман, ECC, хеші, класичні шифри), архів, генератор звітів, режим захисту, автотести.',en:'Research lab, algorithm benchmark (Web Worker), Pell, CRT, continued fractions, crypto lab (RSA, Diffie–Hellman, ECC, hashes, classic ciphers), archive, report generator, defence mode, automatic tests.',date:''},{v:'6.0 (етап 1 / stage 1)',ua:'Дослідник теорії чисел, обсерваторія простих, ґратки (Гаусс, LLL), математичний термінал, Ctrl+K, розширені тести.',en:'Number theory explorer, prime observatory, lattices (Gauss, LLL), mathematical terminal, Ctrl+K, extended tests.',date:'2026-11-24'},{v:'6.0 (етап 2 / stage 2)',ua:'Статистичний центр, лабораторія складності, центр доведень, візуалізатор алгоритмів, автоматичні експерименти A–F (Web Worker), науковий журнал (IndexedDB).',en:'Statistical centre, complexity lab, proof centre, algorithm visualiser, automated experiments A–F (Web Worker), research notebook (IndexedDB).',date:'2026-11-24'},{v:'6.0 (етап 3a / stage 3a)',ua:'Розширена лабораторія діофантових рівнянь (форми Сміта та Ерміта), наукові звіти A4, центр публікацій, резервні копії даних.',en:'Advanced Diophantine laboratory (Smith and Hermite forms), A4 scientific reports, publications centre, data backups.',date:'2026-11-24'},{v:'6.0 (етап 3b / stage 3b)',ua:'Розширена статистика (Шапіро — Уілк, Манн — Вітні, Вілкоксон, Краскел — Уолліс, ANOVA, bootstrap, регресії, потужність, кореляції), квантова лабораторія (симулятор вектора стану, QFT, Шор, Гровер), постквантова лабораторія (LWE, Module-LWE з NTT, атака через LLL, хеш-підпис Лампорта).',en:'Advanced statistics (Shapiro–Wilk, Mann–Whitney, Wilcoxon, Kruskal–Wallis, ANOVA, bootstrap, regressions, power, correlations), quantum lab (state-vector simulator, QFT, Shor, Grover), post-quantum lab (LWE, Module-LWE with NTT, LLL attack, Lamport hash signature).',date:'2026-11-24'},{v:'6.0 (етап 3c / stage 3c)',ua:'Панель, карта дисциплін, режим захисту 2.0, PWA (manifest, Service Worker).',en:'Dashboard, knowledge graph, defence mode 2.0, PWA (manifest, Service Worker).',date:'2026-11-24'},{v:'6.0 (фінал / final)',ua:'Пакети відтворюваності (ZIP, імпорт, повторний запуск), розбиття великих таблиць у звітах і повні дані в додатку, безпечний SVG, обмеження ресурсів, аудит, відкрита документація.',en:'Reproducibility packages (ZIP, import, re-run), splitting of large report tables and full data in the appendix, safe SVG, resource limits, audit, open documentation.',date:'2026-11-24'}];
 const STD={knuth:{type:'book',authors:'Knuth, Donald E.',title:'The Art of Computer Programming, Vol. 2: Seminumerical Algorithms, 3rd ed.',publisher:'Addison-Wesley',year:'1997'},cohen:{type:'book',authors:'Cohen, Henri',title:'A Course in Computational Algebraic Number Theory (Graduate Texts in Mathematics 138)',publisher:'Springer',year:'1993'},hw:{type:'book',authors:'Hardy, G. H.; Wright, E. M.',title:'An Introduction to the Theory of Numbers, 6th ed.',publisher:'Oxford University Press',year:'2008',note:'Revised by D. R. Heath-Brown and J. H. Silverman'},fips:{type:'report',authors:'National Institute of Standards and Technology',title:'Secure Hash Standard (SHS), FIPS PUB 180-4',publisher:'NIST',year:'2015',doi:'10.6028/NIST.FIPS.180-4'},lll:{type:'article',authors:'Lenstra, A. K.; Lenstra, H. W.; Lovász, L.',title:'Factoring polynomials with rational coefficients',container:'Mathematische Annalen',volume:'261',issue:'4',pages:'515-534',year:'1982',doi:'10.1007/BF01457454'},pell:{type:'article',authors:'Lenstra, H. W.',title:'Solving the Pell equation',container:'Notices of the American Mathematical Society',volume:'49',issue:'2',pages:'182-192',year:'2002'},apostol:{type:'book',authors:'Apostol, Tom M.',title:'Introduction to Analytic Number Theory (Undergraduate Texts in Mathematics)',publisher:'Springer',year:'1976',doi:'10.1007/978-1-4757-5579-4'},mg:{type:'book',authors:'Micciancio, Daniele; Goldwasser, Shafi',title:'Complexity of Lattice Problems: A Cryptographic Perspective (The Kluwer International Series in Engineering and Computer Science 671)',publisher:'Kluwer Academic Publishers',year:'2002'},webster:{type:'conference',authors:'Webster, A. F.; Tavares, Stafford E.',title:'On the design of S-boxes',container:'Advances in Cryptology — CRYPTO ’85, LNCS 218 (H. C. Williams, ed.)',pages:'523-534',publisher:'Springer',year:'1986',doi:'10.1007/3-540-39799-X_41'}};
 M5.STDREFS=STD;
-const emptyPub=()=>({meta:Object.fromEntries(META.map(m=>[m[0],''])),refs:[],software:{title:'MATHCRYPT 6.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography',version:'6.0.0',authors:'',year:'',url:'',doi:''}});
+const emptyPub=()=>({meta:Object.fromEntries(META.map(m=>[m[0],''])),refs:[],software:{title:'MATHCRYPT 7.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography',version:'7.0.0',authors:'',year:'',url:'',doi:''}});
 function loadPub(){try{const v=JSON.parse(localStorage.getItem(PK)||'null');if(v&&v.meta){const e=emptyPub();return{meta:Object.assign(e.meta,v.meta),refs:Array.isArray(v.refs)?v.refs:[],software:Object.assign(e.software,v.software||{})}}}catch(e){}return emptyPub()}
 function savePub(p){try{localStorage.setItem(PK,JSON.stringify(p));return true}catch(e){return false}}
 const splitAuth=s=>String(s||'').split(/\s*;\s*|\s+and\s+/i).map(x=>x.trim()).filter(Boolean);
@@ -3616,7 +3649,7 @@ M5.graph={NODES,EDGES,bfs(a,b){if(!NI[a]||!NI[b])return null;const prev={[a]:nul
 const GS={sel:null,hl:new Set(),zoom:1,tx:0,ty:0,path:null};
 const GPH=`<h2>⟦Карта математичних дисциплін|Mathematical Knowledge Graph⟧</h2>
 <p class="lead">⟦Вузли — поняття, ребра — реальні математичні зв’язки (підписані). Клік по вузлу виділяє сусідів і відкриває опис; з опису можна перейти до інструмента, теорії чи доведення. Колесо миші або кнопки — масштаб, перетягування або стрілки — переміщення, пошук підсвічує вузли.|Nodes are concepts, edges are real mathematical relations (labelled). Clicking a node highlights its neighbours and opens a description; from it you can jump to the tool, theory or proof. Mouse wheel or buttons — zoom, drag or arrow keys — pan, search highlights nodes.⟧</p>
-<div class="row"><label>⟦Пошук|Search⟧<input class="s" id="gsr" placeholder="RSA, Евклід…" style="min-width:180px"></label><button class="b sm" id="gzi">＋</button><button class="b sm" id="gzo">−</button><button class="b sm" id="gzr">⟦Скинути вид|Reset view⟧</button><label>⟦Шлях від|Path from⟧<select id="gpa"></select></label><label>⟦до|to⟧<select id="gpb"></select></label><button class="b" id="gpg">⟦Показати найкоротший зв’язок|Show shortest connection⟧</button></div>
+<div class="row"><label>⟦Пошук|Search⟧<input class="s" id="gsr" placeholder="RSA, Евклід…" data-ph="RSA, Евклід…" data-phen="RSA, Euclid…" style="min-width:180px"></label><button class="b sm" id="gzi">＋</button><button class="b sm" id="gzo">−</button><button class="b sm" id="gzr">⟦Скинути вид|Reset view⟧</button><label>⟦Шлях від|Path from⟧<select id="gpa"></select></label><label>⟦до|to⟧<select id="gpb"></select></label><button class="b" id="gpg">⟦Показати найкоротший зв’язок|Show shortest connection⟧</button></div>
 <div class="grid2"><div class="gwrap wide" id="gsvg" tabindex="0" aria-label="Knowledge graph"></div><div id="ginfo" aria-live="polite"></div></div>`;
 function gRender(){const host=q('#gsvg');if(!host)return;const W=1000,H=680,sel=GS.sel,nb=sel?new Set([sel].concat(M5.graph.neighbors(sel))):null,pe=new Set();if(GS.path)for(let i=0;i<GS.path.length-1;i++){const a=GS.path[i],b=GS.path[i+1];EDGES.forEach((e,k)=>{if((e[0]===a&&e[1]===b)||(e[0]===b&&e[1]===a))pe.add(k)})}
  let s='<svg viewBox="0 0 '+W+' '+H+'" role="group" aria-label="Knowledge graph" style="min-width:0;width:100%;border:0;background:var(--bg)"><g transform="translate('+GS.tx+' '+GS.ty+') scale('+GS.zoom+')">';
@@ -3641,7 +3674,7 @@ M5.addTab('graph','Карта дисциплін','Knowledge Graph',GPH,()=>{con
 const DPH=`<h2>⟦Дослідницька панель|Research Dashboard⟧</h2>
 <p class="lead">⟦Усі числа нижче — реальні лічильники вашого браузера (localStorage) та вмісту архіву; нічого не вигадано. «Запуски обчислень» — це кількість натискань основних кнопок у вкладках інструментів (не кількість арифметичних операцій). Лічильники ведуться з моменту оновлення до цієї версії; запуск вбудованих тестів їх не збільшує.|All numbers below are real counters of your browser (localStorage) and the archive content; nothing is invented. “Computation launches” is the number of presses of primary buttons in tool tabs (not a count of arithmetic operations). Counters run from the moment of the update to this version; running the built-in tests does not increase them.⟧</p>
 <div class="kpis" id="dkpi"></div>
-<div class="row"><label>⟦Глобальний пошук інструментів|Global tool search⟧<input class="s" id="dsr" placeholder="RSA, Шапіро, LLL…" style="min-width:220px"></label><button class="b" id="dmap">⟦Карта дисциплін|Knowledge graph⟧</button><button class="b" id="ddef">⟦Режим захисту 2.0|Defense mode 2.0⟧</button></div>
+<div class="row"><label>⟦Глобальний пошук інструментів|Global tool search⟧<input class="s" id="dsr" placeholder="RSA, Шапіро, LLL…" data-ph="RSA, Шапіро, LLL…" data-phen="RSA, Shapiro, LLL…" style="min-width:220px"></label><button class="b" id="dmap">⟦Карта дисциплін|Knowledge graph⟧</button><button class="b" id="ddef">⟦Режим захисту 2.0|Defense mode 2.0⟧</button></div>
 <h3>⟦Інструменти (★ — в обране)|Tools (★ — favourite)⟧</h3><div id="dtools" class="dgrid"></div>
 <div class="grid2"><div><h3>⟦Обране|Favourites⟧</h3><div id="dfav"></div><h3>⟦Нещодавно використані модулі|Recently used modules⟧</h3><div id="drec"></div></div><div><h3>⟦Останні збережені дослідження|Latest saved studies⟧</h3><div id="darc"></div><h3>⟦Миттєва карта дисциплін|Discipline map preview⟧</h3><div id="dmini" class="wide"></div></div></div>`;
 const tabBtn=id=>[...qa('#tabs button[data-t]')].find(b=>b.dataset.t===id);
@@ -3879,25 +3912,26 @@ tt('Захист ресурсів: LLL і рівняння Пелля мають
 
 </script>
 <script>
-/* ===== MATHCRYPT 6.0: DOI наукового програмного забезпечення (Zenodo), DOI-бейдж, вкладка «Про програму», «Cite this software» ===== */
+/* ===== MATHCRYPT 7.0 (since 6.0): DOI наукового програмного забезпечення (Zenodo), DOI-бейдж, вкладка «Про програму», «Cite this software» ===== */
 (()=>{'use strict';
 const M5=window.M5;const{q,qa,T,esc,I}=M5;
 
 /* Єдине джерело метаданних публікації. Щоб змінити автора/назву — правте лише цей об’єкт
    (і CITATION.cff / README у корені проєкту). */
 const ZEN=Object.freeze({
- title:'MATHCRYPT 6.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography',
+ title:'MATHCRYPT 7.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography',
  authors:Object.freeze([Object.freeze({family:'Uzkykh',given:'Mykyta',orcid:''})]), // ORCID — необов’язкове поле; показується лише якщо заповнене
- version:'6.0.0',
+ version:'7.0.0',
  year:'2026',
  publisher:'Zenodo',
  type:'Software',
- doi:'10.5281/zenodo.24540765',
- url:'https://doi.org/10.5281/zenodo.24540765',
- record:'24540765',
+ doi:'10.5281/zenodo.24540764',
+ url:'https://doi.org/10.5281/zenodo.24540764',
+ record:'24540764',
  platform:'https://quiet-haupia-3167e1.netlify.app',
  kind:'DOI наукового програмного забезпечення',
  kindEn:'DOI of the scientific software',
+ versionDoi:'PENDING', // v7.0.0: DOI of this exact version is assigned by Zenodo on deposit; until then the concept DOI (all versions) is cited
  date:''              // дата публікації — необов’язкове поле; показується лише якщо заповнене
 });
 M5.ZENODO=ZEN;
@@ -3941,7 +3975,7 @@ M5.doiBadge=badge;
 function openCite(){let d=q('#citedlg');
  if(!d){d=document.createElement('div');d.id='citedlg';
   d.innerHTML=I('<div class="dlg" role="dialog" aria-modal="true" aria-labelledby="cdt"><h2 id="cdt">Cite this software</h2>'+
-  '<p class="mut">⟦Бібліографічне посилання на MATHCRYPT 6.0 (Zenodo). Оберіть формат і натисніть «Копіювати».|Bibliographic reference to MATHCRYPT 6.0 (Zenodo). Choose a format and press “Copy”.⟧</p>'+
+  '<p class="mut">⟦Бібліографічне посилання на MATHCRYPT 7.0 (Zenodo). Оберіть формат і натисніть «Копіювати».|Bibliographic reference to MATHCRYPT 7.0 (Zenodo). Choose a format and press “Copy”.⟧</p>'+
   '<div class="cdbadge"></div>'+
   FMT.map(f=>'<div class="cfmt"><div class="cfh"><b>'+f[1]+'</b><button class="b sm m" type="button" data-cc="'+f[0]+'">⟦Копіювати|Copy⟧</button></div><pre class="cpre" id="cp_'+f[0]+'" tabindex="0"></pre></div>').join('')+
   '<div class="row"><button class="b" type="button" id="cdbib">⟦Завантажити .bib|Download .bib⟧</button><a class="b" id="cdopen" target="_blank" rel="noopener noreferrer">⟦Відкрити на Zenodo|Open on Zenodo⟧</a><button class="b" type="button" id="cdx">⟦Закрити|Close⟧</button></div>'+
@@ -3958,7 +3992,7 @@ M5.openCite=openCite;M5.closeCite=closeCite;
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-cite]');if(b){e.preventDefault();openCite()}});
 
 /* ---------- блок публікації (повторно використовується) ---------- */
-const pubBlock=(id,heading)=>'<div class="zpub" id="'+id+'">'+(heading?'<h3>⟦MATHCRYPT 6.0 на Zenodo|MATHCRYPT 6.0 on Zenodo⟧</h3>':'')+
+const pubBlock=(id,heading)=>'<div class="zpub" id="'+id+'">'+(heading?'<h3>⟦MATHCRYPT на Zenodo|MATHCRYPT on Zenodo⟧</h3>':'')+
  '<div class="zrow">'+badge()+citeBtn()+'</div>'+
  '<p class="ztitle">'+esc(ZEN.title)+'</p>'+'<p class="zmeta"><span>⟦DOI наукового програмного забезпечення|DOI of the scientific software⟧</span>: <a href="'+ZEN.url+'" target="_blank" rel="noopener noreferrer">'+ZEN.doi+'</a><br><span>⟦Адреса DOI|DOI URL⟧</span>: <a href="'+ZEN.url+'" target="_blank" rel="noopener noreferrer">'+ZEN.url+'</a><br><span>⟦Онлайн-платформа|Online platform⟧</span>: <a href="'+ZEN.platform+'" target="_blank" rel="noopener noreferrer">'+ZEN.platform+'</a></p>'+'</div>';
 
@@ -3969,10 +4003,10 @@ const pubBlock=(id,heading)=>'<div class="zpub" id="'+id+'">'+(heading?'<h3>⟦M
 {const s=q('#t-dash');if(s){const w=document.createElement('div');w.innerHTML=I(pubBlock('zdash',true));const h2=s.querySelector('h2');(h2&&h2.nextElementSibling?h2.nextElementSibling:h2).after(w.firstChild)}}
 
 /* 3) Центр публікацій */
-{const s=q('#t-pub');if(s){const w=document.createElement('div');w.innerHTML=I('<div class="zpub" id="zpubc"><h2>⟦MATHCRYPT 6.0 на Zenodo|MATHCRYPT 6.0 on Zenodo⟧</h2>'+
+{const s=q('#t-pub');if(s){const w=document.createElement('div');w.innerHTML=I('<div class="zpub" id="zpubc"><h2>⟦MATHCRYPT на Zenodo|MATHCRYPT on Zenodo⟧</h2>'+
  '<div class="zrow">'+badge()+citeBtn()+'<button class="b" type="button" id="zfill">⟦Заповнити поля програми даними Zenodo|Fill the program fields from Zenodo⟧</button></div>'+
  '<p class="ztitle">'+esc(ZEN.title)+'</p>'+'<p class="zmeta"><span>⟦DOI наукового програмного забезпечення|DOI of the scientific software⟧</span>: <a href="'+ZEN.url+'" target="_blank" rel="noopener noreferrer">'+ZEN.doi+'</a><br><span>⟦Адреса DOI|DOI URL⟧</span>: <a href="'+ZEN.url+'" target="_blank" rel="noopener noreferrer">'+ZEN.url+'</a><br><span>⟦Онлайн-платформа|Online platform⟧</span>: <a href="'+ZEN.platform+'" target="_blank" rel="noopener noreferrer">'+ZEN.platform+'</a></p>'+
- '<p class="mut">⟦Кнопка заповнює порожні поля розділу «Програма MATHCRYPT (для цитування)» і замінює колишні типові значення («MATHCRYPT», «6.0») на повну назву та версію 6.0.0; інші введені вами дані не змінюються.|The button fills empty fields of “The MATHCRYPT program (for citation)” and replaces the former defaults (“MATHCRYPT”, “6.0”) with the full title and version 6.0.0; other data you entered is not changed.⟧</p></div>');
+ '<p class="mut">⟦Кнопка заповнює порожні поля розділу «Програма MATHCRYPT (для цитування)» і замінює колишні типові значення («MATHCRYPT», «6.0») на повну назву та версію 7.0.0; інші введені вами дані не змінюються.|The button fills empty fields of “The MATHCRYPT program (for citation)” and replaces the former defaults (“MATHCRYPT”, “6.0”) with the full title and version 7.0.0; other data you entered is not changed.⟧</p></div>');
  const lead=s.querySelector('.lead');(lead||s.querySelector('h2')).after(w.firstChild);
  q('#zfill').onclick=()=>{const v={title:ZEN.title,version:ZEN.version,authors:ZEN.authors.map(p=>p.family+', '+p.given).join('; '),year:ZEN.year,url:ZEN.url,doi:ZEN.doi};let n=0;
   const OLD={title:'MATHCRYPT',version:'6.0'}; /* колишні значення за замовчуванням — замінюються; введене користувачем — ні */
@@ -3981,7 +4015,7 @@ const pubBlock=(id,heading)=>'<div class="zpub" id="'+id+'">'+(heading?'<h3>⟦M
 
 /* 4) вкладка «Про програму» */
 const AH=`<h2>⟦Про програму|About⟧</h2>
-<p class="lead">⟦MATHCRYPT 6.0 — браузерна навчально-дослідницька платформа з теорії чисел, діофантових рівнянь і криптографії: від алгоритму Евкліда та RSA до ґраток, статистики, квантових і постквантових алгоритмів, з відтворюваними експериментами та науковими звітами. Працює без сервера: усі обчислення й дані — лише у вашому браузері.|MATHCRYPT 6.0 is a browser-based educational and research platform for number theory, Diophantine equations and cryptography: from the Euclidean algorithm and RSA to lattices, statistics, quantum and post-quantum algorithms, with reproducible experiments and scientific reports. It runs without a server: all computations and data stay in your browser.⟧</p>
+<p class="lead">⟦MATHCRYPT 7.0 — браузерна навчально-дослідницька платформа з теорії чисел, діофантових рівнянь і криптографії: від алгоритму Евкліда та RSA до ґраток, статистики, квантових і постквантових алгоритмів, з відтворюваними експериментами та науковими звітами. Працює без сервера: усі обчислення й дані — лише у вашому браузері.|MATHCRYPT 7.0 is a browser-based educational and research platform for number theory, Diophantine equations and cryptography: from the Euclidean algorithm and RSA to lattices, statistics, quantum and post-quantum algorithms, with reproducible experiments and scientific reports. It runs without a server: all computations and data stay in your browser.⟧</p>
 <div id="zabout"></div>
 <h3>⟦Відомості|Details⟧</h3><div id="zinfo"></div>
 <h3>⟦Ліцензії|Licenses⟧</h3><div id="zlic"></div>
@@ -4002,17 +4036,17 @@ M5.addTab('about','Про програму','About',AH,s=>{
  document.addEventListener('mc5:lang',info);document.addEventListener('mc5:tab',e=>{if(e.detail==='about')info()})});
 
 /* 5) нижня частина сайту */
-{const f=q('footer');if(f){const w=document.createElement('div');w.className='zfoot';w.innerHTML=I('<span>MATHCRYPT 6.0 ·</span> <span>⟦DOI наукового програмного забезпечення|DOI of the scientific software⟧</span><span>:</span> '+badge()+' <button class="b sm citebtn" type="button" data-cite="1" aria-haspopup="dialog">Cite this software</button> <a href="#t-about" data-zabout="1">⟦Про програму|About⟧</a>');f.appendChild(w);
+{const f=q('footer');if(f){const w=document.createElement('div');w.className='zfoot';w.innerHTML=I('<span>MATHCRYPT 7.0 ·</span> <span>⟦DOI наукового програмного забезпечення|DOI of the scientific software⟧</span><span>:</span> '+badge()+' <button class="b sm citebtn" type="button" data-cite="1" aria-haspopup="dialog">Cite this software</button> <a href="#t-about" data-zabout="1">⟦Про програму|About⟧</a>');f.appendChild(w);
  const lw=document.createElement('div');lw.className='zfoot zlicf';lw.innerHTML=I('<span>© '+LIC.year+' '+LIC.holder+'</span> · <span>⟦Код|Code⟧</span><span>:</span> <a rel="license noopener noreferrer" target="_blank" href="'+LIC.codeUrl+'">MIT</a> · <span>⟦Документація|Documentation⟧</span><span>:</span> <a rel="license noopener noreferrer" target="_blank" href="'+LIC.docsUrl+'">CC BY 4.0</a> · <span>⟦Сторонні компоненти — власні ліцензії|Third-party components — their own licenses⟧</span>');f.appendChild(lw);
  w.querySelector('[data-zabout]').onclick=e=>{e.preventDefault();M5.openTab('about');scrollTo({top:0,behavior:'smooth'})}}}
 
 /* ---------- автотести ---------- */
 const tt=M5.tt;
-tt('Zenodo: точні метадані (повна назва, автор, версія 6.0.0, рік, видавець, тип, DOI, платформа), постійне формулювання «DOI наукового програмного забезпечення», ORCID і дата порожні, об’єкт заморожений',()=>{try{ZEN.doi='x'}catch(e){}const a=ZEN.authors[0];return[[ZEN.title,a.family,a.given,ZEN.version,ZEN.year,ZEN.publisher,ZEN.type,ZEN.doi,ZEN.url,ZEN.platform,ZEN.kind,ZEN.kindEn,a.orcid===''&&ZEN.date===''].join('|'),'MATHCRYPT 6.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography|Uzkykh|Mykyta|6.0.0|2026|Zenodo|Software|10.5281/zenodo.24540765|https://doi.org/10.5281/zenodo.24540765|https://quiet-haupia-3167e1.netlify.app|DOI наукового програмного забезпечення|DOI of the scientific software|true']});
+tt('Zenodo: точні метадані (повна назва, автор, версія 7.0.0, рік, видавець, тип, DOI, платформа), постійне формулювання «DOI наукового програмного забезпечення», ORCID і дата порожні, об’єкт заморожений',()=>{try{ZEN.doi='x'}catch(e){}const a=ZEN.authors[0];return[[ZEN.title,a.family,a.given,ZEN.version,ZEN.year,ZEN.publisher,ZEN.type,ZEN.doi,ZEN.url,ZEN.platform,ZEN.kind,ZEN.kindEn,a.orcid===''&&ZEN.date===''].join('|'),'MATHCRYPT 7.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography|Uzkykh|Mykyta|7.0.0|2026|Zenodo|Software|10.5281/zenodo.24540764|https://doi.org/10.5281/zenodo.24540764|https://quiet-haupia-3167e1.netlify.app|DOI наукового програмного забезпечення|DOI of the scientific software|true']});
 tt('DOI-бейдж: клікабельний, веде на doi.org, відкривається в новій вкладці (rel=noopener), є в шапці, на панелі, у Центрі публікацій, у «Про програму» та в нижній частині',()=>{const where=['header','#t-dash','#t-pub','#t-about','footer'].map(s=>{const a=q(s+' a.doibadge');return!!a&&a.getAttribute('href')===ZEN.url&&a.target==='_blank'&&/noopener/.test(a.rel)});return[where.join(),'true,true,true,true,true']});
 tt('Кнопка «Cite this software» є в шапці, на панелі, у Центрі публікацій, у «Про програму» та в нижній частині',()=>[['header','#t-dash','#t-pub','#t-about','footer'].map(s=>!!q(s+' [data-cite]')).join(),'true,true,true,true,true']);
-tt('Цитування APA / IEEE: точний текст із повною назвою, версією 6.0.0 і DOI',()=>[[apa(),ieee()].join('\n'),'Uzkykh, M. (2026). MATHCRYPT 6.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography (Version 6.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24540765\nM. Uzkykh, \u201CMATHCRYPT 6.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography,\u201D version 6.0.0, Zenodo, 2026. doi: 10.5281/zenodo.24540765.']);
-tt('BibTeX: @software, ключ, збалансовані дужки, повна назва в подвійних дужках, поля author/year/publisher/version/doi/url; екранування спецсимволів',()=>{const b=bibtex();const bal=(b.match(/\{/g)||[]).length===(b.match(/\}/g)||[]).length;return[[/^@software\{uzkykh_2026_24540765,\n/.test(b),bal,b.includes('title     = {{'+ZEN.title+'}}'),/author\s*=\s*\{Uzkykh, Mykyta\}/.test(b),/year\s*=\s*\{2026\}/.test(b),/publisher\s*=\s*\{Zenodo\}/.test(b),/version\s*=\s*\{6\.0\.0\}/.test(b),/doi\s*=\s*\{10\.5281\/zenodo\.24540765\}/.test(b),/url\s*=\s*\{https:\/\/doi\.org\/10\.5281\/zenodo\.24540765\}/.test(b),bibEsc('A & B_1')].join(),'true,true,true,true,true,true,true,true,true,A \\& B\\_1']});
+tt('Цитування APA / IEEE: точний текст із повною назвою, версією 7.0.0 і DOI',()=>[[apa(),ieee()].join('\n'),'Uzkykh, M. (2026). MATHCRYPT 7.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography (Version 7.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24540764\nM. Uzkykh, \u201CMATHCRYPT 7.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography,\u201D version 7.0.0, Zenodo, 2026. doi: 10.5281/zenodo.24540764.']);
+tt('BibTeX: @software, ключ, збалансовані дужки, повна назва в подвійних дужках, поля author/year/publisher/version/doi/url; екранування спецсимволів',()=>{const b=bibtex();const bal=(b.match(/\{/g)||[]).length===(b.match(/\}/g)||[]).length;return[[/^@software\{uzkykh_2026_24540764,\n/.test(b),bal,b.includes('title     = {{'+ZEN.title+'}}'),/author\s*=\s*\{Uzkykh, Mykyta\}/.test(b),/year\s*=\s*\{2026\}/.test(b),/publisher\s*=\s*\{Zenodo\}/.test(b),/version\s*=\s*\{7\.0\.0\}/.test(b),/doi\s*=\s*\{10\.5281\/zenodo\.24540764\}/.test(b),/url\s*=\s*\{https:\/\/doi\.org\/10\.5281\/zenodo\.24540764\}/.test(b),bibEsc('A & B_1')].join(),'true,true,true,true,true,true,true,true,true,A \\& B\\_1']});
 tt('Діалог цитування: відкривається, показує 3 формати з кнопками копіювання, текст збігається з генераторами, Escape закриває',()=>{openCite();const d=q('#citedlg');const on=d.classList.contains('on'),n=d.querySelectorAll('[data-cc]').length,same=q('#cp_apa').textContent===apa()&&q('#cp_ieee').textContent===ieee()&&q('#cp_bibtex').textContent===bibtex();d.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape',bubbles:true}));return[[on,n,same,d.classList.contains('on')].join(),'true,3,true,false']});
 })();
 
@@ -4155,10 +4189,12 @@ const tt=M5.tt;if(tt){
 <script>
 (()=>{try{const M5=window.M5;M5.layout();
 const EN=M5.EN;Object.assign(EN,{'Діофантові рівняння':'Diophantine equations','Розв’язання ax + by = c':'Solving ax + by = c','Розв’язати':'Solve','Приклад':'Example','Графік цілочисельних розв’язків':'Graph of integer solutions','RSA: ключі та текст':'RSA: keys and text','Створити ключі':'Create keys','Зашифрувати текст':'Encrypt text','Розшифрувати':'Decrypt','Текст для шифрування (будь-яка мова UTF-8)':'Text to encrypt (any UTF-8 language)','Покрокове RSA-шифрування':'Step-by-step RSA encryption','Почати':'Start','Попередній крок':'Previous step','Наступний крок':'Next step','Натисніть «Почати»':'Press “Start”','Прості числа та множники':'Primes and factors','Перевірити та розкласти':'Check and factorise','Ціле число (до 10¹²)':'Integer (up to 10¹²)','Генератор діофантових завдань':'Diophantine task generator','Рівень':'Level','Нове завдання':'New task','Перевірити':'Check','Підказка / розв’язок':'Hint / solution','Теоретичні матеріали':'Theory materials','Розділ':'Section','Практичні завдання':'Practice tasks','Відповідь':'Answer','Наступне завдання':'Next task','Історія обчислень':'Computation history','Очистити історію':'Clear history','Мої проєкти':'My projects','Експортувати проєкт':'Export project','Імпортувати проєкт':'Import project','Копіювати':'Copy','Відкрити RSA':'Open RSA','Легкий':'Easy','Середній':'Medium','Складний':'Hard','Історія математики та криптографії':'History of mathematics and cryptography','Висновок':'Conclusion','Ключі та шифрування тексту':'Keys and text encryption','Діофантові рівняння та графік':'Diophantine equations and graph','Прості числа':'Prime numbers','Перевірка та розклад':'Check and factorisation','Навчальна демонстрація. RSA тут працює без доповнення (padding) і не призначений для захисту реальних даних.':'Educational demonstration. RSA here works without padding and is not intended to protect real data.','Mathematical & Cryptographic Research Platform — From Number Theory to Modern Cryptography':'Mathematical & Cryptographic Research Platform — From Number Theory to Modern Cryptography'});
+/* v7.0.0 release fix: English texts of the original tabs (anim, gen, hist, math) */
+Object.assign(EN,{"Використовуються ключі й текст із вкладки «RSA».": "The keys and text from the “RSA” tab are used.", "Натисніть «Нове завдання»": "Press “New task”", "Знайдіть будь-яку пару цілих (x, y), що задовольняє рівняння. Якщо розв’язків немає, натисніть «Підказка / розв’язок».": "Find any pair of integers (x, y) that satisfies the equation. If there are no solutions, press “Hint / solution”.", "Записи зберігаються в цьому браузері (до 300).": "Entries are stored in this browser (up to 300).", "Експортуйте стан у текст JSON, збережіть його де завгодно й вставте назад, щоб відновити.": "Export the state as JSON text, save it anywhere and paste it back to restore it.", "Оберіть запис зліва.": "Select an entry on the left.", "Історія теорії чисел демонструє, як математичні ідеї, започатковані в античності, стали основою сучасних методів захисту інформації.": "The history of number theory shows how mathematical ideas that originated in antiquity became the basis of modern methods of information security.", "III ст. н. е.": "3rd century AD", "1. Загадка віку Діофанта": "1. The riddle of Diophantus’ age", "Згідно з відомою епітафією Діофанта Александрійського, тривалість його життя була зашифрована в математичній задачі. Його вік можна визначити за допомогою рівняння:": "According to the well-known epitaph of Diophantus of Alexandria, the length of his life was encoded in a mathematical problem. His age can be found from the equation:", "Відповідь: 84 роки. Це легендарна задача, а не достовірне біографічне свідчення, проте вона є цікавим прикладом історії математики.": "Answer: 84 years. This is a legendary problem rather than reliable biographical evidence, but it is an interesting example from the history of mathematics.", "2. Велика теорема Ферма": "2. Fermat’s Last Theorem", "П’єр Ферма стверджував, що рівняння": "Pierre de Fermat claimed that the equation", "не має розв’язків у додатних цілих числах за умови n > 2. Математики намагалися довести це твердження понад три століття. У 1990-х роках Ендрю Вайлс за участю Річарда Тейлора завершив доведення. Це один із найвідоміших прикладів дослідження діофантових рівнянь.": "has no solutions in positive integers for n > 2. Mathematicians tried to prove this statement for more than three centuries. In the 1990s Andrew Wiles, with the participation of Richard Taylor, completed the proof. It is one of the best-known examples of research on Diophantine equations.", "3. Створення алгоритму RSA": "3. The creation of the RSA algorithm", "Рон Рівест, Аді Шамір та Леонард Адлеман розробили алгоритм RSA. Вони показали, як математичні властивості простих чисел можна використовувати для шифрування інформації та створення цифрових підписів. Особливе значення має рівняння:": "Ron Rivest, Adi Shamir and Leonard Adleman developed the RSA algorithm. They showed how mathematical properties of prime numbers can be used to encrypt information and to create digital signatures. Of special importance is the equation:", "Це лінійне діофантове рівняння, пов’язане з обчисленням закритого показника RSA. Його застосування можна продемонструвати за допомогою програми MATHCRYPT.": "This is a linear Diophantine equation related to computing the RSA private exponent. Its use can be demonstrated with the MATHCRYPT program.", "4. Таємне відкриття RSA": "4. The secret discovery of RSA", "Британський математик Кліффорд Кокс розробив математично еквівалентний RSA алгоритм ще в 1973 році, працюючи в британській розвідувальній службі GCHQ. Однак його розробка була засекречена. Громадськість дізналася про це відкриття лише в 1997 році. Таким чином, подібний криптографічний алгоритм було незалежно відкрито двічі.": "The British mathematician Clifford Cocks developed an algorithm mathematically equivalent to RSA as early as 1973 while working at the British intelligence agency GCHQ. His work, however, was classified. The public learned of this discovery only in 1997. A similar cryptographic algorithm was thus discovered independently twice.", "5. Злам RSA-129": "5. Breaking RSA-129", "У 1977 році було опубліковано криптографічну задачу, засновану на числі зі 129 десяткових цифр. У 1994 році міжнародна команда дослідників змогла розкласти це число на прості множники та розшифрувати секретне повідомлення. Ця історія демонструє, чому розвиток обчислювальної техніки потребує постійного вдосконалення криптографічного захисту.": "In 1977 a cryptographic challenge based on a 129-digit number was published. In 1994 an international team of researchers factored this number into primes and decrypted the secret message. This story shows why progress in computing requires continual improvement of cryptographic protection.", "6. Алгоритм Шора та майбутнє криптографії": "6. Shor’s algorithm and the future of cryptography", "Пітер Шор розробив квантовий алгоритм, який дає змогу ефективно розкладати великі числа на прості множники за наявності достатньо потужного квантового комп’ютера. У майбутньому такі комп’ютери можуть поставити під загрозу безпеку RSA. Це зумовлює актуальність досліджень у галузі постквантової криптографії.": "Peter Shor developed a quantum algorithm that can efficiently factor large numbers into primes, given a sufficiently powerful quantum computer. In the future such computers may threaten the security of RSA. This makes research in post-quantum cryptography important.", "Розглянуті історичні приклади ілюструють розвиток теорії чисел від античних математичних задач до сучасної криптографії. Створення RSA, злам RSA-129 та поява алгоритму Шора демонструють практичне значення математичних досліджень для інформаційної безпеки. У програмі MATHCRYPT можна передбачити окремий розділ «Історія математики та криптографії» з хронологією відкриттів, біографіями математиків та історичними задачами.": "These historical examples illustrate the development of number theory from ancient mathematical problems to modern cryptography. The creation of RSA, the breaking of RSA-129 and the emergence of Shor’s algorithm show the practical importance of mathematical research for information security. MATHCRYPT could include a separate section “History of mathematics and cryptography” with a chronology of discoveries, biographies of mathematicians and historical problems."});
 M5.setLang(M5.lang());
 const h=location.hash.replace('#t-','');if(h&&M5.tabs[h]||['dio','rsa','anim','prime','gen','theory','prac','hist','math'].includes(h))M5.openTab(h,true)
 else if(!h)M5.openTab('dash',true);
-}catch(e){console.error('MATHCRYPT 6.0 init',e)}})();
+}catch(e){console.error('MATHCRYPT 7.0 init',e)}})();
 </script>
 </body>
 </html>

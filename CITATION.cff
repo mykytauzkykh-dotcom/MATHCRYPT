@@ -1,14 +1,14 @@
-# Citation metadata for MATHCRYPT 6.0.0.
-# Aligned with the published Zenodo record https://doi.org/10.5281/zenodo.24540765
-# (DataCite metadata checked 2026-11-27). Keep in sync with source/modules/m9j.js
-# and the metadata block in source/build.py.
+# Citation metadata for MATHCRYPT 7.0.0.
+# Version DOI of 7.0.0: PENDING — Zenodo assigns it when the release is deposited. Until then the concept DOI
+# 10.5281/zenodo.24540764 (all versions; resolves to the latest version) is given. After deposit, set `doi` and
+# preferred-citation `doi`/`url` to the new version DOI and add `date-released` (release date: PENDING).
+# Keep in sync with source/modules/m9j.js (ZEN) and the metadata block in source/build.py.
 cff-version: 1.2.0
 message: "If you use this software, please cite it using the metadata below."
 type: software
-title: "MATHCRYPT 6.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography"
-version: "6.0.0"
-date-released: "2026-11-25"
-doi: "10.5281/zenodo.24540765"
+title: "MATHCRYPT 7.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography"
+version: "7.0.0"
+doi: "10.5281/zenodo.24540764"
 license:
   - MIT
   - CC-BY-4.0
@@ -21,11 +21,11 @@ authors:
     affiliation: "Kharkiv Private Lyceum \"Kharkiv Collegium\", Kharkiv, Ukraine"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.24540765"
-    description: "Version DOI of MATHCRYPT 6.0.0 (Zenodo)"
-  - type: doi
     value: "10.5281/zenodo.24540764"
-    description: "DOI that resolves to the latest version (IsVersionOf relation in the Zenodo/DataCite record)"
+    description: "Concept DOI (all versions; resolves to the latest version). Version DOI of 7.0.0: PENDING"
+  - type: doi
+    value: "10.5281/zenodo.24540765"
+    description: "Version DOI of the previous release, MATHCRYPT 6.0.0 (Zenodo, 2026-11-25)"
   - type: url
     value: "https://quiet-haupia-3167e1.netlify.app"
     description: "Online platform"
@@ -53,12 +53,11 @@ keywords:
   - reproducible research
 preferred-citation:
   type: software
-  title: "MATHCRYPT 6.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography"
-  version: "6.0.0"
+  title: "MATHCRYPT 7.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography"
+  version: "7.0.0"
   year: 2026
-  date-released: "2026-11-25"
-  doi: "10.5281/zenodo.24540765"
-  url: "https://doi.org/10.5281/zenodo.24540765"
+  doi: "10.5281/zenodo.24540764"
+  url: "https://doi.org/10.5281/zenodo.24540764"
   publisher:
     name: "Zenodo"
   authors:

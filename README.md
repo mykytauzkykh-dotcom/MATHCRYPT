@@ -1,12 +1,12 @@
-# MATHCRYPT 6.0
+# MATHCRYPT 7.0
 
 **An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography**
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24540765.svg)](https://doi.org/10.5281/zenodo.24540765)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24540764.svg)](https://doi.org/10.5281/zenodo.24540764)
 [![License: MIT (code)](https://img.shields.io/badge/code-MIT-800020.svg)](LICENSE)
 [![License: CC BY 4.0 (docs)](https://img.shields.io/badge/docs-CC%20BY%204.0-4A0012.svg)](LICENSE-DOCS.md)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0001--7704--8083-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0001-7704-8083)
-[![Version](https://img.shields.io/badge/version-6.0.0-B0B8C1.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-7.0.0-B0B8C1.svg)](CHANGELOG.md)
 
 MATHCRYPT is a single-file, offline-capable browser application for studying Diophantine equations,
 number theory, lattices and cryptography with exact integer arithmetic, step-by-step explanations,
@@ -15,8 +15,8 @@ automated self-tests and reproducible experiments. The interface is available in
 | | |
 |---|---|
 | **Author** | Mykyta Uzkykh ([ORCID 0009-0001-7704-8083](https://orcid.org/0009-0001-7704-8083)) |
-| **Version** | 6.0.0 (published on Zenodo on 25 November 2026) |
-| **DOI** | [10.5281/zenodo.24540765](https://doi.org/10.5281/zenodo.24540765) — software deposit, not a peer-reviewed publication |
+| **Version** | 7.0.0 (release date: PENDING). Previous version: 6.0.0, archived on Zenodo on 25 November 2026 |
+| **DOI** | Version 7.0.0: PENDING (assigned by Zenodo on deposit) · all versions: [10.5281/zenodo.24540764](https://doi.org/10.5281/zenodo.24540764) · 6.0.0: [10.5281/zenodo.24540765](https://doi.org/10.5281/zenodo.24540765) — software deposits, not peer-reviewed publications |
 | **Online platform** | https://quiet-haupia-3167e1.netlify.app |
 | **Status** | Research and educational software |
 
@@ -27,7 +27,7 @@ automated self-tests and reproducible experiments. The interface is available in
 > independently audited or certified.
 
 > [!IMPORTANT]
-> **Release candidate 7.0.0-rc.1 (not yet released).** An audit of 6.0.0 found that its Miller–Rabin test used
+> **Version 7.0.0 corrects defects of 6.0.0.** An audit of 6.0.0 found that its Miller–Rabin test used
 > 12 prime bases (2…37) while claiming the deterministic bound of 13 bases (n < 3.3·10²⁴); the composite
 > ψ₁₂ = 318 665 857 834 031 151 167 461 was reported prime. This and five smaller defects (including `primRoots(1)`)
 > are fixed and documented in [`docs/research/MATHEMATICAL_ISSUES.md`](docs/research/MATHEMATICAL_ISSUES.md) and
@@ -37,7 +37,7 @@ automated self-tests and reproducible experiments. The interface is available in
 > complexity and SAC/BIC experiments, and [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md). Comparison with SymPy,
 > PARI/GP and SageMath and machine-checking of the Lean 4 proofs are **not yet done**; see
 > [`docs/research/phase4/REMAINING_BLOCKERS.md`](docs/research/phase4/REMAINING_BLOCKERS.md).
-> The DOI below describes the published 6.0.0; v7.0.0 will receive its own version DOI only when it is published.
+> The version DOI of 7.0.0 is PENDING; until it exists, cite the concept DOI 10.5281/zenodo.24540764 (all versions).
 
 ## Contents
 
@@ -191,7 +191,7 @@ No installation is required to **use** MATHCRYPT.
 | Option | How |
 |---|---|
 | Online | Open https://quiet-haupia-3167e1.netlify.app |
-| From disk | Download the repository (or the release asset `mathcrypt-6.0.0.html`) and open `offline/mathcrypt.html` in a current browser. No internet connection is needed. |
+| From disk | Download the repository (or the release asset `mathcrypt-7.0.0.html`) and open `offline/mathcrypt.html` in a current browser. No internet connection is needed. |
 | Own hosting | Upload the whole `site/` folder to any static host (for example Netlify). See [`docs/NETLIFY.md`](docs/NETLIFY.md). |
 
 For **development** (building and testing):
@@ -219,8 +219,8 @@ into an A4 report. Edit sources only in `source/` — `site/index.html` is gener
 
 ## Screenshots
 
-Screenshots of version 6.0.0 in Chromium (English interface). The step-by-step output of the original
-equation solver and the names of the built-in tests are in Ukrainian.
+Screenshots of version 6.0.0 in Chromium (English interface); the layout of these tabs is unchanged in 7.0.0.
+In 6.0.0 the step-by-step output of the original equation solver was in Ukrainian; it is translated in 7.0.0.
 
 | Linear Diophantine solver | Pell equation |
 |---|---|
@@ -286,30 +286,30 @@ Guide: [`docs/REPRODUCTION.md`](docs/REPRODUCTION.md).
 
 ## Citation
 
-Please cite the archived version. GitHub's **“Cite this repository”** button uses [`CITATION.cff`](CITATION.cff).
+Please cite the archived version. The version DOI of 7.0.0 is PENDING; until it exists, use the concept DOI
+10.5281/zenodo.24540764 (all versions), as below, and replace it with the version DOI once Zenodo has assigned it. GitHub's **“Cite this repository”** button uses [`CITATION.cff`](CITATION.cff).
 
 **APA (7th ed.)**
 
-> Uzkykh, M. (2026). *MATHCRYPT 6.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography* (Version 6.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24540765
+> Uzkykh, M. (2026). *MATHCRYPT 7.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography* (Version 7.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24540764
 
 **BibTeX**
 
 ```bibtex
-@software{uzkykh_2026_24540765,
+@software{uzkykh_2026_24540764,
   author    = {Uzkykh, Mykyta},
-  title     = {{MATHCRYPT 6.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography}},
+  title     = {{MATHCRYPT 7.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography}},
   year      = {2026},
-  month     = nov,
   publisher = {Zenodo},
-  version   = {6.0.0},
-  doi       = {10.5281/zenodo.24540765},
-  url       = {https://doi.org/10.5281/zenodo.24540765}
+  version   = {7.0.0},
+  doi       = {10.5281/zenodo.24540764},
+  url       = {https://doi.org/10.5281/zenodo.24540764}
 }
 ```
 
 **IEEE**
 
-> M. Uzkykh, “MATHCRYPT 6.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography,” version 6.0.0, Zenodo, 2026. doi: 10.5281/zenodo.24540765.
+> M. Uzkykh, “MATHCRYPT 7.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography,” version 7.0.0, Zenodo, 2026. doi: 10.5281/zenodo.24540764.
 
 ## Author
 
@@ -317,7 +317,8 @@ Please cite the archived version. GitHub's **“Cite this repository”** button
 Kharkiv Private Lyceum “Kharkiv Collegium” · ORCID [0009-0001-7704-8083](https://orcid.org/0009-0001-7704-8083) ·
 Portfolio https://mykyta-uzkykh.netlify.app
 
-Supervisor (as listed in the Zenodo record): Dmytro Alexandrov, V. N. Karazin Kharkiv National University.
+The Zenodo record of version 6.0.0 lists Dmytro Alexandrov (V. N. Karazin Kharkiv National University) as supervisor.
+Whether he is listed for 7.0.0 depends on his consent (pending).
 
 ## License
 
@@ -329,7 +330,7 @@ Supervisor (as listed in the Zenodo record): Dmytro Alexandrov, V. N. Karazin Kh
 
 ## Future research
 
-Directions under consideration (not implemented in 6.0.0):
+Directions under consideration (not implemented in 7.0.0):
 
 * Testing in Firefox and Safari and adding them to continuous integration.
 * Moving long main-thread computations (factorisation, large Fibonacci numbers) to Web Workers.

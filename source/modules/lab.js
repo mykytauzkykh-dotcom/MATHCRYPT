@@ -13,7 +13,7 @@ const HTML=`
 <div class="err" id="lerr"></div>
 <div class="grid2"><div><h2>⟦Хід розв’язання|Solution steps⟧</h2><pre id="lout"></pre></div><div><h2>⟦Вплив коефіцієнтів|Influence of coefficients⟧</h2><div id="linf"></div></div></div>
 <h2>⟦Інтерактивний графік цілих розв’язків|Interactive graph of integer solutions⟧</h2>
-<div class="row"><button class="b" id="lzi">⟦Збільшити|Zoom in⟧ +</button><button class="b" id="lzo">⟦Зменшити|Zoom out⟧ −</button><button class="b" id="lzr">⟦Скинути вид|Reset view⟧</button><button class="b" id="lfs">⟦На весь екран|Fullscreen⟧</button><button class="b" id="lpng">⟦Графік PNG|Graph PNG⟧</button><button class="b" id="lsvg">⟦Графік SVG|Graph SVG⟧</button></div>
+<div class="row"><button class="b" id="lzi"><span>⟦Збільшити|Zoom in⟧</span> +</button><button class="b" id="lzo"><span>⟦Зменшити|Zoom out⟧</span> −</button><button class="b" id="lzr">⟦Скинути вид|Reset view⟧</button><button class="b" id="lfs">⟦На весь екран|Fullscreen⟧</button><button class="b" id="lpng">⟦Графік PNG|Graph PNG⟧</button><button class="b" id="lsvg">⟦Графік SVG|Graph SVG⟧</button></div>
 <div class="gbox" id="lgbox"><div id="lg" tabindex="0" aria-label="graph" role="img"></div></div>
 <div class="note" id="lhov" aria-live="polite">⟦Наведіть курсор на точку. Колесо — масштаб, перетягування — зсув, стрілки та +/− на клавіатурі.|Hover over a point. Wheel zooms, drag pans, arrow keys and +/− work on the keyboard.⟧</div>
 <h2>⟦Підрахунок розв’язків у діапазоні|Count solutions in a range⟧</h2>
@@ -43,7 +43,7 @@ function analyse(){
  else{
   L.push('');L.push(T('1) НСД(a, b) за розширеним алгоритмом Евкліда:','1) gcd(a, b) via the extended Euclidean algorithm:'));
   D.steps.forEach((s,i)=>L.push('   '+(i+1)+') '+s.a+' = '+s.q+'·'+s.b+' + '+s.r));
-  L.push('   НСД(|a|,|b|) = '+D.g);
+  L.push('   '+T('НСД','gcd')+'(|a|,|b|) = '+D.g);
   L.push(T('2) Коефіцієнти Безу: ','2) Bézout coefficients: ')+a+'·('+D.x+') + ('+b+')·('+D.y+') = '+D.g+'  ✓ '+(a*D.x+b*D.y===D.g));
   L.push(T('3) Умова розв’язності: НСД | c → ','3) Solvability condition: gcd | c → ')+D.g+' | '+c+' : '+(D.ok?T('так','yes'):T('ні','no')));
   if(D.ok){L.push(T('4) Частковий розв’язок: ','4) Particular solution: ')+'x₀ = '+D.x0+', y₀ = '+D.y0+'   ('+T('перевірка: ','check: ')+(a*D.x0+b*D.y0)+' = '+c+' ✓)');
@@ -59,7 +59,7 @@ function analyse(){
 function influence(){const C=LAB.cur;if(!C||C.all||(C.a===0n&&C.b===0n)){html('linf','');return}
  const{a,b,c}=C,g=gcd(a,b),sx=b/g,sy=-a/g,dist=Math.hypot(Number(sx),Number(sy)),len=Math.hypot(Number(a),Number(b));
  let h='<p>'+T('Крок вздовж прямої між сусідніми цілими точками: ','Step between neighbouring lattice points: ')+'(Δx, Δy) = ('+sx+', '+sy+'), '+T('довжина ','length ')+dist.toPrecision(5)+'. '+T('Чим більший НСД, тим рідше точки; чим більші |a|,|b| при НСД=1, тим далі точки одна від одної.','The larger the gcd, the sparser the points; with gcd = 1, larger |a|, |b| push points further apart.')+'</p>';
- h+='<p>'+T('Щільність цілих точок на прямій: ','Density of lattice points on the line: ')+'НСД/√(a²+b²) = '+g+'/'+len.toPrecision(5)+' = '+(Number(g)/len).toPrecision(4)+' '+T('на одиницю довжини','per unit length')+'.</p>';
+ h+='<p>'+T('Щільність цілих точок на прямій: ','Density of lattice points on the line: ')+T('НСД','gcd')+'/√(a²+b²) = '+g+'/'+len.toPrecision(5)+' = '+(Number(g)/len).toPrecision(4)+' '+T('на одиницю довжини','per unit length')+'.</p>';
  const rows=[];for(let k=1n;k<=6n;k++){const gg=g*k;rows.push(['k = '+k,(k*a)+'x + ('+(k*b)+')y = '+c,gg,c%gg===0n?T('так','yes'):T('ні','no')])}
  h+='<b>'+T('Масштабування (k·a, k·b): розв’язність','Scaling (k·a, k·b): solvability')+'</b>'+M5.table(['k',T('рівняння','equation'),T('НСД','gcd'),T('розв’язне','solvable')],rows);
  const r2=[];for(let d=-5n;d<=5n;d++){const D2=dio(a,b,c+d);r2.push([c+d,D2.ok?T('так','yes'):T('ні','no'),D2.ok?(D2.all?'—':D2.x0+'; '+D2.y0):'—'])}

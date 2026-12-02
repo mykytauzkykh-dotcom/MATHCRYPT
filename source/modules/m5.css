@@ -215,3 +215,6 @@ a.zlink{color:var(--acc2)}
 #t-lab2 .l2{min-width:0;max-width:100%;overflow-x:auto}
 #t-lab2 .tbw{max-width:100%;overflow-x:auto}
 #t-lab2 input.w{max-width:100%;box-sizing:border-box}
+/* v7.0.0 release fix R-10: very large Pell solutions no longer push the y-column outside the visible area */
+#pltb .tbw{max-width:100%}
+#pltb .tb td{overflow-wrap:anywhere;word-break:break-all}

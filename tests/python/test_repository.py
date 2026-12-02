@@ -9,9 +9,12 @@ import pytest
 
 yaml = pytest.importorskip("yaml")
 
-DOI = "10.5281/zenodo.24540765"
-VERSION = "6.0.0"
-TITLE = ("MATHCRYPT 6.0: An Interactive Computational Research Platform for "
+# v7.0.0: the version DOI is PENDING (assigned by Zenodo on deposit); until then the metadata cite the concept DOI
+# (all versions). The 6.0.0 version DOI must remain listed as the previous release.
+DOI = "10.5281/zenodo.24540764"
+PREVIOUS_DOI = "10.5281/zenodo.24540765"
+VERSION = "7.0.0"
+TITLE = ("MATHCRYPT 7.0: An Interactive Computational Research Platform for "
          "Diophantine Equations, Number Theory, and Modern Cryptography")
 
 
@@ -34,7 +37,8 @@ def test_citation_cff_matches_zenodo_record(root):
     assert cff["title"] == TITLE
     assert cff["version"] == VERSION
     assert cff["doi"] == DOI
-    assert str(cff["date-released"]) == "2026-11-25"
+    assert "date-released" not in cff  # release date PENDING until the release exists
+    assert PREVIOUS_DOI in [i["value"] for i in cff["identifiers"]]
     assert cff["repository-code"] == "https://github.com/mykytauzkykh-dotcom/MATHCRYPT"
     author = cff["authors"][0]
     assert (author["family-names"], author["given-names"]) == ("Uzkykh", "Mykyta")
