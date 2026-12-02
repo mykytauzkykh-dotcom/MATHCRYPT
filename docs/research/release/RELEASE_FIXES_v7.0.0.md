@@ -1,0 +1,42 @@
+# MATHCRYPT 7.0.0 — release fixes (2 December 2026, branch `release/v7.0.0-final`)
+
+No mathematical function was changed. Differential testing (20 properties, 2 126 334 cases) and output-field checks
+(33 867 cases) give results identical to Phase 4. All raw evidence: `results/release_v7.0.0/`.
+
+## A. Issues from the release-readiness audit (`RELEASE_READINESS_REPORT.md`, SoftwareX preparation)
+
+| ID | Issue | Fix | Evidence |
+|---|---|---|---|
+| R-1 | Header said "research build 7.0.0-dev (unreleased; published version: 6.0.0)" while `M5.ver` was `7.0.0-rc.1` | header "version 7.0.0"; `M5.ver` and `package.json` 7.0.0 | release check "header shows internal version" (uk, en) |
+| R-2 | CITATION.cff, `_Z` in build.py, `ZEN` in m9j.js, publication-centre defaults (m8b.js) described 6.0.0 | 7.0.0 title/version; concept DOI 10.5281/zenodo.24540764 until the **version DOI (PENDING)** exists; 6.0.0 DOI kept as previous version; user-visible "MATHCRYPT 6.0" labels (About, footer, Zenodo panels) updated; 3 built-in tests updated to the new values | `tests/python/test_repository.py` (updated), built-in suite 257/257 |
+| R-3 | README / README_UK described 6.0.0 | updated (version, DOI PENDING, citation, asset name, supervisor wording) | — |
+| R-4 | CHANGELOG "unreleased" header | 7.0.0 entry with release engineering section; release date PENDING | — |
+| R-5 | Source archive built from an earlier commit | rebuilt from the final release commit | `SHA256SUMS_FINAL.txt` |
+| R-7 | Hosted (Netlify) version serves 6.0 | **not deployable from here**; Netlify package + instructions prepared | `RELEASE_PUBLICATION_INSTRUCTIONS.md` |
+| R-9 | Ukrainian text in the English interface | see B | `results/release_v7.0.0/i18n/` |
+| R-10 | Pell solution table clipped the y-column | CSS: numbers wrap inside the table (`#pltb`) | release check "Pell table fits the section" |
+
+## B. English-interface defects found in this stage (new) and fixed
+
+Found by `tests/release/tools/i18n_scan.js` and reproduced by `tests/release/tools/repro_en_bugs.js` on 7.0.0-rc.1
+(`results/release_v7.0.0/i18n/en_mode_defects_rc1.json`).
+
+| ID | Defect (7.0.0-rc.1 and earlier, English mode) | Severity | Cause | Fix |
+|---|---|---|---|---|
+| E-1 | **Task generator froze the browser tab** when "New task" was pressed in English mode (all three levels) | high (UI hang) | level read from the *translated* option text ("Easy") and looked up in a Ukrainian-keyed table → `undefined` → infinite loop in `nz()` | level read by `selectedIndex` |
+| E-2 | Theory tab: "Diophantine equations" showed an empty text in English mode | medium | same pattern (translated option text used as key) | options carry the Ukrainian key as `value`; English texts added |
+| E-3 | Advanced Diophantine hint showed broken markup ("» і права частина … \|One line …") in English and a truncated sentence in Ukrainian | low | the literal `|` inside a `⟦uk|en⟧` pair | markup restructured, `|` in `<code>` |
+| E-4 | Original tabs (Diophantine equations, RSA, RSA animation, primes, generator, theory, practice, history, history of mathematics) produced Ukrainian-only output in English mode | low (localisation) | v1 code without translations | English texts via `_T(uk,en)`; outputs re-render on language change |
+| E-5 | "НСД" in English output of Research Lab and Proof Center; "Грати", "Збільшити/Зменшити" buttons; two placeholders | low | text node contained a symbol next to the key | `T('НСД','gcd')`, markup split, `data-ph/data-phen` |
+
+These are user-interface defects, not mathematical errors. No result of any computation changed.
+
+## C. Not changed (documented)
+
+* Sample input data remain Ukrainian on purpose (they demonstrate UTF-8/Cyrillic handling): RSA default message
+  "Привіт, світе!", post-quantum default message, and the Ukrainian-alphabet cipher demonstration (Classical
+  ciphers). Bilingual labels ("search / пошук", "непарне / odd", version-history stages) are unchanged.
+* Names of the 257 built-in tests (Automatic tests tab) remain Ukrainian.
+* History entries keep the language in which they were created.
+* `factorBig(ψ₁₃)` stops within its Pollard-rho budget and returns `complete: false` (ψ₁₃ itself as unfactored
+  cofactor) — correct labelling, not an error; ψ₁₃ = 1 287 836 182 261 · 2 575 672 364 521.

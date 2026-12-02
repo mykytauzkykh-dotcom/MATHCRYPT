@@ -1,12 +1,12 @@
-# MATHCRYPT 6.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography
+# MATHCRYPT 7.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24540765.svg)](https://doi.org/10.5281/zenodo.24540765)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24540764.svg)](https://doi.org/10.5281/zenodo.24540764)
 
 Автономна навчально-дослідницька платформа з **теорії чисел і криптографії** (центр — діофантові рівняння та алгоритм Евкліда). Працює повністю в браузері: без сервера й без збору даних. Інтерфейс — українською та англійською.
 
 > **Статус:** дослідницьке/навчальне програмне забезпечення. Криптографічні демонстрації — *навчальні*; їх **не можна** використовувати для захисту реальних даних.
 
-> **Кандидат у реліз 7.0.0-rc.1 (ще не випущений).** Аудит версії 6.0.0 показав, що тест Міллера — Рабіна
+> **Версія 7.0.0 виправляє помилки версії 6.0.0.** Аудит версії 6.0.0 показав, що тест Міллера — Рабіна
 > використовував 12 простих основ (2…37), але заявляв детерміновану межу для 13 основ (n < 3,3·10²⁴); складене число
 > ψ₁₂ = 318 665 857 834 031 151 167 461 визначалося як просте. Цю та ще п’ять менших помилок (зокрема `primRoots(1)`)
 > виправлено й описано в [`docs/research/MATHEMATICAL_ISSUES.md`](docs/research/MATHEMATICAL_ISSUES.md) та
@@ -16,22 +16,23 @@
 > [`docs/research/`](docs/research/); повторення — [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md). Порівняння з SymPy,
 > PARI/GP, SageMath і перевірка доведень у Lean 4 **ще не виконані** — див.
 > [`docs/research/phase4/REMAINING_BLOCKERS.md`](docs/research/phase4/REMAINING_BLOCKERS.md).
-> DOI нижче стосується опублікованої версії 6.0.0; версія 7.0.0 отримає власний DOI лише після публікації.
+> DOI конкретної версії 7.0.0: PENDING (його призначить Zenodo під час депонування). Доти цитуйте concept DOI
+> 10.5281/zenodo.24540764 (усі версії). DOI попередньої версії 6.0.0: 10.5281/zenodo.24540765.
 
 ## DOI на Zenodo та онлайн-платформа
 
 | | |
 |---|---|
-| **Назва** | MATHCRYPT 6.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography |
+| **Назва** | MATHCRYPT 7.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography |
 | **Автор** | Uzkykh, Mykyta (Узких Микита) |
-| **Версія** | 6.0.0 |
+| **Версія** | 7.0.0 (дата релізу: PENDING); попередня версія 6.0.0 — Zenodo, 25 листопада 2026 р. |
 | **Тип ресурсу** | Software (програмне забезпечення) |
 | **Видавець** | Zenodo |
-| **DOI** | [10.5281/zenodo.24540765](https://doi.org/10.5281/zenodo.24540765) |
-| **Адреса DOI** | https://doi.org/10.5281/zenodo.24540765 |
+| **DOI** | версія 7.0.0: PENDING · усі версії: [10.5281/zenodo.24540764](https://doi.org/10.5281/zenodo.24540764) · 6.0.0: [10.5281/zenodo.24540765](https://doi.org/10.5281/zenodo.24540765) |
+| **Адреса DOI (усі версії)** | https://doi.org/10.5281/zenodo.24540764 |
 | **Онлайн-платформа** | https://quiet-haupia-3167e1.netlify.app |
 
-> **DOI наукового програмного забезпечення:** [10.5281/zenodo.24540765](https://doi.org/10.5281/zenodo.24540765). Запис на Zenodo — це депонування програмного забезпечення, а не рецензована публікація.
+> **DOI наукового програмного забезпечення (усі версії):** [10.5281/zenodo.24540764](https://doi.org/10.5281/zenodo.24540764); DOI версії 7.0.0 — PENDING. Запис на Zenodo — це депонування програмного забезпечення, а не рецензована публікація.
 
 У самій програмі клікабельний DOI-бейдж розміщено в шапці (головна сторінка), на Панелі, у вкладці **«Про програму»**, у **Центрі публікацій** та в нижній частині сайту — разом із кнопкою **Cite this software** (копіювання посилання у форматах APA, IEEE та BibTeX або завантаження файлу `.bib`).
 
@@ -62,23 +63,23 @@
 
 **APA (7-ме вид.)**
 
-> Uzkykh, M. (2026). *MATHCRYPT 6.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography* (Version 6.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24540765
+> Uzkykh, M. (2026). *MATHCRYPT 7.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography* (Version 7.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24540764
 
 **IEEE**
 
-> M. Uzkykh, “MATHCRYPT 6.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography,” version 6.0.0, Zenodo, 2026. doi: 10.5281/zenodo.24540765.
+> M. Uzkykh, “MATHCRYPT 7.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography,” version 7.0.0, Zenodo, 2026. doi: 10.5281/zenodo.24540764.
 
 **BibTeX**
 
 ```bibtex
-@software{uzkykh_2026_24540765,
+@software{uzkykh_2026_24540764,
   author    = {Uzkykh, Mykyta},
-  title     = {{MATHCRYPT 6.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography}},
+  title     = {{MATHCRYPT 7.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography}},
   year      = {2026},
   publisher = {Zenodo},
-  version   = {6.0.0},
-  doi       = {10.5281/zenodo.24540765},
-  url       = {https://doi.org/10.5281/zenodo.24540765}
+  version   = {7.0.0},
+  doi       = {10.5281/zenodo.24540764},
+  url       = {https://doi.org/10.5281/zenodo.24540764}
 }
 ```
 

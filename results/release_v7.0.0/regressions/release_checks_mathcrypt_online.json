@@ -1,0 +1,178 @@
+{
+ "page": "offline/mathcrypt.html",
+ "mode": "online",
+ "browser": "Chrome 153.0.8010.12",
+ "date": "2026-12-02T18:32:21.295Z",
+ "checks": {
+  "uk: header shows internal version": {
+   "ok": true,
+   "detail": {
+    "ver": "7.0.0",
+    "header": "\n\nMATHCRYPT 7.0\nAdvanced Mathematical & Cryptographic Research Platform · version 7.0.0Explore Mathematics. Discover Patterns. Advance Science.\nDOI10.5281/zenodo.24540764Cite this software"
+   }
+  },
+  "uk: task generator level 0 responds": {
+   "ok": true,
+   "detail": "4x + (-9)y = -82"
+  },
+  "uk: task generator level 1 responds": {
+   "ok": true,
+   "detail": "-15x + (7)y = -20"
+  },
+  "uk: task generator level 2 responds": {
+   "ok": true,
+   "detail": "26x + (41)y = 82"
+  },
+  "uk: theory topic 0 shown in the interface language": {
+   "ok": true,
+   "detail": "Діофантове рівняння — рівняння, для якого шукають цілочисель"
+  },
+  "uk: theory topic 1 shown in the interface language": {
+   "ok": true,
+   "detail": "Алгоритм Евкліда знаходить найбільший спільний дільник двох "
+  },
+  "uk: theory topic 2 shown in the interface language": {
+   "ok": true,
+   "detail": "RSA — алгоритм криптографії з відкритим ключем.\n\n1. Вибираєм"
+  },
+  "uk: Advanced Diophantine hint markup": {
+   "ok": true,
+   "detail": "Один рядок — одне рівняння: коефіцієнти через пробіл, потім | і права частина. Приклад: 2 3 5 | 11 (рівняння 2x₁ + 3x₂ + 5x₃ = 11)."
+  },
+  "uk: M-5 dashboard RSA rejects composite and equal p, q": {
+   "ok": true,
+   "detail": {
+    "composite": "rejected",
+    "equal": "rejected",
+    "valid": "accepted"
+   }
+  },
+  "uk: built-in suite": {
+   "ok": true,
+   "detail": {
+    "total": 257,
+    "passed": 257,
+    "failed": []
+   }
+  },
+  "uk: Pell table (D = 61, 8 solutions) fits the section": {
+   "ok": true,
+   "detail": {
+    "tableRight": 1354,
+    "sectionRight": 1376,
+    "clipped": 0,
+    "rows": 8
+   }
+  },
+  "uk: CSV export bytes exact": {
+   "ok": true,
+   "detail": "﻿n,phi\r\n10,4\r\n\"a,b\",\"x\"\"y\"\r\nψ₁₂,318665857834031151167461"
+  },
+  "uk: project JSON export/import round trip": {
+   "ok": true,
+   "detail": {
+    "format": "MATHCRYPT_PROJECT_V1",
+    "dio": {
+     "a": "5",
+     "b": "288",
+     "c": "1"
+    },
+    "restoredA": "5",
+    "status": "Проєкт відкрито. Для RSA натисніть «Створити ключі»."
+   }
+  },
+  "uk: no page or console errors": {
+   "ok": true,
+   "detail": []
+  },
+  "en: header shows internal version": {
+   "ok": true,
+   "detail": {
+    "ver": "7.0.0",
+    "header": "\n\nMATHCRYPT 7.0\nAdvanced Mathematical & Cryptographic Research Platform · version 7.0.0Explore Mathematics. Discover Patterns. Advance Science.\nDOI10.5281/zenodo.24540764Cite this software"
+   }
+  },
+  "en: task generator level 0 responds": {
+   "ok": true,
+   "detail": "4x + (7)y = 34"
+  },
+  "en: task generator level 1 responds": {
+   "ok": true,
+   "detail": "-26x + (-11)y = 44"
+  },
+  "en: task generator level 2 responds": {
+   "ok": true,
+   "detail": "64x + (51)y = -43"
+  },
+  "en: theory topic 0 shown in the interface language": {
+   "ok": true,
+   "detail": "A Diophantine equation is an equation for which integer solu"
+  },
+  "en: theory topic 1 shown in the interface language": {
+   "ok": true,
+   "detail": "The Euclidean algorithm finds the greatest common divisor of"
+  },
+  "en: theory topic 2 shown in the interface language": {
+   "ok": true,
+   "detail": "RSA is a public-key cryptographic algorithm.\n\n1. Choose dist"
+  },
+  "en: Advanced Diophantine hint markup": {
+   "ok": true,
+   "detail": "One line per equation: coefficients separated by spaces, then | and the right-hand side. Example: 2 3 5 | 11 (the equation 2x₁ + 3x₂ + 5x₃ = 11)."
+  },
+  "en: M-5 dashboard RSA rejects composite and equal p, q": {
+   "ok": true,
+   "detail": {
+    "composite": "rejected",
+    "equal": "rejected",
+    "valid": "accepted"
+   }
+  },
+  "en: built-in suite": {
+   "ok": true,
+   "detail": {
+    "total": 257,
+    "passed": 257,
+    "failed": []
+   }
+  },
+  "en: no Ukrainian text in translated tabs (history list excluded: entries keep their original language)": {
+   "ok": true,
+   "detail": {}
+  },
+  "en: Pell table (D = 61, 8 solutions) fits the section": {
+   "ok": true,
+   "detail": {
+    "tableRight": 1354,
+    "sectionRight": 1376,
+    "clipped": 0,
+    "rows": 8
+   }
+  },
+  "en: CSV export bytes exact": {
+   "ok": true,
+   "detail": "﻿n,phi\r\n10,4\r\n\"a,b\",\"x\"\"y\"\r\nψ₁₂,318665857834031151167461"
+  },
+  "en: project JSON export/import round trip": {
+   "ok": true,
+   "detail": {
+    "format": "MATHCRYPT_PROJECT_V1",
+    "dio": {
+     "a": "5",
+     "b": "288",
+     "c": "1"
+    },
+    "restoredA": "5",
+    "status": "Project opened. For RSA press “Create keys”."
+   }
+  },
+  "en: no page or console errors": {
+   "ok": true,
+   "detail": []
+  }
+ },
+ "summary": {
+  "total": 29,
+  "passed": 29
+ }
+}

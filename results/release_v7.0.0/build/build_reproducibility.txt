@@ -1,0 +1,8 @@
+Build reproducibility check 2026-12-02T18:35:05Z
+fresh clone of release/v7.0.0-final @ 5ba0480968cb25b7d73e669b70e2ff9024abfb47
+8eff75c71c7b4252186900c386aa9350541eef33c473f406ebe85f6ce243be21  site/index.html
+8eff75c71c7b4252186900c386aa9350541eef33c473f406ebe85f6ce243be21  offline/mathcrypt.html
+8eff75c71c7b4252186900c386aa9350541eef33c473f406ebe85f6ce243be21  /tmp/freshclone/site/index.html
+8eff75c71c7b4252186900c386aa9350541eef33c473f406ebe85f6ce243be21  /tmp/freshclone/offline/mathcrypt.html
+RESULT: byte-identical (fresh clone build = committed build; site = offline)
+rebuild in place changes files: 0

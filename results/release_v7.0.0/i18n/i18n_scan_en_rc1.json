@@ -1,0 +1,501 @@
+{
+ "dash": {
+  "open": [
+   "[placeholder] RSA, Шапіро, LLL…"
+  ],
+  "afterRun": [],
+  "buttons": [
+   "Cite this software",
+   "Knowledge graph",
+   "Defense mode 2.0",
+   "Diophantine equations",
+   "☆",
+   "RSA: text and keys"
+  ]
+ },
+ "dio": {
+  "open": [
+   "РІВНЯННЯ: 35x + (22)y = 1\n\nКРОК 1. АЛГОРИТМ ЕВКЛІДА\n35 = 22 · 1 + 13\n22 = 13 · 1 + 9\n13 = 9 · 1 + 4\n9 = 4 · 2 + 1\n4 = 1 · 4 + 0\nНСД(a,b) = 1\n\nКРОК 2. УМОВА ІСНУ"
+  ],
+  "afterRun": [],
+  "buttons": [
+   "Solve",
+   "Example"
+  ]
+ },
+ "rsa": {
+  "open": [
+   "ВІЗУАЛЬНЕ ПОЯСНЕННЯ ГЕНЕРАЦІЇ КЛЮЧІВ RSA\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n① Обираємо два різні прості числа: p = 17, q = 19.\n② Обчислюємо модуль: n = p ",
+   "Ключі створено. Тепер натисніть «Зашифрувати текст».",
+   "[value] Привіт, світе!"
+  ],
+  "afterRun": [],
+  "buttons": [
+   "Create keys",
+   "Encrypt text",
+   "Decrypt",
+   "Example"
+  ]
+ },
+ "anim": {
+  "open": [
+   "Використовуються ключі й текст із вкладки «RSA»."
+  ],
+  "afterRun": [],
+  "buttons": [
+   "Previous step",
+   "Next step"
+  ]
+ },
+ "prime": {
+  "open": [],
+  "afterRun": [
+   "ДОСЛІДЖЕННЯ ЧИСЛА 360\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n360 — СКЛАДЕНЕ число: воно має дільники, відмінні від 1 і себе.\n\nРозклад |360| на прості множни"
+  ],
+  "buttons": [
+   "Check and factorise"
+  ]
+ },
+ "gen": {
+  "timeout": true
+ },
+ "about": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Cite this software",
+   "Cite this software"
+  ]
+ },
+ "lab": {
+  "open": [
+   "Equation: 35·x + (22)·y = 1\n\n1) gcd(a, b) via the extended Euclidean algorithm:\n   1) 35 = 1·22 + 13\n   2) 22 = 1·13 + 9\n   3) 13 = 1·9 + 4\n   4) 9 = 2·4 + 1\n  ",
+   "Density of lattice points on the line: НСД/√(a²+b²) = 1/41.340 = 0.02419 per unit length.",
+   "Збільшити +",
+   "Зменшити −"
+  ],
+  "afterRun": [
+   "Equation: 12·x + (1)·y = 65\n\n1) gcd(a, b) via the extended Euclidean algorithm:\n   1) 12 = 12·1 + 0\n   НСД(|a|,|b|) = 1\n2) Bézout coefficients: 12·(0) + (1)·(1)",
+   "Density of lattice points on the line: НСД/√(a²+b²) = 1/12.042 = 0.08305 per unit length."
+  ],
+  "buttons": [
+   "Analyse",
+   "Random a, b, c",
+   "−",
+   "+",
+   "−",
+   "+"
+  ]
+ },
+ "lab2": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Test n",
+   "Table of control numbers",
+   "Count operations",
+   "Compute SAC",
+   "PNG",
+   "Compute BIC"
+  ]
+ },
+ "bench": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Run",
+   "Stop",
+   "Save to archive",
+   "Line PNG",
+   "Line SVG",
+   "Bar PNG"
+  ]
+ },
+ "stat": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Load source",
+   "Demo data (synthetic, seed)",
+   "Analyze",
+   "Save to archive"
+  ]
+ },
+ "stat2": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Compute",
+   "Example data"
+  ]
+ },
+ "cx": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Run",
+   "Stop",
+   "Save to archive"
+  ]
+ },
+ "exp": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Run",
+   "Stop",
+   "Check reproducibility (re-run)",
+   "Save to archive",
+   "To research notebook"
+  ]
+ },
+ "nb": {
+  "open": [
+   "[placeholder] search / пошук"
+  ],
+  "afterRun": [],
+  "buttons": [
+   "New entry",
+   "Attach current charts",
+   "Save",
+   "Reproduce experiment"
+  ]
+ },
+ "terminal": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Run"
+  ]
+ },
+ "archive": {
+  "open": [],
+  "afterRun": [],
+  "buttons": []
+ },
+ "report": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Build report"
+  ]
+ },
+ "sci": {
+  "open": [],
+  "afterRun": [
+   "непарне / odd);  gcd("
+  ],
+  "buttons": [
+   "Run the experiment and build the report",
+   "Rebuild after editing"
+  ]
+ },
+ "pub": {
+  "open": [
+   "6.0 (етап 1 / stage 1)",
+   "6.0 (етап 2 / stage 2)",
+   "6.0 (етап 3a / stage 3a)",
+   "6.0 (етап 3b / stage 3b)",
+   "6.0 (етап 3c / stage 3c)",
+   "6.0 (фінал / final)"
+  ],
+  "afterRun": [],
+  "buttons": [
+   "Cite this software",
+   "Fill the program fields from Zenodo",
+   "Add a source",
+   "Add standard textbook references for the",
+   "BibTeX",
+   "RIS"
+  ]
+ },
+ "data": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Restore from file…"
+  ]
+ },
+ "repro": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Run and build the package",
+   "Use the last run from the “Automated Exp",
+   "Stop",
+   "ZIP",
+   "Re-run the experiment from the package"
+  ]
+ },
+ "graph": {
+  "open": [
+   "[placeholder] RSA, Евклід…"
+  ],
+  "afterRun": [],
+  "buttons": [
+   "＋",
+   "−",
+   "Show shortest connection"
+  ]
+ },
+ "nt": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Compute φ, μ, τ, σ, λ, factorisation",
+   "Compute",
+   "Find",
+   "Compute",
+   "Mersenne and perfect (Lucas–Lehmer)",
+   "Fermat numbers F₀…F₆"
+  ]
+ },
+ "obs": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Explore",
+   "Spiral PNG"
+  ]
+ },
+ "lattice": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Build",
+   "Random basis",
+   "Previous step",
+   "Next step",
+   "Show full reduction",
+   "Search"
+  ]
+ },
+ "quantum": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "X",
+   "Y",
+   "Z",
+   "H",
+   "S",
+   "T"
+  ]
+ },
+ "dioadv": {
+  "open": [
+   "» і права частина. Приклад: 2 3 5 | 11 (рівняння 2x₁ + 3x₂ + 5x₃ = 11).|One line per equation: coefficients separated by spaces, then “|” and the right-hand sid"
+  ],
+  "afterRun": [],
+  "buttons": [
+   "Solve",
+   "Example: 1 equation, 3 variables",
+   "Example: unsolvable system",
+   "Smith normal form",
+   "Hermite normal form",
+   "Solve congruences"
+  ]
+ },
+ "pell": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Find",
+   "Save to archive"
+  ]
+ },
+ "crt": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "✕",
+   "✕",
+   "✕",
+   "+ Add congruence",
+   "Solve",
+   "Sunzi example"
+  ]
+ },
+ "cf": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Expand",
+   "Save to archive"
+  ]
+ },
+ "rsa5": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Compute",
+   "Generate p, q, e",
+   "Save to archive"
+  ]
+ },
+ "dh": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Generate",
+   "Run exchange",
+   "Eve’s brute force",
+   "Save to archive"
+  ]
+ },
+ "ecc": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "P + Q",
+   "2P",
+   "k·P",
+   "Curve and all points",
+   "P + Q",
+   "2P"
+  ]
+ },
+ "hash": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Compare hashes",
+   "Save to archive",
+   "Run (message A)",
+   "PNG",
+   "Save series to archive"
+  ]
+ },
+ "classic": {
+  "open": [
+   "Фогдг Цнуглрк",
+   "С",
+   "Ф",
+   "л",
+   "о",
+   "а",
+   "г",
+   "в",
+   "д",
+   "У",
+   "Ц",
+   "к",
+   "н",
+   "р",
+   "у",
+   "ї",
+   "[value] ЛИМОН"
+  ],
+  "afterRun": [],
+  "buttons": [
+   "Encrypt",
+   "Decrypt",
+   "Example",
+   "Save to archive"
+  ]
+ },
+ "pqc": {
+  "open": [
+   "[value] Привіт, MATHCRYPT!"
+  ],
+  "afterRun": [
+   "decrypted: Привіт, MATHCRYPT!\nfirst coefficient of t₀: 2893 946 397 1893 2692 1818 1997 582 352 93 2253 720 …"
+  ],
+  "buttons": [
+   "Generate key",
+   "Encrypt and decrypt",
+   "Decryption failure rate",
+   "Attack the key from section 1 (LLL)",
+   "Exhaustive search of s",
+   "Key → encrypt → decrypt"
+  ]
+ },
+ "proofs": {
+  "open": [],
+  "afterRun": [
+   "g = НСД(240, 46) = 2\n240·(-9) + 46·(47) = 2 ✓\nBrute force over |x|, |y| ≤ 240: smallest positive ax + by = 2 ✓\n\nResult: all checks passed."
+  ],
+  "buttons": [
+   "◀ Previous",
+   "Next ▶",
+   "Show all",
+   "Compute and verify"
+  ]
+ },
+ "viz": {
+  "open": [
+   "▶ Грати"
+  ],
+  "afterRun": [],
+  "buttons": [
+   "Build",
+   "⏮",
+   "◀",
+   "▶ Грати",
+   "▶|",
+   "⏭"
+  ]
+ },
+ "theory": {
+  "open": [
+   "Діофантове рівняння — рівняння, для якого шукають цілочисельні розв’язки.\n\nЛінійне рівняння: ax + by = c, де a, b, c — цілі числа.\nЯкщо a та b не дорівнюють нул"
+  ],
+  "afterRun": [],
+  "buttons": []
+ },
+ "prac": {
+  "open": [
+   "Завдання 1 із 5. Знайдіть НСД(35, 22)."
+  ],
+  "afterRun": [
+   "Завдання 2 із 5. Чи має рівняння 6x + 9y = 4 цілі розв’язки? (так/ні)"
+  ],
+  "buttons": [
+   "Check",
+   "Next task"
+  ]
+ },
+ "hist": {
+  "open": [
+   "Записи зберігаються в цьому браузері (до 300).",
+   "02.12.2026, 19:57:57 | Генерація RSA-ключів: p=17, q=19, e=5; n=323",
+   "Оберіть запис зліва.",
+   "Експортуйте стан у текст JSON, збережіть його де завгодно й вставте назад, щоб відновити."
+  ],
+  "afterRun": [
+   "ВІЗУАЛЬНЕ ПОЯСНЕННЯ ГЕНЕРАЦІЇ КЛЮЧІВ RSA\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n① Обираємо два різні прості числа: p = 17, q = 19.\n② Обчислюємо модуль: n = p "
+  ],
+  "buttons": [
+   "02.12.2026, 19:57:57 | Генерація RSA-клю"
+  ]
+ },
+ "math": {
+  "open": [
+   "Історія теорії чисел демонструє, як математичні ідеї, започатковані в античності, стали основою сучасних методів захисту інформації.",
+   "III ст. н. е.",
+   "1. Загадка віку Діофанта",
+   "Згідно з відомою епітафією Діофанта Александрійського, тривалість його життя була зашифрована в математичній задачі. Його вік можна визначити за допомогою рівня",
+   "Відповідь: 84 роки. Це легендарна задача, а не достовірне біографічне свідчення, проте вона є цікавим прикладом історії математики.",
+   "2. Велика теорема Ферма",
+   "П’єр Ферма стверджував, що рівняння",
+   "не має розв’язків у додатних цілих числах за умови n > 2. Математики намагалися довести це твердження понад три століття. У 1990-х роках Ендрю Вайлс за участю Р",
+   "3. Створення алгоритму RSA",
+   "Рон Рівест, Аді Шамір та Леонард Адлеман розробили алгоритм RSA. Вони показали, як математичні властивості простих чисел можна використовувати для шифрування ін",
+   "Це лінійне діофантове рівняння, пов’язане з обчисленням закритого показника RSA. Його застосування можна продемонструвати за допомогою програми MATHCRYPT.",
+   "4. Таємне відкриття RSA",
+   "Британський математик Кліффорд Кокс розробив математично еквівалентний RSA алгоритм ще в 1973 році, працюючи в британській розвідувальній службі GCHQ. Однак йог",
+   "5. Злам RSA-129",
+   "У 1977 році було опубліковано криптографічну задачу, засновану на числі зі 129 десяткових цифр. У 1994 році міжнародна команда дослідників змогла розкласти це ч",
+   "6. Алгоритм Шора та майбутнє криптографії",
+   "Пітер Шор розробив квантовий алгоритм, який дає змогу ефективно розкладати великі числа на прості множники за наявності достатньо потужного квантового комп’ютер",
+   "Розглянуті історичні приклади ілюструють розвиток теорії чисел від античних математичних задач до сучасної криптографії. Створення RSA, злам RSA-129 та поява ал"
+  ],
+  "afterRun": [],
+  "buttons": []
+ },
+ "tests": {
+  "open": [],
+  "afterRun": [],
+  "buttons": []
+ }
+}

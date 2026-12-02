@@ -1,0 +1,29 @@
+{
+ "gen_level_0": {
+  "task": "8x + (9)y = 0",
+  "opt": "Easy"
+ },
+ "gen_level_1": {
+  "task": "2x + (15)y = 125",
+  "opt": "Medium"
+ },
+ "gen_level_2": {
+  "task": "80x + (-51)y = -152",
+  "opt": "Hard"
+ },
+ "theory_0": {
+  "option": "Діофантові рівняння",
+  "text": "A Diophantine equation is an equation for which integer solutions are sought.\n\nL"
+ },
+ "theory_1": {
+  "option": "Алгоритм Евкліда",
+  "text": "The Euclidean algorithm finds the greatest common divisor of two numbers.\n\nExamp"
+ },
+ "theory_2": {
+  "option": "RSA-криптографія",
+  "text": "RSA is a public-key cryptographic algorithm.\n\n1. Choose distinct primes p and q."
+ },
+ "dioadv_hint": [
+  "One line per equation: coefficients separated by spaces, then | and the right-hand side. Example: 2 3 5 | 11 (the equation 2x₁ + 3x₂ + 5x₃ = 11)."
+ ]
+}

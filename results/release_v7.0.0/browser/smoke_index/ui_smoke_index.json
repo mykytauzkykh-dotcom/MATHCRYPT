@@ -1,0 +1,3319 @@
+[
+ {
+  "engine": "chromium-chrome",
+  "available": true,
+  "version": "153.0.8010.12",
+  "runs": [
+   {
+    "mode": "online(no internet in this environment)",
+    "viewport": "desktop 1400x900",
+    "three_loaded": false,
+    "tabs_total": 44,
+    "tabs_visible": 44,
+    "tabs_with_errors": [],
+    "tabs_overflowing": [],
+    "errors": [],
+    "cdn_failures": 1,
+    "blocked_requests": 0,
+    "export_ok": true,
+    "tabs": [
+     {
+      "visible": true,
+      "chars": 2113,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "dash",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 614,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "dio",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 741,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "rsa",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 132,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "anim",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 69,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "prime",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 256,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "gen",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 2014,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "about",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 2353,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "lab",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 2816,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "lab2",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1070,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "bench",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 936,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "stat",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1022,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "stat2",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 462,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "cx",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 935,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "exp",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 636,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "nb",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 632,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "terminal",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 527,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "archive",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 412,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "report",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1387,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "sci",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 3374,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "pub",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 944,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "data",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1095,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "repro",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1127,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "graph",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1683,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "nt",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 967,
+      "canvas": 1,
+      "svg": 3,
+      "overflow": false,
+      "id": "obs",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 2700,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "lattice",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1995,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "quantum",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 3677,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "dioadv",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 3254,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "pell",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1779,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "crt",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1163,
+      "canvas": 0,
+      "svg": 2,
+      "overflow": false,
+      "id": "cf",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1076,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "rsa5",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 696,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "dh",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1152,
+      "canvas": 0,
+      "svg": 2,
+      "overflow": false,
+      "id": "ecc",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 592,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "hash",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 699,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "classic",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 6624,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "pqc",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 650,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "proofs",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 613,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "viz",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 435,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "theory",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 96,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "prac",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 325,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "hist",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 2867,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "math",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 184,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "tests",
+      "errors": 0
+     }
+    ]
+   },
+   {
+    "mode": "online(no internet in this environment)",
+    "viewport": "mobile 390x844",
+    "three_loaded": false,
+    "tabs_total": 44,
+    "tabs_visible": 44,
+    "tabs_with_errors": [],
+    "tabs_overflowing": [],
+    "errors": [],
+    "cdn_failures": 1,
+    "blocked_requests": 0,
+    "export_ok": true,
+    "tabs": [
+     {
+      "visible": true,
+      "chars": 2113,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "dash",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 614,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "dio",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 741,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "rsa",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 132,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "anim",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 69,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "prime",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 256,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "gen",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 2014,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "about",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 2353,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "lab",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 2816,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "lab2",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1070,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "bench",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 937,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "stat",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1022,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "stat2",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 462,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "cx",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 935,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "exp",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 636,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "nb",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 632,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "terminal",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 527,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "archive",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 412,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "report",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1388,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "sci",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 3374,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "pub",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 944,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "data",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1095,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "repro",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1127,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "graph",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1683,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "nt",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 967,
+      "canvas": 1,
+      "svg": 3,
+      "overflow": false,
+      "id": "obs",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 2700,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "lattice",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1995,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "quantum",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 3677,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "dioadv",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 3254,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "pell",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1779,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "crt",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1163,
+      "canvas": 0,
+      "svg": 2,
+      "overflow": false,
+      "id": "cf",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1076,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "rsa5",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 696,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "dh",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1152,
+      "canvas": 0,
+      "svg": 2,
+      "overflow": false,
+      "id": "ecc",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 592,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "hash",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 699,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "classic",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 6624,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "pqc",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 650,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "proofs",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 613,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "viz",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 435,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "theory",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 96,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "prac",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 325,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "hist",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 2867,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "math",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 184,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "tests",
+      "errors": 0
+     }
+    ]
+   },
+   {
+    "mode": "offline",
+    "viewport": "desktop 1400x900",
+    "three_loaded": false,
+    "tabs_total": 44,
+    "tabs_visible": 44,
+    "tabs_with_errors": [],
+    "tabs_overflowing": [],
+    "errors": [],
+    "cdn_failures": 2,
+    "blocked_requests": 2,
+    "export_ok": true,
+    "tabs": [
+     {
+      "visible": true,
+      "chars": 2113,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "dash",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 614,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "dio",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 741,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "rsa",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 132,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "anim",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 69,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "prime",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 256,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "gen",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 2014,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "about",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 2353,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "lab",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 2816,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "lab2",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1070,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "bench",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 936,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "stat",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1022,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "stat2",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 462,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "cx",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 935,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "exp",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 636,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "nb",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 632,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "terminal",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 527,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "archive",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 412,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "report",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1387,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "sci",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 3374,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "pub",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 944,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "data",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1095,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "repro",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1127,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "graph",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1683,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "nt",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 967,
+      "canvas": 1,
+      "svg": 3,
+      "overflow": false,
+      "id": "obs",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 2700,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "lattice",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1995,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "quantum",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 3677,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "dioadv",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 3254,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "pell",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1779,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "crt",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1163,
+      "canvas": 0,
+      "svg": 2,
+      "overflow": false,
+      "id": "cf",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1076,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "rsa5",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 696,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "dh",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1152,
+      "canvas": 0,
+      "svg": 2,
+      "overflow": false,
+      "id": "ecc",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 592,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "hash",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 699,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "classic",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 6624,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "pqc",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 650,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "proofs",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 613,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "viz",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 435,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "theory",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 96,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "prac",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 325,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "hist",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 2867,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "math",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 184,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "tests",
+      "errors": 0
+     }
+    ]
+   },
+   {
+    "mode": "offline",
+    "viewport": "mobile 390x844",
+    "three_loaded": false,
+    "tabs_total": 44,
+    "tabs_visible": 44,
+    "tabs_with_errors": [],
+    "tabs_overflowing": [],
+    "errors": [],
+    "cdn_failures": 2,
+    "blocked_requests": 2,
+    "export_ok": true,
+    "tabs": [
+     {
+      "visible": true,
+      "chars": 2113,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "dash",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 614,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "dio",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 741,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "rsa",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 132,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "anim",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 69,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "prime",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 256,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "gen",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 2014,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "about",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 2353,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "lab",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 2816,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "lab2",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1070,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "bench",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 937,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "stat",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1022,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "stat2",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 462,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "cx",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 935,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "exp",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 636,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "nb",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 632,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "terminal",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 527,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "archive",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 412,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "report",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1388,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "sci",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 3374,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "pub",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 944,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "data",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1095,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "repro",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1127,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "graph",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1688,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "nt",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 967,
+      "canvas": 1,
+      "svg": 3,
+      "overflow": false,
+      "id": "obs",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 2700,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "lattice",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1995,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "quantum",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 3677,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "dioadv",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 3254,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "pell",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1779,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "crt",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1163,
+      "canvas": 0,
+      "svg": 2,
+      "overflow": false,
+      "id": "cf",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1076,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "rsa5",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 696,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "dh",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1152,
+      "canvas": 0,
+      "svg": 2,
+      "overflow": false,
+      "id": "ecc",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 592,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "hash",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 699,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "classic",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 6624,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "pqc",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 650,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "proofs",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 613,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "viz",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 435,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "theory",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 96,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "prac",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 325,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "hist",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 2867,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "math",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 184,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "tests",
+      "errors": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "engine": "chromium-pw",
+  "available": true,
+  "version": "158.0.8127.36",
+  "runs": [
+   {
+    "mode": "online(no internet in this environment)",
+    "viewport": "desktop 1400x900",
+    "three_loaded": false,
+    "tabs_total": 44,
+    "tabs_visible": 44,
+    "tabs_with_errors": [],
+    "tabs_overflowing": [],
+    "errors": [],
+    "cdn_failures": 1,
+    "blocked_requests": 0,
+    "export_ok": true,
+    "tabs": [
+     {
+      "visible": true,
+      "chars": 2113,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "dash",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 614,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "dio",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 741,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "rsa",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 132,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "anim",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 69,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "prime",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 256,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "gen",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 2014,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "about",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 2353,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "lab",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 2816,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "lab2",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1070,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "bench",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 936,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "stat",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1022,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "stat2",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 462,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "cx",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 935,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "exp",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 636,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "nb",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 632,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "terminal",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 527,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "archive",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 412,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "report",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1387,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "sci",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 3374,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "pub",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 944,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "data",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1095,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "repro",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1127,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "graph",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1688,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "nt",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 967,
+      "canvas": 1,
+      "svg": 3,
+      "overflow": false,
+      "id": "obs",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 2700,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "lattice",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1995,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "quantum",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 3677,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "dioadv",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 3254,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "pell",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1779,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "crt",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1163,
+      "canvas": 0,
+      "svg": 2,
+      "overflow": false,
+      "id": "cf",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1076,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "rsa5",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 696,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "dh",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1152,
+      "canvas": 0,
+      "svg": 2,
+      "overflow": false,
+      "id": "ecc",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 592,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "hash",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 699,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "classic",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 6624,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "pqc",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 650,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "proofs",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 613,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "viz",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 435,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "theory",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 96,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "prac",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 325,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "hist",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 2867,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "math",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 184,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "tests",
+      "errors": 0
+     }
+    ]
+   },
+   {
+    "mode": "online(no internet in this environment)",
+    "viewport": "mobile 390x844",
+    "three_loaded": false,
+    "tabs_total": 44,
+    "tabs_visible": 44,
+    "tabs_with_errors": [],
+    "tabs_overflowing": [],
+    "errors": [],
+    "cdn_failures": 1,
+    "blocked_requests": 0,
+    "export_ok": true,
+    "tabs": [
+     {
+      "visible": true,
+      "chars": 2113,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "dash",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 614,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "dio",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 741,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "rsa",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 132,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "anim",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 69,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "prime",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 256,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "gen",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 2014,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "about",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 2353,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "lab",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 2816,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "lab2",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1070,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "bench",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 937,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "stat",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1022,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "stat2",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 462,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "cx",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 935,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "exp",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 636,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "nb",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 632,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "terminal",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 527,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "archive",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 412,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "report",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1388,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "sci",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 3374,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "pub",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 944,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "data",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1095,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "repro",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1127,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "graph",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1688,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "nt",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 967,
+      "canvas": 1,
+      "svg": 3,
+      "overflow": false,
+      "id": "obs",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 2700,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "lattice",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1995,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "quantum",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 3677,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "dioadv",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 3254,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "pell",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1779,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "crt",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1163,
+      "canvas": 0,
+      "svg": 2,
+      "overflow": false,
+      "id": "cf",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1076,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "rsa5",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 696,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "dh",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1152,
+      "canvas": 0,
+      "svg": 2,
+      "overflow": false,
+      "id": "ecc",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 592,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "hash",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 699,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "classic",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 6624,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "pqc",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 650,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "proofs",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 613,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "viz",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 435,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "theory",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 96,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "prac",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 325,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "hist",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 2867,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "math",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 184,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "tests",
+      "errors": 0
+     }
+    ]
+   },
+   {
+    "mode": "offline",
+    "viewport": "desktop 1400x900",
+    "three_loaded": false,
+    "tabs_total": 44,
+    "tabs_visible": 44,
+    "tabs_with_errors": [],
+    "tabs_overflowing": [],
+    "errors": [],
+    "cdn_failures": 2,
+    "blocked_requests": 2,
+    "export_ok": true,
+    "tabs": [
+     {
+      "visible": true,
+      "chars": 2113,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "dash",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 614,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "dio",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 741,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "rsa",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 132,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "anim",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 69,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "prime",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 256,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "gen",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 2014,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "about",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 2353,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "lab",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 2816,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "lab2",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1070,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "bench",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 936,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "stat",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1022,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "stat2",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 462,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "cx",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 935,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "exp",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 636,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "nb",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 632,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "terminal",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 527,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "archive",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 412,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "report",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1387,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "sci",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 3374,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "pub",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 944,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "data",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1095,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "repro",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1127,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "graph",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1683,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "nt",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 967,
+      "canvas": 1,
+      "svg": 3,
+      "overflow": false,
+      "id": "obs",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 2700,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "lattice",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1995,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "quantum",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 3677,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "dioadv",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 3254,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "pell",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1779,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "crt",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1163,
+      "canvas": 0,
+      "svg": 2,
+      "overflow": false,
+      "id": "cf",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1076,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "rsa5",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 696,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "dh",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1152,
+      "canvas": 0,
+      "svg": 2,
+      "overflow": false,
+      "id": "ecc",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 592,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "hash",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 699,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "classic",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 6624,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "pqc",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 650,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "proofs",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 613,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "viz",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 435,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "theory",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 96,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "prac",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 325,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "hist",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 2867,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "math",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 184,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "tests",
+      "errors": 0
+     }
+    ]
+   },
+   {
+    "mode": "offline",
+    "viewport": "mobile 390x844",
+    "three_loaded": false,
+    "tabs_total": 44,
+    "tabs_visible": 44,
+    "tabs_with_errors": [],
+    "tabs_overflowing": [],
+    "errors": [],
+    "cdn_failures": 2,
+    "blocked_requests": 2,
+    "export_ok": true,
+    "tabs": [
+     {
+      "visible": true,
+      "chars": 2113,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "dash",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 614,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "dio",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 741,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "rsa",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 132,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "anim",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 69,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "prime",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 256,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "gen",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 2014,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "about",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 2353,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "lab",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 2816,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "lab2",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1070,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "bench",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 937,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "stat",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1022,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "stat2",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 462,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "cx",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 935,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "exp",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 636,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "nb",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 632,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "terminal",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 527,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "archive",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 412,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "report",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1388,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "sci",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 3374,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "pub",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 944,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "data",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1095,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "repro",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1127,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "graph",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1683,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "nt",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 967,
+      "canvas": 1,
+      "svg": 3,
+      "overflow": false,
+      "id": "obs",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 2700,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "lattice",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1995,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "quantum",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 3677,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "dioadv",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 3254,
+      "canvas": 0,
+      "svg": 1,
+      "overflow": false,
+      "id": "pell",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1779,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "crt",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1163,
+      "canvas": 0,
+      "svg": 2,
+      "overflow": false,
+      "id": "cf",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1076,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "rsa5",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 696,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "dh",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 1152,
+      "canvas": 0,
+      "svg": 2,
+      "overflow": false,
+      "id": "ecc",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 592,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "hash",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 699,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "classic",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 6624,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "pqc",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 650,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "proofs",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 613,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "viz",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 435,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "theory",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 96,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "prac",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 325,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "hist",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 2867,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "math",
+      "errors": 0
+     },
+     {
+      "visible": true,
+      "chars": 184,
+      "canvas": 0,
+      "svg": 0,
+      "overflow": false,
+      "id": "tests",
+      "errors": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "engine": "firefox",
+  "available": false,
+  "reason": "browserType.launch: Executable doesn't exist at /opt/pw-browsers/firefox-1543/firefox/firefox"
+ },
+ {
+  "engine": "webkit",
+  "available": false,
+  "reason": "browserType.launch: Executable doesn't exist at /opt/pw-browsers/webkit-2359/pw_run.sh"
+ },
+ {
+  "engine": "msedge",
+  "available": false,
+  "reason": "browserType.launch: Chromium distribution 'msedge' is not found at /opt/microsoft/msedge/msedge"
+ }
+]

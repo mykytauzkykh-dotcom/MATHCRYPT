@@ -1,0 +1,449 @@
+{
+ "dash": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Cite this software",
+   "Knowledge graph",
+   "Defense mode 2.0",
+   "Diophantine equations",
+   "☆",
+   "RSA: text and keys"
+  ]
+ },
+ "dio": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Solve",
+   "Example"
+  ]
+ },
+ "rsa": {
+  "open": [
+   "[value] Привіт, світе!"
+  ],
+  "afterRun": [],
+  "buttons": [
+   "Create keys",
+   "Encrypt text",
+   "Decrypt",
+   "Example"
+  ]
+ },
+ "anim": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Previous step",
+   "Next step"
+  ]
+ },
+ "prime": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Check and factorise"
+  ]
+ },
+ "gen": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "New task",
+   "Check",
+   "Hint / solution"
+  ]
+ },
+ "about": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Cite this software",
+   "Cite this software"
+  ]
+ },
+ "lab": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Analyse",
+   "Random a, b, c",
+   "−",
+   "+",
+   "−",
+   "+"
+  ]
+ },
+ "lab2": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Test n",
+   "Table of control numbers",
+   "Count operations",
+   "Compute SAC",
+   "PNG",
+   "Compute BIC"
+  ]
+ },
+ "bench": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Run",
+   "Stop",
+   "Save to archive",
+   "Line PNG",
+   "Line SVG",
+   "Bar PNG"
+  ]
+ },
+ "stat": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Load source",
+   "Demo data (synthetic, seed)",
+   "Analyze",
+   "Save to archive"
+  ]
+ },
+ "stat2": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Compute",
+   "Example data"
+  ]
+ },
+ "cx": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Run",
+   "Stop",
+   "Save to archive"
+  ]
+ },
+ "exp": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Run",
+   "Stop",
+   "Check reproducibility (re-run)",
+   "Save to archive",
+   "To research notebook"
+  ]
+ },
+ "nb": {
+  "open": [
+   "[placeholder] search / пошук"
+  ],
+  "afterRun": [],
+  "buttons": [
+   "New entry",
+   "Attach current charts",
+   "Save",
+   "Reproduce experiment"
+  ]
+ },
+ "terminal": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Run"
+  ]
+ },
+ "archive": {
+  "open": [],
+  "afterRun": [],
+  "buttons": []
+ },
+ "report": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Build report"
+  ]
+ },
+ "sci": {
+  "open": [],
+  "afterRun": [
+   "непарне / odd);  gcd("
+  ],
+  "buttons": [
+   "Run the experiment and build the report",
+   "Rebuild after editing"
+  ]
+ },
+ "pub": {
+  "open": [
+   "6.0 (етап 1 / stage 1)",
+   "6.0 (етап 2 / stage 2)",
+   "6.0 (етап 3a / stage 3a)",
+   "6.0 (етап 3b / stage 3b)",
+   "6.0 (етап 3c / stage 3c)",
+   "6.0 (фінал / final)"
+  ],
+  "afterRun": [],
+  "buttons": [
+   "Cite this software",
+   "Fill the program fields from Zenodo",
+   "Add a source",
+   "Add standard textbook references for the",
+   "BibTeX",
+   "RIS"
+  ]
+ },
+ "data": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Restore from file…"
+  ]
+ },
+ "repro": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Run and build the package",
+   "Use the last run from the “Automated Exp",
+   "Stop",
+   "ZIP",
+   "Re-run the experiment from the package"
+  ]
+ },
+ "graph": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "＋",
+   "−",
+   "Show shortest connection"
+  ]
+ },
+ "nt": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Compute φ, μ, τ, σ, λ, factorisation",
+   "Compute",
+   "Find",
+   "Compute",
+   "Mersenne and perfect (Lucas–Lehmer)",
+   "Fermat numbers F₀…F₆"
+  ]
+ },
+ "obs": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Explore",
+   "Spiral PNG"
+  ]
+ },
+ "lattice": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Build",
+   "Random basis",
+   "Previous step",
+   "Next step",
+   "Show full reduction",
+   "Search"
+  ]
+ },
+ "quantum": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "X",
+   "Y",
+   "Z",
+   "H",
+   "S",
+   "T"
+  ]
+ },
+ "dioadv": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Solve",
+   "Example: 1 equation, 3 variables",
+   "Example: unsolvable system",
+   "Smith normal form",
+   "Hermite normal form",
+   "Solve congruences"
+  ]
+ },
+ "pell": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Find",
+   "Save to archive"
+  ]
+ },
+ "crt": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "✕",
+   "✕",
+   "✕",
+   "+ Add congruence",
+   "Solve",
+   "Sunzi example"
+  ]
+ },
+ "cf": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Expand",
+   "Save to archive"
+  ]
+ },
+ "rsa5": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Compute",
+   "Generate p, q, e",
+   "Save to archive"
+  ]
+ },
+ "dh": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Generate",
+   "Run exchange",
+   "Eve’s brute force",
+   "Save to archive"
+  ]
+ },
+ "ecc": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "P + Q",
+   "2P",
+   "k·P",
+   "Curve and all points",
+   "P + Q",
+   "2P"
+  ]
+ },
+ "hash": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Compare hashes",
+   "Save to archive",
+   "Run (message A)",
+   "PNG",
+   "Save series to archive"
+  ]
+ },
+ "classic": {
+  "open": [
+   "Фогдг Цнуглрк",
+   "С",
+   "Ф",
+   "л",
+   "о",
+   "а",
+   "г",
+   "в",
+   "д",
+   "У",
+   "Ц",
+   "к",
+   "н",
+   "р",
+   "у",
+   "ї",
+   "[value] ЛИМОН"
+  ],
+  "afterRun": [],
+  "buttons": [
+   "Encrypt",
+   "Decrypt",
+   "Example",
+   "Save to archive"
+  ]
+ },
+ "pqc": {
+  "open": [
+   "[value] Привіт, MATHCRYPT!"
+  ],
+  "afterRun": [
+   "decrypted: Привіт, MATHCRYPT!\nfirst coefficient of t₀: 2893 946 397 1893 2692 1818 1997 582 352 93 2253 720 …"
+  ],
+  "buttons": [
+   "Generate key",
+   "Encrypt and decrypt",
+   "Decryption failure rate",
+   "Attack the key from section 1 (LLL)",
+   "Exhaustive search of s",
+   "Key → encrypt → decrypt"
+  ]
+ },
+ "proofs": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "◀ Previous",
+   "Next ▶",
+   "Show all",
+   "Compute and verify"
+  ]
+ },
+ "viz": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Build",
+   "⏮",
+   "◀",
+   "▶ Play",
+   "▶|",
+   "⏭"
+  ]
+ },
+ "theory": {
+  "open": [],
+  "afterRun": [],
+  "buttons": []
+ },
+ "prac": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "Check",
+   "Next task"
+  ]
+ },
+ "hist": {
+  "open": [],
+  "afterRun": [],
+  "buttons": [
+   "02.12.2026, 20:05:52 | RSA key generatio"
+  ]
+ },
+ "math": {
+  "open": [],
+  "afterRun": [],
+  "buttons": []
+ },
+ "tests": {
+  "open": [],
+  "afterRun": [],
+  "buttons": []
+ }
+}

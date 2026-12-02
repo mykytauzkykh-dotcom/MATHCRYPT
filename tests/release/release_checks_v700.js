@@ -22,8 +22,8 @@ async function newPage(b, lang, width = 1400) {
 }
 const race = (pr, ms, v) => Promise.race([pr, new Promise(r => setTimeout(() => r(v), ms))]);
 (async () => {
-  const b = await pw.chromium.launch({ executablePath: process.env.CHROME_PATH || '/usr/bin/google-chrome' });
-  const R = { page: pageArg, mode, browser: 'Chrome ' + b.version(), date: new Date().toISOString(), checks: {} };
+  const b = process.env.CHROME_PATH === 'playwright' ? await pw.chromium.launch() : await pw.chromium.launch({ executablePath: process.env.CHROME_PATH || '/usr/bin/google-chrome' });
+  const R = { page: pageArg, mode, browser: (process.env.CHROME_PATH === 'playwright' ? 'Playwright Chromium ' : 'Chrome ') + b.version(), date: new Date().toISOString(), checks: {} };
   const ck = (k, ok, detail) => { R.checks[k] = { ok: !!ok, detail }; };
   for (const lang of ['uk', 'en']) {
     const { c, p, errs } = await newPage(b, lang);

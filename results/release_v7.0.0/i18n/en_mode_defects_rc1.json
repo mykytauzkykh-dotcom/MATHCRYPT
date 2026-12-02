@@ -1,0 +1,26 @@
+{
+ "gen_level_0": {
+  "hung": true
+ },
+ "gen_level_1": {
+  "hung": true
+ },
+ "gen_level_2": {
+  "hung": true
+ },
+ "theory_0": {
+  "option": "Diophantine equations",
+  "text": ""
+ },
+ "theory_1": {
+  "option": "Алгоритм Евкліда",
+  "text": "Алгоритм Евкліда знаходить найбільший спільний дільник двох чисел.\n\nПриклад: НСД"
+ },
+ "theory_2": {
+  "option": "RSA-криптографія",
+  "text": "RSA — алгоритм криптографії з відкритим ключем.\n\n1. Вибираємо різні прості p та "
+ },
+ "dioadv_hint": [
+  "» і права частина. Приклад: 2 3 5 | 11 (рівняння 2x₁ + 3x₂ + 5x₃ = 11).|One line per equation: coefficients separated by spaces, then “|” and the right-hand side. Example: 2 3 5 | 11 (the equation 2x₁ + 3x₂ + 5x₃ = 11)."
+ ]
+}

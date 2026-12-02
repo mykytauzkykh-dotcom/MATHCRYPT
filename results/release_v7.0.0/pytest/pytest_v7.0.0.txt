@@ -1,0 +1,47 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- /usr/local/bin/python3
+cachedir: .pytest_cache
+rootdir: <repository root>
+plugins: platformdirs-4.13.5, anyio-4.15.1
+collecting ... collected 38 items
+
+tests/python/test_differential.py::test_differential_quick PASSED        [  2%]
+tests/python/test_lucas_phase2.py::test_lucas_fixture PASSED             [  5%]
+tests/python/test_output_fields_phase3.py::test_output_fields PASSED     [  7%]
+tests/python/test_output_fields_phase3.py::test_primroots_n1_consistent PASSED [ 10%]
+tests/python/test_reference_values.py::test_extended_gcd_240_46 PASSED   [ 13%]
+tests/python/test_reference_values.py::test_euclid_steps_35_22 PASSED    [ 15%]
+tests/python/test_reference_values.py::test_euclid_252_105_three_steps PASSED [ 18%]
+tests/python/test_reference_values.py::test_linear_diophantine_solution_substitutes[35-22-1] PASSED [ 21%]
+tests/python/test_reference_values.py::test_linear_diophantine_solution_substitutes[-12-18-6] PASSED [ 23%]
+tests/python/test_reference_values.py::test_linear_diophantine_solution_substitutes[1000000000000000000000000000000-1000000000000000000000000000001-1] PASSED [ 26%]
+tests/python/test_reference_values.py::test_linear_diophantine_no_solution PASSED [ 28%]
+tests/python/test_reference_values.py::test_nonnegative_counts PASSED    [ 31%]
+tests/python/test_reference_values.py::test_large_gcd_exact PASSED       [ 34%]
+tests/python/test_reference_values.py::test_modular_arithmetic PASSED    [ 36%]
+tests/python/test_reference_values.py::test_toy_rsa_reference_example PASSED [ 39%]
+tests/python/test_reference_values.py::test_toy_rsa_exhaustive_roundtrip PASSED [ 42%]
+tests/python/test_reference_values.py::test_pell_fundamental[2-expected0] PASSED [ 44%]
+tests/python/test_reference_values.py::test_pell_fundamental[13-expected1] PASSED [ 47%]
+tests/python/test_reference_values.py::test_pell_fundamental[61-expected2] PASSED [ 50%]
+tests/python/test_reference_values.py::test_pell_fundamental[109-expected3] PASSED [ 52%]
+tests/python/test_reference_values.py::test_pell_square_rejected PASSED  [ 55%]
+tests/python/test_reference_values.py::test_crt PASSED                   [ 57%]
+tests/python/test_reference_values.py::test_continued_fractions PASSED   [ 60%]
+tests/python/test_reference_values.py::test_miller_rabin PASSED          [ 63%]
+tests/python/test_reference_values.py::test_euler_phi PASSED             [ 65%]
+tests/python/test_reference_values.py::test_fermat_numbers_factor PASSED [ 68%]
+tests/python/test_release_v700.py::test_independent_inputs_are_what_they_claim PASSED [ 71%]
+tests/python/test_release_v700.py::test_primality_boundaries_miller_rabin_and_lucas PASSED [ 73%]
+tests/python/test_release_v700.py::test_factorbig_regression_m2 PASSED   [ 76%]
+tests/python/test_release_v700.py::test_modpow_regression_m3 PASSED      [ 78%]
+tests/python/test_release_v700.py::test_isqrt_regression_m4 PASSED       [ 81%]
+tests/python/test_release_v700.py::test_primroots_one_regression_s1 PASSED [ 84%]
+tests/python/test_repository.py::test_build_is_byte_reproducible PASSED  [ 86%]
+tests/python/test_repository.py::test_citation_cff_matches_zenodo_record PASSED [ 89%]
+tests/python/test_repository.py::test_in_app_metadata_matches_citation PASSED [ 92%]
+tests/python/test_repository.py::test_recorded_test_results_all_pass PASSED [ 94%]
+tests/python/test_repository.py::test_required_repository_files_exist PASSED [ 97%]
+tests/python/test_repository.py::test_no_obvious_secrets PASSED          [100%]
+
+======================== 38 passed in 109.25s (0:01:49) ========================

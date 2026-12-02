@@ -337,7 +337,7 @@ Directions under consideration (not implemented in 7.0.0):
 * Comparing the Diophantine and lattice algorithms with established computer-algebra systems
   (for example PARI/GP or SageMath) on larger benchmark sets.
 * Extending the lattice module (BKZ, enumeration) for experiments on small LWE instances.
-* A full English translation of the remaining Ukrainian-only outputs.
+* An English translation of the built-in test names (the step-by-step outputs were translated in 7.0.0).
 
 ---
 

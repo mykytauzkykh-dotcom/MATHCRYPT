@@ -1,0 +1,419 @@
+{
+ "version": "7.0.0",
+ "commit_tested": "5ba0480968cb25b7d73e669b70e2ff9024abfb47",
+ "app_sha256": "8eff75c71c7b4252186900c386aa9350541eef33c473f406ebe85f6ce243be21",
+ "checks": {
+  "differential": {
+   "status": "PASS",
+   "properties": 20,
+   "cases": 2126334,
+   "failures": 0,
+   "identical_to_phase4_summary": true,
+   "source": "results/release_v7.0.0/differential/differential_summary_v7.0.0.csv"
+  },
+  "output_field_checks": {
+   "status": "PASS",
+   "functions": 11,
+   "cases": 33867,
+   "source": "results/release_v7.0.0/field_checks/field_checks_v7.0.0.txt"
+  },
+  "pytest": {
+   "status": "PASS",
+   "passed": 38,
+   "failed": 0,
+   "includes_new_release_tests": true,
+   "source": "results/release_v7.0.0/pytest/pytest_v7.0.0.txt"
+  },
+  "builtin_suite_257": {
+   "runs": [
+    {
+     "build": "builtin_index_multi.json",
+     "engine": "chromium-chrome ",
+     "mode": "online",
+     "passed": 257,
+     "total": 257,
+     "errors": 0,
+     "status": "PASS"
+    },
+    {
+     "build": "builtin_index_multi.json",
+     "engine": "chromium-chrome ",
+     "mode": "offline (all network blocked)",
+     "passed": 257,
+     "total": 257,
+     "errors": 0,
+     "status": "PASS"
+    },
+    {
+     "build": "builtin_index_multi.json",
+     "engine": "chromium-pw ",
+     "mode": "online",
+     "passed": 257,
+     "total": 257,
+     "errors": 0,
+     "status": "PASS"
+    },
+    {
+     "build": "builtin_index_multi.json",
+     "engine": "chromium-pw ",
+     "mode": "offline (all network blocked)",
+     "passed": 257,
+     "total": 257,
+     "errors": 0,
+     "status": "PASS"
+    },
+    {
+     "build": "builtin_index_multi.json",
+     "engine": "firefox",
+     "status": "NOT RUN",
+     "reason": "browserType.launch: Executable doesn't exist at /opt/pw-browsers/firefox-1543/firefox/firefox"
+    },
+    {
+     "build": "builtin_index_multi.json",
+     "engine": "webkit",
+     "status": "NOT RUN",
+     "reason": "browserType.launch: Executable doesn't exist at /opt/pw-browsers/webkit-2359/pw_run.sh"
+    },
+    {
+     "build": "builtin_mathcrypt_multi.json",
+     "engine": "chromium-chrome ",
+     "mode": "online",
+     "passed": 257,
+     "total": 257,
+     "errors": 0,
+     "status": "PASS"
+    },
+    {
+     "build": "builtin_mathcrypt_multi.json",
+     "engine": "chromium-chrome ",
+     "mode": "offline (all network blocked)",
+     "passed": 257,
+     "total": 257,
+     "errors": 0,
+     "status": "PASS"
+    },
+    {
+     "build": "builtin_mathcrypt_multi.json",
+     "engine": "chromium-pw ",
+     "mode": "online",
+     "passed": 257,
+     "total": 257,
+     "errors": 0,
+     "status": "PASS"
+    },
+    {
+     "build": "builtin_mathcrypt_multi.json",
+     "engine": "chromium-pw ",
+     "mode": "offline (all network blocked)",
+     "passed": 257,
+     "total": 257,
+     "errors": 0,
+     "status": "PASS"
+    },
+    {
+     "build": "builtin_mathcrypt_multi.json",
+     "engine": "firefox",
+     "status": "NOT RUN",
+     "reason": "browserType.launch: Executable doesn't exist at /opt/pw-browsers/firefox-1543/firefox/firefox"
+    },
+    {
+     "build": "builtin_mathcrypt_multi.json",
+     "engine": "webkit",
+     "status": "NOT RUN",
+     "reason": "browserType.launch: Executable doesn't exist at /opt/pw-browsers/webkit-2359/pw_run.sh"
+    }
+   ]
+  },
+  "ui_smoke_44_tabs": {
+   "runs": [
+    {
+     "build": "ui_smoke_index.json",
+     "engine": "chromium-chrome",
+     "mode": "online(no internet in this environment)",
+     "viewport": "desktop 1400x900",
+     "tabs": "44/44",
+     "errors": 0,
+     "overflowing_tabs": 0,
+     "csv_export_ok": true,
+     "status": "PASS"
+    },
+    {
+     "build": "ui_smoke_index.json",
+     "engine": "chromium-chrome",
+     "mode": "online(no internet in this environment)",
+     "viewport": "mobile 390x844",
+     "tabs": "44/44",
+     "errors": 0,
+     "overflowing_tabs": 0,
+     "csv_export_ok": true,
+     "status": "PASS"
+    },
+    {
+     "build": "ui_smoke_index.json",
+     "engine": "chromium-chrome",
+     "mode": "offline",
+     "viewport": "desktop 1400x900",
+     "tabs": "44/44",
+     "errors": 0,
+     "overflowing_tabs": 0,
+     "csv_export_ok": true,
+     "status": "PASS"
+    },
+    {
+     "build": "ui_smoke_index.json",
+     "engine": "chromium-chrome",
+     "mode": "offline",
+     "viewport": "mobile 390x844",
+     "tabs": "44/44",
+     "errors": 0,
+     "overflowing_tabs": 0,
+     "csv_export_ok": true,
+     "status": "PASS"
+    },
+    {
+     "build": "ui_smoke_index.json",
+     "engine": "chromium-pw",
+     "mode": "online(no internet in this environment)",
+     "viewport": "desktop 1400x900",
+     "tabs": "44/44",
+     "errors": 0,
+     "overflowing_tabs": 0,
+     "csv_export_ok": true,
+     "status": "PASS"
+    },
+    {
+     "build": "ui_smoke_index.json",
+     "engine": "chromium-pw",
+     "mode": "online(no internet in this environment)",
+     "viewport": "mobile 390x844",
+     "tabs": "44/44",
+     "errors": 0,
+     "overflowing_tabs": 0,
+     "csv_export_ok": true,
+     "status": "PASS"
+    },
+    {
+     "build": "ui_smoke_index.json",
+     "engine": "chromium-pw",
+     "mode": "offline",
+     "viewport": "desktop 1400x900",
+     "tabs": "44/44",
+     "errors": 0,
+     "overflowing_tabs": 0,
+     "csv_export_ok": true,
+     "status": "PASS"
+    },
+    {
+     "build": "ui_smoke_index.json",
+     "engine": "chromium-pw",
+     "mode": "offline",
+     "viewport": "mobile 390x844",
+     "tabs": "44/44",
+     "errors": 0,
+     "overflowing_tabs": 0,
+     "csv_export_ok": true,
+     "status": "PASS"
+    },
+    {
+     "build": "ui_smoke_index.json",
+     "engine": "firefox",
+     "status": "NOT RUN"
+    },
+    {
+     "build": "ui_smoke_index.json",
+     "engine": "webkit",
+     "status": "NOT RUN"
+    },
+    {
+     "build": "ui_smoke_index.json",
+     "engine": "msedge",
+     "status": "NOT RUN"
+    },
+    {
+     "build": "ui_smoke_mathcrypt.json",
+     "engine": "chromium-chrome",
+     "mode": "online(no internet in this environment)",
+     "viewport": "desktop 1400x900",
+     "tabs": "44/44",
+     "errors": 0,
+     "overflowing_tabs": 0,
+     "csv_export_ok": true,
+     "status": "PASS"
+    },
+    {
+     "build": "ui_smoke_mathcrypt.json",
+     "engine": "chromium-chrome",
+     "mode": "online(no internet in this environment)",
+     "viewport": "mobile 390x844",
+     "tabs": "44/44",
+     "errors": 0,
+     "overflowing_tabs": 0,
+     "csv_export_ok": true,
+     "status": "PASS"
+    },
+    {
+     "build": "ui_smoke_mathcrypt.json",
+     "engine": "chromium-chrome",
+     "mode": "offline",
+     "viewport": "desktop 1400x900",
+     "tabs": "44/44",
+     "errors": 0,
+     "overflowing_tabs": 0,
+     "csv_export_ok": true,
+     "status": "PASS"
+    },
+    {
+     "build": "ui_smoke_mathcrypt.json",
+     "engine": "chromium-chrome",
+     "mode": "offline",
+     "viewport": "mobile 390x844",
+     "tabs": "44/44",
+     "errors": 0,
+     "overflowing_tabs": 0,
+     "csv_export_ok": true,
+     "status": "PASS"
+    },
+    {
+     "build": "ui_smoke_mathcrypt.json",
+     "engine": "chromium-pw",
+     "mode": "online(no internet in this environment)",
+     "viewport": "desktop 1400x900",
+     "tabs": "44/44",
+     "errors": 0,
+     "overflowing_tabs": 0,
+     "csv_export_ok": true,
+     "status": "PASS"
+    },
+    {
+     "build": "ui_smoke_mathcrypt.json",
+     "engine": "chromium-pw",
+     "mode": "online(no internet in this environment)",
+     "viewport": "mobile 390x844",
+     "tabs": "44/44",
+     "errors": 0,
+     "overflowing_tabs": 0,
+     "csv_export_ok": true,
+     "status": "PASS"
+    },
+    {
+     "build": "ui_smoke_mathcrypt.json",
+     "engine": "chromium-pw",
+     "mode": "offline",
+     "viewport": "desktop 1400x900",
+     "tabs": "44/44",
+     "errors": 0,
+     "overflowing_tabs": 0,
+     "csv_export_ok": true,
+     "status": "PASS"
+    },
+    {
+     "build": "ui_smoke_mathcrypt.json",
+     "engine": "chromium-pw",
+     "mode": "offline",
+     "viewport": "mobile 390x844",
+     "tabs": "44/44",
+     "errors": 0,
+     "overflowing_tabs": 0,
+     "csv_export_ok": true,
+     "status": "PASS"
+    },
+    {
+     "build": "ui_smoke_mathcrypt.json",
+     "engine": "firefox",
+     "status": "NOT RUN"
+    },
+    {
+     "build": "ui_smoke_mathcrypt.json",
+     "engine": "webkit",
+     "status": "NOT RUN"
+    },
+    {
+     "build": "ui_smoke_mathcrypt.json",
+     "engine": "msedge",
+     "status": "NOT RUN"
+    }
+   ]
+  },
+  "release_checks_browser": {
+   "covers": "displayed version, English-mode regressions, Pell table, i18n (uk+en), M-5, built-in suite in uk and en, CSV bytes, project JSON round trip",
+   "runs": [
+    {
+     "file": "release_checks_index_offline.json",
+     "browser": "Chrome 153.0.8010.12",
+     "mode": "offline",
+     "passed": 29,
+     "total": 29,
+     "status": "PASS"
+    },
+    {
+     "file": "release_checks_index_online.json",
+     "browser": "Chrome 153.0.8010.12",
+     "mode": "online",
+     "passed": 29,
+     "total": 29,
+     "status": "PASS"
+    },
+    {
+     "file": "release_checks_mathcrypt_offline.json",
+     "browser": "Chrome 153.0.8010.12",
+     "mode": "offline",
+     "passed": 29,
+     "total": 29,
+     "status": "PASS"
+    },
+    {
+     "file": "release_checks_mathcrypt_offline_pwchromium.json",
+     "browser": "Playwright Chromium 158.0.8127.36",
+     "mode": "offline",
+     "passed": 29,
+     "total": 29,
+     "status": "PASS"
+    },
+    {
+     "file": "release_checks_mathcrypt_online.json",
+     "browser": "Chrome 153.0.8010.12",
+     "mode": "online",
+     "passed": 29,
+     "total": 29,
+     "status": "PASS"
+    },
+    {
+     "file": "release_checks_mathcrypt_online_pwchromium.json",
+     "browser": "Playwright Chromium 158.0.8127.36",
+     "mode": "online",
+     "passed": 29,
+     "total": 29,
+     "status": "PASS"
+    }
+   ]
+  },
+  "build_reproducibility": {
+   "status": "PASS",
+   "source": "results/release_v7.0.0/build/build_reproducibility.txt"
+  },
+  "i18n_english_scan_44_tabs": {
+   "tabs_with_cyrillic": [
+    "classic",
+    "nb",
+    "pqc",
+    "pub",
+    "rsa",
+    "sci"
+   ],
+   "timeouts": [],
+   "note": "remaining items are sample input data (rsa, pqc), the Ukrainian-alphabet cipher demonstration (classic) and bilingual labels (nb, sci, pub); built-in test names (Automatic tests tab) are not translated",
+   "source": "results/release_v7.0.0/i18n/i18n_scan_en_v7.0.0.json"
+  },
+  "not_run": {
+   "firefox": "NOT RUN (browser binary not installed; downloads blocked)",
+   "webkit": "NOT RUN (binary not installed)",
+   "safari": "NOT RUN (no macOS/iOS)",
+   "msedge": "NOT RUN",
+   "internet_connected_online_mode": "NOT RUN (environment has no internet; 'online' runs had network enabled but no reachable hosts)",
+   "external_comparison_sympy_pari_sage": "NOT RUN (no network; harness unchanged)",
+   "lean_machine_check": "NOT RUN (toolchain download blocked)",
+   "netlify_deployment": "NOT RUN (no deployment performed)",
+   "independent_reproduction_other_machine": "NOT RUN"
+  }
+ }
+}
