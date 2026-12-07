@@ -2,7 +2,7 @@
 
 Copyright © 2026 Mykyta Uzkykh
 
-The original scientific documentation and the user guide of **MATHCRYPT 6.0.0** are licensed under the
+The original scientific documentation and the user guide of **MATHCRYPT** (version 6.0.0 and later, including 7.0.0) are licensed under the
 **Creative Commons Attribution 4.0 International License (CC BY 4.0)**.
 
 * Human-readable summary: https://creativecommons.org/licenses/by/4.0/
@@ -24,7 +24,8 @@ The full legal code is not copied into this repository; the link above points to
 
 ## What is *not* covered
 
-* **Program code** (`source/`, `site/`, `offline/`, `tests/*.js`, `tests/refs/*.py`, `tests/python/*.py`, `examples/*.py`, `source/build.py`, `.github/workflows/`, including the texts embedded in the program's interface) — licensed under the **MIT License**, see [`LICENSE`](LICENSE).
+* **Program code** (`source/`, `site/`, `offline/`, `tests/` (including `tests/release/`), `examples/*.py`, `source/build.py`, `.github/workflows/`, including the texts embedded in the program's interface) and the **research code** (`verification/`, `scripts/`, `experiments/`, `benchmarks/`, `external/`, `formal/`, `results/release_v7.0.0/make_final_test_results.py`) — licensed under the **MIT License**, see [`LICENSE`](LICENSE).
+* **Research data and figures** (`results/`, `figures/`) — CC BY 4.0, as stated in [`DATA_AVAILABILITY.md`](DATA_AVAILABILITY.md).
 * **Third-party material** — keeps its own license, see [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
 * **Works cited** in the documentation and bibliographies (books, papers, standards such as FIPS 180-4 / 203 / 204 / 205) — they belong to their authors and publishers; only the citation is given here.
 * The license files themselves (`LICENSE`, `LICENSE-DOCS.md`, `THIRD_PARTY_NOTICES.md`) and metadata (`CITATION.cff`).

@@ -1,6 +1,6 @@
 # Third-party notices
 
-MATHCRYPT 7.0.0 (release candidate 7.0.0-rc.1; first written for 6.0.0) — original code © 2026 Mykyta Uzkykh (MIT, see `LICENSE`); original documentation © 2026 Mykyta Uzkykh (CC BY 4.0, see `LICENSE-DOCS.md`).
+MATHCRYPT 7.0.0 (first written for 6.0.0; reviewed for 7.0.0 on 2 Dec 2026) — original code © 2026 Mykyta Uzkykh (MIT, see `LICENSE`); original documentation © 2026 Mykyta Uzkykh (CC BY 4.0, see `LICENSE-DOCS.md`).
 
 The components below are **not** authored by Mykyta Uzkykh. They keep their own licenses and copyright holders; nothing in `LICENSE` or `LICENSE-DOCS.md` relicenses them.
 
@@ -46,7 +46,7 @@ These are installed by the user's own run of `external/run_external_*.{sh,ps1}` 
 
 ## 4. External services and links
 
-* **Zenodo / DataCite / doi.org** — DOI of the scientific software: 10.5281/zenodo.24540765. The DOI badge image in the README files is served by zenodo.org; the badges inside the program are drawn locally.
+* **Zenodo / DataCite / doi.org** — DOI of the scientific software (all versions): 10.5281/zenodo.24540764; version 6.0.0: 10.5281/zenodo.24540765; version 7.0.0: PENDING. The DOI badge image in the README files is served by zenodo.org; the badges inside the program are drawn locally.
 * **Netlify** — hosting of the online platform https://quiet-haupia-3167e1.netlify.app.
 
 ## 5. Algorithms, standards and cited works

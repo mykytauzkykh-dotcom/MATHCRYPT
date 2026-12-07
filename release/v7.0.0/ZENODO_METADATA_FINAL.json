@@ -1,5 +1,5 @@
 {
- "_comment": "FINAL metadata for the NEW VERSION 7.0.0 of the Zenodo concept record 10.5281/zenodo.24540764 (previous version 10.5281/zenodo.24540765). Prepared 29 Nov 2026. NOT uploaded. Use only after the author's approval and only after the blockers in REMAINING_BLOCKERS.md are resolved or accepted. The DOI is assigned by Zenodo; none is invented here.",
+ "_comment": "FINAL metadata for the NEW VERSION 7.0.0 of the Zenodo concept record 10.5281/zenodo.24540764 (previous version 10.5281/zenodo.24540765). Updated 2 Dec 2026 for the final 7.0.0 build (branch release/v7.0.0-final). NOT uploaded. Use only after the author's approval. The version DOI is assigned by Zenodo: PENDING; none is invented here.",
  "_author_decisions_required": [
   "contributors: the published 6.0.0 record lists a Supervisor contributor (with affiliation). It is NOT copied here, so as not to imply supervision or endorsement of the 7.0.0 work; add it only if the person agrees to be listed for 7.0.0.",
   "related_identifiers: 6.0.0 has 'IsSupplementTo https://mykyta-uzkykh.netlify.app'; keep it only if still wanted.",
@@ -11,7 +11,7 @@
   },
   "title": "MATHCRYPT 7.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography",
   "version": "7.0.0",
-  "publication_date": "TO-BE-SET-ON-RELEASE-DAY",
+  "publication_date": "PENDING (set on release day)",
   "publisher": "Zenodo",
   "creators": [
    {
@@ -33,7 +33,7 @@
     ]
    }
   ],
-  "description": "<p>MATHCRYPT 7.0.0 is a bilingual (Ukrainian/English) browser-based educational and research platform for Diophantine equations, number theory and cryptography, distributed as a single offline-capable HTML file, together with its verification and research materials.</p><p><b>Corrections relative to 6.0.0.</b> Version 6.0.0 used 12 Miller–Rabin bases but claimed the deterministic bound that is known only for 13 bases, so the composite ψ<sub>12</sub> = 318665857834031151167461 was reported prime. Version 7.0.0 uses 13 bases (deterministic below ψ<sub>13</sub>) and a strong Lucas test above, with an explicit certainty label. It also fixes four further defects (factorisation certainty, isqrt overflow above 2<sup>1024</sup>, modpow validation, an RSA input check) and primRoots(1).</p><p><b>Verification materials.</b> Implementation-independent differential verification (2,126,334 cases); a comparison of seven verification strategies on real defects and seeded mutants, including a hash-committed, procedurally blinded mutation experiment; output-field checks; certified test primes; complexity and SAC/BIC experiments; all raw data and scripts. Comparisons with SymPy, PARI/GP and SageMath and the Lean 4 proofs are provided as scripts and sources; their status is stated in the included reports.</p><p><b>AI assistance.</b> The software and the verification materials were developed with the help of AI assistants under the author's direction; see the AI-assistance statements in the documentation.</p><p>Educational and research software: the cryptographic modules are not intended for production security.</p>",
+  "description": "<p>MATHCRYPT 7.0.0 is a bilingual (Ukrainian/English) browser-based educational and research platform for Diophantine equations, number theory and cryptography, distributed as a single offline-capable HTML file, together with its verification and research materials.</p><p><b>Corrections relative to 6.0.0.</b> Version 6.0.0 used 12 Miller–Rabin bases but claimed the deterministic bound that is known only for 13 bases, so the composite ψ<sub>12</sub> = 318665857834031151167461 was reported prime. Version 7.0.0 uses 13 bases (deterministic below ψ<sub>13</sub>) and a strong Lucas test above, with an explicit certainty label. It also fixes four further defects (factorisation certainty, isqrt overflow above 2<sup>1024</sup>, modpow validation, an RSA input check) and primRoots(1).</p><p><b>Release engineering (7.0.0 final).</b> The English interface no longer freezes the task generator, theory topics are selectable in English, the original tabs and the history-of-mathematics text are translated, the Pell solution table keeps its y-column visible, and the service worker of the web version replaces the cached 6.0 app. No mathematical function changed between 7.0.0-rc.1 and 7.0.0.</p><p><b>Verification materials.</b> Implementation-independent differential verification (2,126,334 cases); a comparison of seven verification strategies on real defects and seeded mutants, including a hash-committed, procedurally blinded mutation experiment; output-field checks; certified test primes; complexity and SAC/BIC experiments; all raw data and scripts. Comparisons with SymPy, PARI/GP and SageMath and the Lean 4 proofs are provided as scripts and sources; their status is stated in the included reports.</p><p><b>AI assistance.</b> The software and the verification materials were developed with the help of AI assistants (Claude, Anthropic; ChatGPT, OpenAI) under the author's direction; see the AI-assistance statements in the documentation.</p><p>Educational and research software: the cryptographic modules are not intended for production security.</p>",
   "rights": [
    {
     "id": "mit"
@@ -114,5 +114,6 @@
   ],
   "funding": []
  },
- "doi": "TO-BE-ASSIGNED-BY-ZENODO"
+ "doi": "TO-BE-ASSIGNED-BY-ZENODO",
+ "_version_doi": "PENDING"
 }

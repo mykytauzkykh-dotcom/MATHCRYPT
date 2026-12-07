@@ -43,3 +43,8 @@ modified.
    imply supervision or endorsement of the 7.0.0 work. Add it only with that person's agreement.
 2. **Portfolio link** (IsSupplementTo the netlify site): keep or drop.
 3. **Funding:** confirm "none".
+
+## Update — 2 December 2026 (final 7.0.0)
+`ZENODO_METADATA_FINAL.json` was updated for the final build: release-engineering paragraph added, AI assistants named
+(Claude, Anthropic; ChatGPT, OpenAI — the extent of ChatGPT use is to be confirmed by the author), publication date and
+version DOI marked **PENDING**. The record has **not** been uploaded.

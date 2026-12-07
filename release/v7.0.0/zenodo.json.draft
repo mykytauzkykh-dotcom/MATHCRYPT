@@ -1,21 +1,43 @@
 {
-  "_comment": "DRAFT deposit metadata for the NEW VERSION 7.0.0 of Zenodo record 10.5281/zenodo.24540765. Not uploaded. Use only after the author's explicit approval. Fields marked TO-BE-ASSIGNED are filled by Zenodo or on release day. Do not name the external expert.",
+  "_comment": "Legacy-API deposit metadata for the NEW VERSION 7.0.0 (concept DOI 10.5281/zenodo.24540764; previous version 10.5281/zenodo.24540765). Not uploaded. Use only after the author's explicit approval. Version DOI and publication date: PENDING. Do not name the external expert.",
   "upload_type": "software",
   "title": "MATHCRYPT 7.0: An Interactive Computational Research Platform for Diophantine Equations, Number Theory, and Modern Cryptography",
   "version": "7.0.0",
-  "publication_date": "TO-BE-ASSIGNED",
+  "publication_date": "PENDING",
   "creators": [
-    {"name": "Uzkykh, Mykyta", "orcid": "0009-0001-7704-8083",
-     "affiliation": "Kharkiv Private Lyceum \"Kharkiv Collegium\", Kharkiv, Ukraine"}
+    {
+      "name": "Uzkykh, Mykyta",
+      "orcid": "0009-0001-7704-8083",
+      "affiliation": "Kharkiv Private Lyceum \"Kharkiv Collegium\", Kharkiv, Ukraine"
+    }
   ],
-  "description": "Version 7.0.0 corrects a false deterministic primality guarantee in 6.0.0 (12 Miller-Rabin bases with the bound valid only for 13 bases; the composite psi_12 = 318665857834031151167461 was reported prime) and four further defects, and adds an independent verification and research layer (differential verification, verification-strategy study, complexity and SAC/BIC experiments). Educational and research software; the cryptographic modules are not for production security.",
+  "description": "Version 7.0.0 corrects a false deterministic primality guarantee in 6.0.0 (12 Miller-Rabin bases with the bound valid only for 13 bases; the composite psi_12 = 318665857834031151167461 was reported prime) and four further defects, and adds an independent verification and research layer (differential verification, verification-strategy study, complexity and SAC/BIC experiments). Educational and research software; the cryptographic modules are not for production security. Release 7.0.0 also fixes English-interface defects (task-generator freeze, theory selection, untranslated outputs), the clipped Pell table and the web version's service-worker cache.",
   "license": "MIT",
-  "keywords": ["Diophantine equations", "number theory", "primality testing", "Miller-Rabin", "strong Lucas test",
-               "mutation testing", "differential testing", "RSA cryptography", "research software", "reproducible research"],
+  "keywords": [
+    "Diophantine equations",
+    "number theory",
+    "primality testing",
+    "Miller-Rabin",
+    "strong Lucas test",
+    "mutation testing",
+    "differential testing",
+    "RSA cryptography",
+    "research software",
+    "reproducible research"
+  ],
   "related_identifiers": [
-    {"relation": "isNewVersionOf", "identifier": "10.5281/zenodo.24540765", "scheme": "doi", "resource_type": "software"},
-    {"relation": "isSupplementTo", "identifier": "https://github.com/mykytauzkykh-dotcom/MATHCRYPT/releases/tag/v7.0.0", "scheme": "url"}
+    {
+      "relation": "isNewVersionOf",
+      "identifier": "10.5281/zenodo.24540765",
+      "scheme": "doi",
+      "resource_type": "software"
+    },
+    {
+      "relation": "isSupplementTo",
+      "identifier": "https://github.com/mykytauzkykh-dotcom/MATHCRYPT/releases/tag/v7.0.0",
+      "scheme": "url"
+    }
   ],
   "notes": "Documentation and user guide: CC BY 4.0. Concept DOI (all versions): 10.5281/zenodo.24540764.",
-  "doi": "TO-BE-ASSIGNED-BY-ZENODO"
+  "doi": "PENDING (assigned by Zenodo)"
 }

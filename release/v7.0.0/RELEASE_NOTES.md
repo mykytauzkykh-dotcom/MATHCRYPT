@@ -1,6 +1,6 @@
-# MATHCRYPT 7.0.0 — Mathematical Verification & Research Release (DRAFT — not published)
+# MATHCRYPT 7.0.0 — Mathematical Verification & Research Release (final build prepared 2 Dec 2026; not published)
 
-**Status:** prepared on branch `research/v7.0` re-verified on `research/v7.0-phase2` and validated on `research/v7.0-phase3`; awaiting the author's approval. Do not publish before reading
+**Status:** prepared on branch `research/v7.0`, re-verified on `research/v7.0-phase2`, validated on `research/v7.0-phase3`/`-phase4`, final build on `release/v7.0.0-final` (see `GITHUB_RELEASE_NOTES_v7.0.0.md`); awaiting the author's approval. Release date and version DOI: PENDING. Do not publish before reading
 `docs/research/` and `paper/`.
 
 ## Why this release
