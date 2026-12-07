@@ -1,3 +1,6 @@
+> **SUPERSEDED (7 Dec 2026).** Written for the release candidate (Phases 2–4); kept only as a record. For the final
+> 7.0.0 release use `ZENODO_METADATA_FINAL.json` (field `metadata.description`). Where the two differ, the newer file applies.
+
 # Zenodo description — MATHCRYPT 7.0.0 (text for the "Description" field)
 
 MATHCRYPT 7.0.0 is a bilingual (Ukrainian/English) browser-based educational and research platform for Diophantine

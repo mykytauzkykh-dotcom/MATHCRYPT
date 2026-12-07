@@ -9,3 +9,5 @@ MATHCRYPT9.html        linguist-generated=true
 
 # Private material: never part of a release archive (git archive honours export-ignore)
 private/ export-ignore
+# Unsubmitted journal package (private until the author decides): never part of a release archive
+submission/ export-ignore

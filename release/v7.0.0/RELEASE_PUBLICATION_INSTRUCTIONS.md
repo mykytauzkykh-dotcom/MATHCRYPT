@@ -26,20 +26,30 @@ Files referred to (in the delivery folder, checksums in `SHA256SUMS_FINAL.txt`):
 
 ## 1. GitHub
 
+A clone of a bundle already has a remote called `origin` that points to the bundle file, so
+`git remote add origin …` fails with "remote origin already exists". Rename the bundle remote first. Cloning with
+`-b public/v7.0.0` avoids the warning "remote HEAD refers to nonexistent ref" (the bundle has no HEAD).
+(Corrected 7 Dec 2026; the sequence below was tested against a local stand-in for GitHub.)
+
 ```bash
-git clone MATHCRYPT_7.0.0_final.bundle mathcrypt-public && cd mathcrypt-public
-git checkout public/v7.0.0
+git clone -b public/v7.0.0 MATHCRYPT_7.0.0_final.bundle mathcrypt-public && cd mathcrypt-public
 bash scripts/verify_public_history.sh . <your-private-patterns-file>     # must print RESULT: PASS
 python3 scripts/scan_public_secrets.py .                                 # must print RESULT: PASS
+git remote rename origin bundle                                          # keep the bundle as a second remote
 git remote add origin https://github.com/mykytauzkykh-dotcom/MATHCRYPT.git
-git fetch origin && git log --oneline -1 origin/main                     # must equal 251c74b (the public 6.0.0 main)
+git fetch origin
+git log --oneline -1 origin/main                                         # must show 251c74b (the public 6.0.0 main)
+git merge-base --is-ancestor origin/main public/v7.0.0 && echo fast-forward OK   # must print "fast-forward OK"
+git push --dry-run origin public/v7.0.0:main                             # preview only; nothing is sent
 ```
+
+If `origin/main` is **not** `251c74b` (someone changed GitHub since), stop: do not force-push; ask for help.
 
 ⚠ Then (irreversible once others clone):
 
 ```bash
-git push origin public/v7.0.0:main          # fast-forward of main; do NOT force-push
-git tag -a v7.0.0 -m "MATHCRYPT 7.0.0" && git push origin v7.0.0
+git push origin public/v7.0.0:main          # fast-forward of main; never --force
+git tag -a v7.0.0 -m "MATHCRYPT 7.0.0" public/v7.0.0 && git push origin v7.0.0
 ```
 
 Create the release on GitHub: tag `v7.0.0`, title "MATHCRYPT 7.0.0 — correctness and verification release",

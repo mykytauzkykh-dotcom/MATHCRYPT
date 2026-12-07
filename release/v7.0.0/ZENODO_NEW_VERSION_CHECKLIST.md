@@ -1,3 +1,6 @@
+> **SUPERSEDED (7 Dec 2026).** Written for the release candidate (Phases 2–4); kept only as a record. For the final
+> 7.0.0 release use `RELEASE_PUBLICATION_INSTRUCTIONS.md`. Where the two differ, the newer file applies.
+
 # Checklist: publishing v7.0.0 as a NEW VERSION of the existing Zenodo record (author only)
 
 1. Read and approve `docs/research/*`, `paper/PAPER_DRAFT.md`, `release/v7.0.0/RELEASE_NOTES.md`.

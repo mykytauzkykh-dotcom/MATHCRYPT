@@ -1,3 +1,6 @@
+> **SUPERSEDED (7 Dec 2026).** Written for the release candidate (Phases 2–4); kept only as a record. For the final
+> 7.0.0 release use `RELEASE_PUBLICATION_INSTRUCTIONS.md`. Where the two differ, the newer file applies.
+
 # Zenodo upload instructions (new version of 10.5281/zenodo.24540765) — for the author; nothing uploaded
 
 **Prerequisites.**

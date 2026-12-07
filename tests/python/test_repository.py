@@ -89,3 +89,14 @@ def test_no_obvious_secrets(root):
         if pattern.search(path.read_text(encoding="utf-8", errors="ignore")):
             hits.append(str(path.relative_to(root)))
     assert not hits, hits
+
+
+def test_release_metadata_consistent(root, tmp_path):
+    """scripts/check_release_metadata.py (7.0.0 rules, version DOI PENDING) must pass. Added 7 Dec 2026."""
+    pytest.importorskip("yaml")
+    out = tmp_path / "metadata_check.json"
+    r = subprocess.run([sys.executable, str(root / "scripts" / "check_release_metadata.py"), "--out", str(out)],
+                       capture_output=True, text=True)
+    assert r.returncode == 0, r.stdout + r.stderr
+    data = json.loads(out.read_text(encoding="utf-8"))
+    assert data["failed"] == 0 and data["passed"] >= 20
