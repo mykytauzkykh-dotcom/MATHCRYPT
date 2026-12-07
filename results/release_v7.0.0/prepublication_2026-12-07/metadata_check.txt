@@ -1,0 +1,24 @@
+PASS R1 every metadata source says 7.0.0 10 sources
+PASS R1 built HTML carries ver:'7.0.0' 
+PASS R1 page header shows 'version 7.0.0' 
+PASS R1 no -dev / -rc version label left in sources or build data file names from Phases 1-4 are kept unchanged
+PASS R2 CITATION.cff cites the concept DOI 
+PASS R2 CITATION.cff lists concept DOI (version DOI PENDING) and 6.0.0 as previous version 
+PASS R2 no date-released before deposit release date: PENDING
+PASS R2 build.py and m9j.js cite the concept DOI 
+PASS R2 m9j.js version DOI PENDING 
+PASS R2 version DOI and dates PENDING in Zenodo/codemeta drafts 7 fields
+PASS R2 Zenodo drafts: new version of 6.0.0 
+PASS R3 titles agree {}
+PASS R3 author agrees ('Uzkykh', 'Mykyta')
+PASS R3 ORCID agrees 
+PASS R3 affiliation agrees 
+PASS R3 licences MIT + CC BY 4.0 
+INFO in-app citation ORCID m9j.js ZEN has no ORCID (orcid:''), as in the published 6.0.0; CITATION.cff and the Zenodo drafts carry it
+PASS R4 no other Zenodo DOI in tracked files []
+PASS R5 private/ and submission/ excluded from archive 
+PASS R5 expert not named in release archive []
+PASS R6 site/index.html == offline/mathcrypt.html 8eff75c71c7b4252186900c386aa9350541eef33c473f406ebe85f6ce243be21
+PASS R6 build listed in results/SHA256SUMS 
+PASS R7 main still has the published 6.0.0 CITATION.cff main
+RESULT: PASS (22 passed, 0 failed, 1 info)

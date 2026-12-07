@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-07",
+ "purpose": "regression after the pre-publication corrections (metadata checker, instructions, export-ignore); no application or mathematical code changed",
+ "commit_tested": "5c927b604d5395ad52df87d8b4f23ec98ce7f12b",
+ "app_sha256": "8eff75c71c7b4252186900c386aa9350541eef33c473f406ebe85f6ce243be21",
+ "differential": {
+  "properties": 20,
+  "cases": 2126334,
+  "failures": 0,
+  "identical_to_2_dec_campaign": true
+ },
+ "output_field_checks": {
+  "functions": 11,
+  "cases": 33867,
+  "failures": 0
+ },
+ "pytest": {
+  "passed": 39,
+  "failed": 0,
+  "note": "38 earlier tests + test_release_metadata_consistent"
+ },
+ "builtin_suite": {
+  "runs_passed": "8/8 (257/257 each): Chrome 153 and Playwright Chromium 158 x online/offline x site/offline builds",
+  "firefox": "NOT RUN",
+  "webkit": "NOT RUN"
+ },
+ "release_checks": {
+  "runs_passed": "4/4 (29/29 each): Chrome 153 x online/offline x both builds"
+ },
+ "ui_smoke_44_tabs": {
+  "configurations_passed": "16/16",
+  "firefox": "NOT RUN",
+  "webkit": "NOT RUN"
+ },
+ "metadata_check": "22 PASS, 0 FAIL, 1 INFO",
+ "build": "fresh clone and in-place rebuild byte-identical",
+ "not_run": [
+  "Firefox",
+  "WebKit",
+  "Safari",
+  "Edge",
+  "real internet",
+  "Netlify deployment",
+  "SymPy/PARI/GP/SageMath comparison",
+  "Lean machine check",
+  "another machine"
+ ]
+}

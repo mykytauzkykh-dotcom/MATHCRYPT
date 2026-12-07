@@ -1,0 +1,26 @@
+  ok   gcd(a,b) == math.gcd(a,b) (incl. zero/negative): 20051/20051
+  ok   xgcd: g=gcd, a*x+b*y=g, |x|<=|b|/g, |y|<=|a|/g: 20051/20051
+  ok   modinv(a,m) == pow(a,-1,m) or null iff gcd(a,m)!=1: 10006/10006
+  ok   modpow(b,e,m) == pow(b,e,m) for e>=0, m>=1: 10004/10004
+  ok   modpow rejects invalid input (e<0 or m<=0) instead of a silent wrong value: 5/5
+  ok   isPrime(n) == sieve for every -5 <= n <= 2000000: 2000006/2000006
+  ok   isPrime rejects 73 strong base-2 pseudoprimes and 55 Carmichael numbers <= 2000000: 128/128
+  ok   isPrime rejects psi_1..psi_13 (smallest strong pseudoprimes to first m prime bases): 10/10
+  ok   isPrime(n) == independent 64-bit deterministic MR (Sinclair bases), random odd n < 2^64: 20000/20000
+  ok   isPrime on Mersenne primes up to 2^1279-1 and products/known composite Mersenne numbers: 39/39
+  ok   primality(n): prime verdict is "deterministic" iff n < psi_13 (else "probable"); composite verdicts are certain: 8/8
+  ok   isqrt(n) == math.isqrt(n), including n > 2^1024: 358/358
+  ok   strongLucas(n) == linear-recurrence oracle for odd 5 <= n < 30000 (oracle finds 8 strong Lucas pseudoprimes): 14998/14998
+     strong Lucas pseudoprimes found by oracle: [5459, 5777, 10877, 16109, 18971, 22499, 24569, 25199]
+  ok   factorBig: product == n and no composite factor is reported as a certain prime: 5005/5005
+  ok   phi(n) == #{1<=k<=n : gcd(k,n)=1}: 3000/3000
+  ok   jacobi(a,n) == product of Legendre symbols (Euler criterion) over factorisation of n: 5000/5000
+  ok   dio(a,b,c): solvable iff gcd|c; x0+sx*t, y0+sy*t satisfy ax+by=c; step = (b/g, -a/g): 10009/10009
+  ok   crt: x in [0,M), M=lcm, x is the unique residue (brute force) / inconsistency detected: 5000/5000
+  ok   pell(D): x^2-Dy^2=1 and (x,y) fundamental (brute-force minimality when y<10^5); squares rejected: 407/407
+  ok   rsa (dashboard implementation): round trip m -> c -> m; composite p/q rejected: 2249/2249
+20 properties, 2126334 cases, 0 failing cases, 69.5 s
+
+real	1m9.536s
+user	1m7.632s
+sys	0m1.419s

@@ -1,0 +1,6 @@
+cases: {'factorBig': 3639, 'crt': 9084, 'pell': 1461, 'mu_tau_sigma': 9000, 'legendre': 3584, 'primRoots': 399, 'cfRational': 2000, 'fibLuc': 200, 'sieveE': 1, 'carm': 2999, 'convergents': 1500}
+OK
+
+real	1m34.454s
+user	1m33.468s
+sys	0m0.171s

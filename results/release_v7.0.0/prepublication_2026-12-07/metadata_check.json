@@ -1,0 +1,124 @@
+{
+ "checked": "MATHCRYPT 7.0.0 release metadata (version DOI PENDING)",
+ "app_sha256": "8eff75c71c7b4252186900c386aa9350541eef33c473f406ebe85f6ce243be21",
+ "passed": 22,
+ "failed": 0,
+ "info": 1,
+ "rules": [
+  {
+   "rule": "R1 every metadata source says 7.0.0",
+   "status": "PASS",
+   "detail": "10 sources"
+  },
+  {
+   "rule": "R1 built HTML carries ver:'7.0.0'",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "rule": "R1 page header shows 'version 7.0.0'",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "rule": "R1 no -dev / -rc version label left in sources or build",
+   "status": "PASS",
+   "detail": "data file names from Phases 1-4 are kept unchanged"
+  },
+  {
+   "rule": "R2 CITATION.cff cites the concept DOI",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "rule": "R2 CITATION.cff lists concept DOI (version DOI PENDING) and 6.0.0 as previous version",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "rule": "R2 no date-released before deposit",
+   "status": "PASS",
+   "detail": "release date: PENDING"
+  },
+  {
+   "rule": "R2 build.py and m9j.js cite the concept DOI",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "rule": "R2 m9j.js version DOI PENDING",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "rule": "R2 version DOI and dates PENDING in Zenodo/codemeta drafts",
+   "status": "PASS",
+   "detail": "7 fields"
+  },
+  {
+   "rule": "R2 Zenodo drafts: new version of 6.0.0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "rule": "R3 titles agree",
+   "status": "PASS",
+   "detail": "{}"
+  },
+  {
+   "rule": "R3 author agrees",
+   "status": "PASS",
+   "detail": "('Uzkykh', 'Mykyta')"
+  },
+  {
+   "rule": "R3 ORCID agrees",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "rule": "R3 affiliation agrees",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "rule": "R3 licences MIT + CC BY 4.0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "rule": "in-app citation ORCID",
+   "status": "INFO",
+   "detail": "m9j.js ZEN has no ORCID (orcid:''), as in the published 6.0.0; CITATION.cff and the Zenodo drafts carry it"
+  },
+  {
+   "rule": "R4 no other Zenodo DOI in tracked files",
+   "status": "PASS",
+   "detail": "[]"
+  },
+  {
+   "rule": "R5 private/ and submission/ excluded from archive",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "rule": "R5 expert not named in release archive",
+   "status": "PASS",
+   "detail": "[]"
+  },
+  {
+   "rule": "R6 site/index.html == offline/mathcrypt.html",
+   "status": "PASS",
+   "detail": "8eff75c71c7b4252186900c386aa9350541eef33c473f406ebe85f6ce243be21"
+  },
+  {
+   "rule": "R6 build listed in results/SHA256SUMS",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "rule": "R7 main still has the published 6.0.0 CITATION.cff",
+   "status": "PASS",
+   "detail": "main"
+  }
+ ]
+}
