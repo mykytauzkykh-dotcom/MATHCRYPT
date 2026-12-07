@@ -20,7 +20,8 @@ Rules
   R6 builds: site/index.html == offline/mathcrypt.html and both match results/SHA256SUMS;
   R7 published history untouched: CITATION.cff on `main` is still the published 6.0.0 file (version DOI ...24540765).
 Informational (never fail): the in-app citation (m9j.js ZEN) has no ORCID, as in the published 6.0.0; R5's name
-check is reported as skipped where private/name_patterns.txt is absent (public clones).
+check is reported as skipped where private/name_patterns.txt is absent (public clones); in an extracted archive
+(no git history) R5 checks the files on disk and R7 is reported as skipped.
 
 Usage: python3 scripts/check_release_metadata.py [--out FILE]   (exit 1 if any rule fails)
 Writes release/v7.0.0/metadata_check.json by default.
@@ -43,6 +44,12 @@ NAME_PATTERNS = [l.strip().encode() for l in open(_NP, encoding="utf-8") if l.st
 
 def rd(p): return open(os.path.join(ROOT, p), encoding="utf-8").read()
 def git(*a): return subprocess.run(["git", "-C", ROOT, *a], capture_output=True, check=True).stdout
+def in_git_repo():
+    r = subprocess.run(["git", "-C", ROOT, "rev-parse", "--verify", "-q", "HEAD"], capture_output=True)
+    return r.returncode == 0 and os.path.isdir(os.path.join(ROOT, ".git"))
+def tracked_files():
+    if in_git_repo(): return git("ls-files").decode().split("\n")
+    return [os.path.relpath(os.path.join(d, f), ROOT) for d, dn, fs in os.walk(ROOT) for f in fs if ".git" not in os.path.relpath(d, ROOT).split(os.sep)]
 def jsr(p): return json.loads(rd(p))
 def js_field(src, name):
     m = re.search(r"\b" + name + r"\s*:\s*'([^']*)'", src)
@@ -129,7 +136,7 @@ def main(argv):
 
     # R4 no invented DOI
     bad = []
-    for f in git("ls-files").decode().split("\n"):
+    for f in tracked_files():
         if not f or f.endswith((".zip", ".png", ".pdf", ".bundle", ".docx")): continue
         try: s = open(os.path.join(ROOT, f), encoding="utf-8", errors="ignore").read()
         except (IsADirectoryError, FileNotFoundError): continue
@@ -137,12 +144,15 @@ def main(argv):
             if doi not in (DOI6, CONCEPT): bad.append((f, doi))
     rule("R4 no other Zenodo DOI in tracked files", not bad, str(bad[:5]))
 
-    # R5 release archive
-    z = zipfile.ZipFile(io.BytesIO(git("archive", "--format=zip", "HEAD")))
-    names = z.namelist()
+    # R5 release archive (needs a git repository; an extracted archive is itself the release content)
+    if in_git_repo():
+        z = zipfile.ZipFile(io.BytesIO(git("archive", "--format=zip", "HEAD")))
+        names = z.namelist(); read = z.read
+    else:
+        names = tracked_files(); read = lambda n: open(os.path.join(ROOT, n), "rb").read()
     rule("R5 private/ and submission/ excluded from archive",
-         not any(n.startswith(("private/", "submission/")) for n in names))
-    hits = [n for n in names if not n.endswith("/") and any(p in z.read(n) for p in NAME_PATTERNS)]
+         not any(n.startswith(("private/", "submission/")) for n in names), "" if in_git_repo() else "checked on the extracted files")
+    hits = [n for n in names if not n.endswith("/") and NAME_PATTERNS and any(p in read(n) for p in NAME_PATTERNS)]
     if NAME_PATTERNS:
         rule("R5 expert not named in release archive", not hits, str(hits[:5]))
     else:   # public clones do not have the private pattern file; say so instead of passing silently
@@ -154,10 +164,16 @@ def main(argv):
     rule("R6 site/index.html == offline/mathcrypt.html", html_site == html_off, h)
     rule("R6 build listed in results/SHA256SUMS", f"{h}  site/index.html" in sums and f"{h}  offline/mathcrypt.html" in sums)
 
-    # R7 published history
-    ref = "main" if subprocess.run(["git", "-C", ROOT, "rev-parse", "-q", "--verify", "main"], capture_output=True).returncode == 0 else "origin/main"
-    main_cff = yaml.safe_load(git("show", f"{ref}:CITATION.cff").decode())
-    rule("R7 main still has the published 6.0.0 CITATION.cff", str(main_cff["version"]) == "6.0.0" and main_cff["doi"] == DOI6, ref)
+    # R7 published history (needs the git history with `main`)
+    ref = None
+    for cand in ("main", "origin/main"):
+        if in_git_repo() and subprocess.run(["git", "-C", ROOT, "rev-parse", "-q", "--verify", cand], capture_output=True).returncode == 0:
+            ref = cand; break
+    if ref:
+        main_cff = yaml.safe_load(git("show", f"{ref}:CITATION.cff").decode())
+        rule("R7 main still has the published 6.0.0 CITATION.cff", str(main_cff["version"]) == "6.0.0" and main_cff["doi"] == DOI6, ref)
+    else:
+        rule("R7 main still has the published 6.0.0 CITATION.cff", True, "skipped: no git history with main (e.g. an extracted archive)", info=True)
 
     summary = {"checked": "MATHCRYPT 7.0.0 release metadata (version DOI PENDING)",
                "app_sha256": h,
