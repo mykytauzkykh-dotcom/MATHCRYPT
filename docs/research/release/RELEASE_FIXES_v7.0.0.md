@@ -41,3 +41,14 @@ These are user-interface defects, not mathematical errors. No result of any comp
 * History entries keep the language in which they were created.
 * `factorBig(ψ₁₃)` stops within its Pollard-rho budget and returns `complete: false` (ψ₁₃ itself as unfactored
   cofactor) — correct labelling, not an error; ψ₁₃ = 1 287 836 182 261 · 2 575 672 364 521.
+
+## D. Pre-publication corrections (7 December 2026)
+
+| ID | Issue | Fix | Evidence |
+|---|---|---|---|
+| R-12 | three release logs contained local machine paths; the public-history redactor changed them, so `results/release_v7.0.0/SHA256SUMS` failed in the public tree | paths written as placeholders in the private repository too; checksums refreshed | `sha256sum -c` passes in both trees |
+| R-13 | the publication instructions contained the author's e-mail address (public secret scan FAIL) | removed | `scan_public_secrets.py`: PASS |
+| R-14 | `scripts/check_release_metadata.py` still enforced the Phase 2–4 rules (6.0.0 citation, no bare 7.0.0), so it failed on the final release | rewritten for 7.0.0 with the version DOI PENDING (rules R1–R7); `metadata_check.json` regenerated; pytest `test_release_metadata_consistent` | 22 PASS, 0 FAIL |
+| R-15 | publication instructions said `git remote add origin …` after cloning the bundle, which fails ("remote origin already exists"); the clone also warned "remote HEAD refers to nonexistent ref" | `git clone -b public/v7.0.0 …`, `git remote rename origin bundle`, then add GitHub; fast-forward check and `--dry-run` push added | tested against a local stand-in remote (`FINAL_RELEASE_AUDIT.md`) |
+| R-16 | `submission/` (unsubmitted journal package) was not export-ignored, so `git archive` of the private branch would include it | `submission/ export-ignore` in `.gitattributes` | checker rule R5 |
+| R-17 | CHANGELOG pointed to a non-existent `I18N_FIXES.md`; Phase 4 instruction files (rc.1, supervisor as contributor) contradicted the final instructions | link corrected; old files marked SUPERSEDED | document cross-reference check |

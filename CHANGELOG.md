@@ -15,8 +15,17 @@ the version DOI will be assigned by Zenodo on deposit (concept DOI for all versi
   check these metadata were updated to the 7.0.0 values (the suite still has 257 tests).
 * Pell equation tab: very large solutions no longer push the y-column out of view (CSS only).
 * English interface: Ukrainian strings shown in English mode were translated (see
-  `docs/research/release/I18N_FIXES.md`).
+  `docs/research/release/RELEASE_FIXES_v7.0.0.md`).
 * README / README_UK updated for 7.0.0; source archive rebuilt from the final commit.
+
+**Pre-publication corrections (2026-12-07; no change to any mathematical function or to the application file)**
+* `scripts/check_release_metadata.py` rewritten for the final release: all sources must say 7.0.0, the version DOI and
+  release date must be PENDING, the concept DOI is cited and the 6.0.0 DOI kept as previous version; regenerated
+  `release/v7.0.0/metadata_check.json` (22 PASS, 0 FAIL); new pytest `test_release_metadata_consistent`.
+* Publication instructions: corrected git-remote steps after cloning the bundle (`origin` already points to the
+  bundle; it is now renamed before GitHub is added); Phase 4 instruction files marked superseded.
+* `submission/` excluded from release archives (`export-ignore`); local machine paths in three release logs written
+  as placeholders.
 
 **Mathematical corrections** (details: `docs/research/MATHEMATICAL_ISSUES.md`)
 * **Critical:** Miller–Rabin used 12 prime bases (2…37) but claimed the 13-base deterministic bound (< 3.3·10²⁴); ψ₁₂ was
