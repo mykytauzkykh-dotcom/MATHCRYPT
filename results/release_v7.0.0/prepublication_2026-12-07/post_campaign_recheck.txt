@@ -1,0 +1,4 @@
+Re-check after commit 6005ce7 (only scripts/check_release_metadata.py changed after the campaign), 2026-12-07T16:09:56Z
+39 passed in 110.87s (0:01:50)
+RESULT: PASS (22 passed, 0 failed, 1 info)
+app sha256: 8eff75c71c7b4252186900c386aa9350541eef33c473f406ebe85f6ce243be21
