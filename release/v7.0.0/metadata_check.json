@@ -1,8 +1,8 @@
 {
  "checked": "MATHCRYPT 7.0.0 release metadata (version DOI PENDING)",
  "app_sha256": "8eff75c71c7b4252186900c386aa9350541eef33c473f406ebe85f6ce243be21",
- "passed": 21,
- "failed": 1,
+ "passed": 22,
+ "failed": 0,
  "info": 1,
  "rules": [
   {
@@ -97,7 +97,7 @@
   },
   {
    "rule": "R5 private/ and submission/ excluded from archive",
-   "status": "FAIL",
+   "status": "PASS",
    "detail": ""
   },
   {
